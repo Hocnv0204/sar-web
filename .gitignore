@@ -1,0 +1,8 @@
+node_modules
+dist
+test-results
+playwright-report
+# Bản sao sinh ra từ ../Ban-giao và ../Tai-lieu bởi `npm run sync`
+src/data
+public/slides
+public/tai-lieu

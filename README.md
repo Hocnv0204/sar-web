@@ -4,7 +4,7 @@
 
 ## Cài đặt và chạy
 
-Cần Node.js 22.12 trở lên. Đặt `sar-web/` cạnh hai thư mục `Ban-giao/` và `Tai-lieu/`.
+Cần Node.js 22.12 trở lên. Kho đã kèm sẵn bản sao dữ liệu nên clone về là chạy được. Muốn cập nhật nội dung thì đặt `sar-web/` cạnh hai thư mục nguồn `Ban-giao/` và `Tai-lieu/`.
 
 ```bash
 npm install
@@ -19,6 +19,10 @@ npm run preview    # xem thử, thường là http://localhost:4173
 ```
 
 `dist/` cần được mở qua một máy chủ tệp tĩnh (như `npm run preview`), không bấm đúp vào `index.html`.
+
+### Đưa lên Vercel
+
+Vercel build từ nhánh `main`: lệnh `npm run build`, thư mục kết quả `dist`. Trên đó không có thư mục nguồn nên app dùng bản sao trong kho. Sau khi sửa nội dung, chạy `npm run sync`, rồi commit và push `src/data/`, `public/slides/`, `public/tai-lieu/`.
 
 ## Các lệnh khác
 

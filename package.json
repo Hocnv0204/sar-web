@@ -3,6 +3,9 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
     "sync": "node scripts/sync-data.mjs",
     "check:data": "node scripts/validate.mjs",

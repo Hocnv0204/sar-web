@@ -1,0 +1,5161 @@
+{
+  "sources": {
+    "A": {
+      "title": "ĐẠI CƯƠNG SAR.pptx",
+      "count": 107
+    },
+    "B": {
+      "title": "YẾU TỐ CẤU TRÚC ẢNH HƯỞNG HTSH+ CHẸN BETA.pptx",
+      "count": 102
+    },
+    "C": {
+      "title": "COREG · §12.3",
+      "section": "Pharmacokinetics",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39#section-11.3"
+    },
+    "D": {
+      "title": "BETAPACE · §12.1",
+      "section": "Mechanism of Action",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=afce2787-8899-4098-87c8-f1e8dd19e6dd"
+    },
+    "E": {
+      "title": "TENORMIN",
+      "section": "Clinical Pharmacology; Dosage and Administration – Elderly Patients or Patients with Renal Impairment",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e850b1e-28a4-4ff8-8ed7-bb0b29faa28a"
+    },
+    "F": {
+      "title": "NADOLOL",
+      "section": "Clinical Pharmacology; Dosage and Administration – Dosage Adjustment in Renal Failure",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6ab029aa-dfe0-4abb-8c7f-2692fe6a2368"
+    },
+    "G": {
+      "title": "PHẦN 1- KS BETA LACTAM(A).pdf",
+      "count": 106,
+      "pages": 18
+    },
+    "H": {
+      "title": "PHẦN 2-KS BETALACTAM (A).pdf",
+      "count": 34,
+      "pages": 6
+    },
+    "X1": {
+      "title": "DailyMed · Ceftazidime",
+      "section": "Description · tên hóa học và cấu hình",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=112c5457-8d71-49f5-b531-9761d7d38c93"
+    },
+    "X2": {
+      "title": "Sainsbury và cs. · J Mol Biol (2011), tr. 173–184",
+      "section": "Comparison of apo-enzyme and acyl-enzyme complexes · hình 3f–g, Arg489 (R489).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3025346/"
+    },
+    "X3": {
+      "title": "DailyMed · Cefepime",
+      "section": "§11 Description; §12.4 Microbiology",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80b4c811-4a71-47fb-8565-85ce9d0f782c"
+    },
+    "X4": {
+      "title": "DailyMed · Ceftriaxone · SmartPak",
+      "section": "§2, §5.2 và §7.2 · dung môi chứa calci",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5cd2d96f-83e5-4326-ae87-d0ede4ba493a"
+    },
+    "X5": {
+      "title": "DailyMed · CEFOTAN · cefotetan",
+      "section": "Warnings; Precautions – Information for Patients",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a71fbab2-1d12-4392-f78b-e8b94212b413"
+    },
+    "X6": {
+      "title": "Knothe & Dette · J Antimicrob Chemother (1981), tr. 33–41",
+      "section": "Hoạt tính của ceftazidim, phần tóm tắt",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19810167/"
+    },
+    "X7": {
+      "title": "DailyMed · Ceftriaxone Injection",
+      "section": "Contraindications – Neonates (≤28 days); Warnings",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c5c2d3f-5038-41a1-a2fe-4dcd048dbac1"
+    },
+    "X8": {
+      "title": "US4820833A · Cefuroxime axetil vô định hình",
+      "section": "Description · so sánh sinh khả dụng với dạng tinh thể",
+      "url": "https://patents.google.com/patent/US4820833A/en"
+    },
+    "X9": {
+      "title": "Gorajana và cs. · Int J Pharm Investig (2015), tr. 171–178",
+      "section": "Phân tán rắn của cefuroxim axetil, Abstract – Results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26258059/"
+    },
+    "X10": {
+      "title": "Ebid và cs. · Hosp Pharm (2024), tr. 575–583",
+      "section": "Vitamin K và cefoperazon–sulbactam ở người bệnh nặng, Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39318741/"
+    },
+    "X11": {
+      "title": "DailyMed · Cefuroxime axetil tablets",
+      "section": "§7.1 Drugs that Reduce Gastric Acidity; §12.3 Pharmacokinetics",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faef39e9-d793-4191-a728-310f6fab759d"
+    },
+    "X12": {
+      "title": "DailyMed · Penicillin G sodium",
+      "section": "Microbiology; Warnings; Storage – bảo quản sau hoàn nguyên",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23b6d4a3-b273-4e10-9da9-1376933fdbdf"
+    },
+    "X13": {
+      "title": "DailyMed · Bicillin L-A",
+      "section": "Clinical Pharmacology – General; Warnings",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16"
+    },
+    "X14": {
+      "title": "DailyMed · Bicillin C-R",
+      "section": "Clinical Pharmacology – General",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5640fc6-76d8-428d-80e6-760d769af8bb"
+    },
+    "X15": {
+      "title": "Bycroft và cs. · Pediatr Emerg Care (2000), tr. 398–400",
+      "section": "Đau sau tiêm Bicillin C-R và L-A, Abstract – Conclusions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11138880/"
+    },
+    "X16": {
+      "title": "Hossain và cs. · Am J Health Syst Pharm (2014), tr. 669–673",
+      "section": "Độ ổn định của penicillin G natri ở 5 °C, Abstract – Conclusion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24688042/"
+    },
+    "X17": {
+      "title": "Eshelman & Spyker · Antimicrob Agents Chemother (1978), tr. 539–543",
+      "section": "So sánh hấp thu amoxicillin và ampicillin ở người, Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/363052/"
+    },
+    "X18": {
+      "title": "DailyMed · Gentamicin Injection",
+      "section": "Dosage and Administration · tra “physically premixed”",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bdeef7f-ad8e-46e0-a872-e945eae51d68"
+    },
+    "X19": {
+      "title": "DailyMed · Ampicillin sodium",
+      "section": "Dosage and Administration · bảng độ ổn định ở 25 °C và 4 °C",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da8da9c0-fa46-40d3-82c6-1a18ffa1b585"
+    },
+    "X20": {
+      "title": "Scheife & Neu · Pharmacotherapy (1982), tr. 313–321",
+      "section": "Bacampicillin hydrochloride, Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6762528/"
+    },
+    "X21": {
+      "title": "Sougakoff & Jarlier · J Antimicrob Chemother (2000), tr. 9–14",
+      "section": "Ái lực của mecillinam với PBP2, Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10969046/"
+    },
+    "X22": {
+      "title": "Saitoh và cs. · Pharm Res (1997), tr. 645–649",
+      "section": "Vận chuyển ở ruột chuột, Abstract – Results; không phải nghiên cứu trên người",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9165537/"
+    },
+    "X23": {
+      "title": "Aki và cs. · Drug Des Deliv (1990), tr. 59–63",
+      "section": "Polymer hóa ampicillin trong nước, Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2096835/"
+    },
+    "X24": {
+      "title": "DailyMed · Ciprofloxacin tablets",
+      "section": "§5.10, §7 và §11 · theophyllin và công thức hóa học",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2b3b6a9f-259c-4736-b88f-f49d1eb64286"
+    },
+    "X25": {
+      "title": "Robson và cs. · Br J Clin Pharmacol (1990), tr. 491–493",
+      "section": "So sánh tương tác với theophyllin, Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2328197/"
+    },
+    "X26": {
+      "title": "Dette & Knothe · Arzneimittelforschung (1989), tr. 832–835",
+      "section": "Cấu trúc lomefloxacin, Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2818672/"
+    },
+    "X27": {
+      "title": "European Association of Urology · Guidelines on Urological Infections",
+      "section": "§3.4.4.b và §3.4.4.e · điều trị viêm bàng quang, khuyến cáo trước bảng 3.",
+      "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+    },
+    "X28": {
+      "title": "Fuchs và cs. · Antimicrob Agents Chemother (1985), tr. 679–682",
+      "section": "So sánh hoạt tính các cephalosporin, Abstract – MIC90 trên tụ cầu và P. aeruginosa",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3893316/"
+    },
+    "X29": {
+      "title": "Tindula và cs. · Drug Intell Clin Pharm (1983), tr. 906–908",
+      "section": "Bất hoạt aminoglycosid trong mẫu huyết thanh, Abstract – kết quả in vitro",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6653408/"
+    }
+  },
+  "topics": [
+    {
+      "id": 0,
+      "title": "Đại cương về SAR và QSAR",
+      "sections": [
+        {
+          "heading": "Từ cấu trúc đến đáp ứng",
+          "text": "Ligand là phân tử gắn vào một vùng cụ thể của đích như enzym hoặc thụ thể. Hình dạng túi gắn quyết định những nhóm nào có thể tương tác. Khi gắn, thuốc có thể kích thích hoặc ức chế đích. Tương tác với đích khác có thể gây tác dụng phụ.",
+          "refs": [
+            "A8",
+            "A9",
+            "A10",
+            "A28"
+          ],
+          "visual": "Cấu trúc → Gắn đích → Đáp ứng"
+        },
+        {
+          "heading": "Nhận ra phần mang dược tính",
+          "text": "Khung chính nâng đỡ các nhóm chức. Nhóm hỗ trợ điều chỉnh tính chất lý hóa, còn nhóm mang dược tính trực tiếp tương tác với đích. Pharmacophore mô tả các đặc điểm cần thiết cùng cách sắp xếp của chúng trong không gian. Hãy mở hình morphin ở slide 26 để xem khoảng cách giữa các nhóm.",
+          "refs": [
+            "A21",
+            "A22",
+            "A25",
+            "A26"
+          ]
+        },
+        {
+          "heading": "Hai cách đọc một dãy dẫn chất",
+          "text": "SAR định tính hỏi: thay nhóm này, hoạt tính tăng hay giảm? QSAR dùng các biến như logP, pKa, kích thước và số tâm cho/nhận liên kết hydro để dự đoán mức hoạt tính bằng mô hình toán học.",
+          "refs": [
+            "A13",
+            "A14",
+            "A30"
+          ],
+          "visual": [
+            [
+              "Chỉ số",
+              "Ý nghĩa"
+            ],
+            [
+              "IC₅₀",
+              "Nồng độ gây ức chế 50%"
+            ],
+            [
+              "ED₅₀",
+              "Liều hiệu quả ở 50% cá thể trong phép thử đáp ứng có/không"
+            ],
+            [
+              "LD₅₀",
+              "Liều gây chết 50% động vật thử"
+            ],
+            [
+              "MIC",
+              "Nồng độ ức chế tối thiểu"
+            ],
+            [
+              "Kᵢ",
+              "Hằng số ức chế"
+            ]
+          ]
+        },
+        {
+          "heading": "Từ sàng lọc đến theo dõi an toàn",
+          "text": "Hit mới thể hiện hoạt tính ban đầu. Chọn lead dựa trên hoạt lực và tiềm năng cải thiện tính chất lý hóa. Sau tối ưu, đánh giá tiền lâm sàng, rồi thử lâm sàng pha I (an toàn), II (hiệu quả sơ bộ), III (xác nhận). Sau lưu hành tiếp tục theo dõi phản ứng hiếm hoặc muộn.",
+          "refs": [
+            "A11",
+            "A17",
+            "A18"
+          ],
+          "visual": "Thư viện → Hit → Lead → Ứng viên"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Acid – base, pKa và sự ion hóa",
+      "sections": [
+        {
+          "heading": "Hai cách hiểu về acid và base",
+          "text": "Theo Brønsted–Lowry, acid cho H⁺ và base nhận H⁺. Theo Lewis, acid nhận đôi electron và base cho đôi electron. Nước có thể cho hoặc nhận H⁺. Pyridoxin có OH phenol cho proton và N pyridin nhận proton.",
+          "refs": [
+            "A57",
+            "A58",
+            "A59",
+            "A60"
+          ],
+          "visual": "HA + H₂O ⇌ H₃O⁺ + A⁻"
+        },
+        {
+          "heading": "Cấu trúc làm thay đổi pKa",
+          "text": "pKa = −log₁₀Ka. Acid càng mạnh thì pKa càng nhỏ. Nhóm hút electron như nitro ổn định phenolat, làm tăng tính acid; methyl có xu hướng ngược lại. Mỗi nấc phân ly của H₃PO₄ hoặc T4 có pKa riêng.",
+          "refs": [
+            "A64",
+            "A68",
+            "A69"
+          ]
+        },
+        {
+          "heading": "Thử thay đổi pH",
+          "text": "Với một nấc ion hóa, pH = pKa + log₁₀([base]/[acid liên hợp]). Tăng pH một đơn vị làm tỷ số này tăng 10 lần. Dạng trung hòa thường khuếch tán thụ động tốt hơn qua lipid. Phần trăm ion hóa không phải phần trăm hấp thu.",
+          "refs": [
+            "A73",
+            "A76",
+            "A77",
+            "A81",
+            "A85"
+          ],
+          "visual": [
+            [
+              "pH",
+              "% A⁻ của acid",
+              "% BH⁺ của base"
+            ],
+            [
+              "pKa − 1",
+              "9,1%",
+              "90,9%"
+            ],
+            [
+              "pKa",
+              "50%",
+              "50%"
+            ],
+            [
+              "pKa + 1",
+              "90,9%",
+              "9,1%"
+            ]
+          ]
+        },
+        {
+          "heading": "Đặt thuốc vào đúng môi trường",
+          "text": "Dịch vị lúc đói có pH khoảng 1–2; huyết tương khoảng 7,4. Trong môi trường acid, ketoconazol dễ nhận H⁺. Ở mô cơ, muối clordiazepoxid có thể chuyển thành base ít tan và kết tủa. Điện tích của physostigmin còn ảnh hưởng đến khả năng ức chế enzym.",
+          "refs": [
+            "A63",
+            "A90",
+            "A91",
+            "A92",
+            "A94"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Độ tan, tính thấm và hệ số phân bố",
+      "sections": [
+        {
+          "heading": "Từ viên thuốc tới tuần hoàn",
+          "text": "Độ tan mô tả nồng độ ở trạng thái bão hòa trong điều kiện xác định. logS là logarit cơ số 10 của độ tan tính theo mol/L. Khả năng ion hóa, tương tác với nước, tính thân dầu và mạng tinh thể đều ảnh hưởng độ tan. Tính thấm mô tả khả năng đi qua màng.",
+          "refs": [
+            "A35",
+            "A37",
+            "A40",
+            "A41",
+            "A42"
+          ],
+          "visual": "Dạng rắn → Hòa tan → Qua màng → Hấp thu"
+        },
+        {
+          "heading": "Bốn nhóm BCS",
+          "text": "Đọc theo hai trục độ tan và tính thấm để tìm yếu tố hạn chế hấp thu. Ví dụ, giảm kích thước hạt có thể giúp một chất nhóm II hòa tan nhanh hơn, còn nhóm III cần chú ý bước qua màng.",
+          "refs": [
+            "A45",
+            "A48"
+          ],
+          "visual": [
+            [
+              "BCS",
+              "Độ tan",
+              "Tính thấm"
+            ],
+            [
+              "I",
+              "Cao",
+              "Cao"
+            ],
+            [
+              "II",
+              "Thấp",
+              "Cao"
+            ],
+            [
+              "III",
+              "Cao",
+              "Thấp"
+            ],
+            [
+              "IV",
+              "Thấp",
+              "Thấp"
+            ]
+          ]
+        },
+        {
+          "heading": "Phân biệt logP và logD",
+          "text": "P là tỷ số nồng độ dạng trung hòa trong n-octanol và trong nước ở cân bằng. D tính cả dạng ion hóa tại pH xác định. Với thuốc có thể ion hóa, xét thêm pKa và logD₇,₄ khi dự đoán phân bố trong máu.",
+          "refs": [
+            "A96",
+            "A99",
+            "A100",
+            "A102"
+          ]
+        },
+        {
+          "heading": "Cân bằng thân dầu và thân nước",
+          "text": "Tăng tính thân dầu có thể giúp qua màng nhưng giảm tan trong nước và tăng tích lũy mô. Các khoảng sau chỉ dùng định hướng; cần đo độ tan, tính thấm và xem xét công thức bào chế.",
+          "refs": [
+            "A93",
+            "A98",
+            "A104",
+            "A106"
+          ],
+          "visual": [
+            [
+              "logP",
+              "Gợi ý từ bài giảng"
+            ],
+            [
+              "< 0",
+              "Dung dịch tiêm nước"
+            ],
+            [
+              "0–3",
+              "Thuốc uống"
+            ],
+            [
+              "3–4",
+              "Thuốc qua da"
+            ],
+            [
+              "4–7",
+              "Lưu ý tích lũy mô mỡ"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Nhóm thế và đồng phân lập thể",
+      "sections": [
+        {
+          "heading": "Túi gắn có kích thước hữu hạn",
+          "text": "Kéo dài hoặc thu ngắn mạch có thể đưa nhóm tương tác tới đúng vị trí. Với HDAC chứa Zn²⁺, nhóm hydroxamat có thể phối trí kim loại; đoạn nối định hướng nhóm đó, phần đầu còn lại tương tác ở cửa túi.",
+          "refs": [
+            "B3",
+            "B4",
+            "B5",
+            "B8"
+          ],
+          "visual": "Nhóm ở cửa túi → Đoạn nối → Nhóm phối trí → Zn²⁺"
+        },
+        {
+          "heading": "Một nhóm thế, nhiều hệ quả",
+          "text": "Alkyl thường tăng thân dầu và có thể lấp túi kỵ nước nhưng cũng tạo vị trí dễ oxy hóa. Amin proton hóa có thể tương tác ion. Vị trí nhóm thế trên vòng thơm làm đổi hướng tiếp xúc; halogen có thể thay đổi hiệu ứng điện tử, không gian và phân bố.",
+          "refs": [
+            "B9",
+            "B14",
+            "B15",
+            "B19",
+            "B20",
+            "B25",
+            "B28",
+            "B31"
+          ]
+        },
+        {
+          "heading": "Đồng phân khác nhau ở đâu?",
+          "text": "Cùng công thức phân tử vẫn có thể khác cách nối hoặc cách sắp xếp trong không gian. Cấu hình R/S được gán theo thứ tự ưu tiên CIP; dấu quay cực (+)/(−) được xác định bằng phép đo.",
+          "refs": [
+            "B33",
+            "B35",
+            "B37",
+            "B39",
+            "B42",
+            "B45"
+          ],
+          "visual": [
+            [
+              "Loại",
+              "Điểm phân biệt"
+            ],
+            [
+              "Cấu tạo",
+              "Mạch, vị trí hoặc loại nhóm chức"
+            ],
+            [
+              "Hình học",
+              "Cis/trans hoặc E/Z khi sự quay bị hạn chế"
+            ],
+            [
+              "Đối quang",
+              "Ảnh gương không chồng khít"
+            ],
+            [
+              "Cấu dạng",
+              "Thay đổi khi quay quanh liên kết đơn"
+            ]
+          ]
+        },
+        {
+          "heading": "Vì sao cần thử từng đồng phân?",
+          "text": "Thụ thể, enzym và chất vận chuyển có cấu trúc ba chiều bất đối xứng. Hai đối quang có thể khác hấp thu, tốc độ chuyển hóa và hoạt lực. Hỗn hợp racemic chứa hai đối quang 1:1; cần xét hoạt tính của từng dạng và khả năng chuyển dạng.",
+          "refs": [
+            "B47",
+            "B60",
+            "B66",
+            "B70",
+            "B73",
+            "B78",
+            "B79",
+            "B80",
+            "B81"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Cấu trúc và tác dụng của thuốc chẹn beta",
+      "sections": [
+        {
+          "heading": "Đích β₁ và β₂",
+          "text": "Chẹn β₁ ở tim làm giảm nhịp và lực co bóp. Chẹn β₂ ở phế quản có thể gây co thắt. Chọn lọc β₁ giảm khi tăng liều. DCI trong lịch sử phát triển nhóm thuốc vẫn có hoạt tính chủ vận từng phần (ISA).",
+          "refs": [
+            "B84",
+            "B85"
+          ]
+        },
+        {
+          "heading": "Đọc hai khung cấu trúc",
+          "text": "Đếm carbon từ sau Ar tới trước N, không tính oxy. Nhân thơm nằm ở vùng thân dầu. OH tại Cβ tạo liên kết hydro; amin proton hóa tham gia tương tác ion. R phân nhánh trên N có thể tăng ưu tiên β so với α.",
+          "refs": [
+            "B86",
+            "B87",
+            "B91",
+            "B92",
+            "B93"
+          ],
+          "visual": [
+            [
+              "Khung",
+              "Mạch nối và ví dụ"
+            ],
+            [
+              "Arylethanolamin",
+              "Ar–CH(OH)–CH₂–NH–R · Sotalol"
+            ],
+            [
+              "Aryloxypropanolamin",
+              "Ar–O–CH₂–CH(OH)–CH₂–NH–R · Propranolol"
+            ]
+          ]
+        },
+        {
+          "heading": "Đổi vị trí nhóm thế",
+          "text": "Với Cl, hoạt lực thường theo ortho > meta > para. Dãy acetamido là ngoại lệ: para có hoạt lực cao hơn và chọn lọc β₁. So sánh trong cùng một hàng; đây là hoạt lực tương đối, không phải tỷ lệ chọn lọc.",
+          "refs": [
+            "B88",
+            "B89"
+          ],
+          "visual": [
+            [
+              "Nhóm",
+              "Ortho",
+              "Meta",
+              "Para"
+            ],
+            [
+              "Cl",
+              "5",
+              "0,52",
+              "0,085"
+            ],
+            [
+              "Acetamido",
+              "0,075",
+              "0,13",
+              "0,36"
+            ]
+          ]
+        },
+        {
+          "heading": "Giữ đúng hình học mạch nhánh",
+          "text": "Cầu –NH–CH₂– có thể thay –O–CH₂– trong dãy đã học; –S–CH₂– làm giảm tác dụng. Aryloxypropanolamin thường ưu tiên cấu hình S ở carbon mang OH. Che OH bằng ester hoặc ether thường giảm tác dụng trực tiếp.",
+          "refs": [
+            "B90",
+            "B91",
+            "B92"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Dược động học và bào chế thuốc chẹn beta",
+      "sections": [
+        {
+          "heading": "Từ tính thân dầu tới đường thải trừ",
+          "text": "Propranolol dễ vào não và chịu chuyển hóa bước đầu mạnh. Carvedilol cũng chuyển hóa nhiều ở gan. Atenolol, nadolol và sotalol ít vào não, thải nhiều qua thận nên cần lưu ý nguy cơ tích lũy khi suy thận.",
+          "refs": [
+            "B94",
+            "B95",
+            "B96",
+            "B97"
+          ],
+          "visual": [
+            [
+              "Thuốc",
+              "logP",
+              "F",
+              "t½"
+            ],
+            [
+              "Propranolol",
+              "3,35",
+              "10–40%",
+              "2–5 giờ"
+            ],
+            [
+              "Carvedilol",
+              "3,12",
+              "25–35%",
+              "7–10 giờ"
+            ],
+            [
+              "Atenolol",
+              "0,22",
+              "50%",
+              "6–10 giờ"
+            ],
+            [
+              "Nadolol",
+              "0,99",
+              "40%",
+              "16–24 giờ"
+            ],
+            [
+              "Sotalol",
+              "−0,06",
+              "95%",
+              "15–17 giờ"
+            ]
+          ]
+        },
+        {
+          "heading": "Nhóm chức và thời gian tác dụng",
+          "text": "Ester của esmolol bị thủy phân nhanh trong máu nên t½ chỉ khoảng 9 phút. Acebutolol có t½ 3–4 giờ nhưng tạo diacetolol còn hoạt tính với t½ 8–13 giờ. Vì vậy cần xét cả chất chuyển hóa.",
+          "refs": [
+            "B98",
+            "B100"
+          ],
+          "visual": "Acebutolol → Diacetolol → Tiếp tục chẹn β"
+        },
+        {
+          "heading": "Tương tác và dạng bào chế",
+          "text": "Paroxetin ức chế CYP2D6 có thể làm tăng nồng độ metoprolol. Viên metoprolol succinat ER dựa vào hệ kiểm soát giải phóng. Bao phim có thể che vị, còn bao tan trong ruột bảo vệ thuốc kém bền trong acid. Với carvedilol ít tan, có thể khảo sát giảm cỡ hạt, chất diện hoạt hoặc phân tán rắn.",
+          "refs": [
+            "B99",
+            "B100",
+            "B101"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Cephalosporin: đọc cấu trúc theo vị trí",
+      "sections": [
+        {
+          "heading": "Nhận diện nhân cephem",
+          "text": "Vòng β-lactam bốn cạnh ngưng tụ với dihydrothiazin sáu cạnh. Dùng sơ đồ đánh số dưới đây: nối đôi Δ³ ở C3=C4. Nhân 7-ACA là điểm xuất phát cho nhiều dẫn chất bán tổng hợp.",
+          "refs": [
+            "G83",
+            "G62",
+            "G63",
+            "G68"
+          ],
+          "image": "G83"
+        },
+        {
+          "heading": "Ba vị trí cần phân biệt",
+          "text": "Dạng hoạt động cần vòng β-lactam nguyên vẹn để acyl hóa protein gắn penicillin (PBP).",
+          "refs": [
+            "G72",
+            "G76",
+            "G77",
+            "G78",
+            "G79"
+          ],
+          "visual": [
+            [
+              "Vị trí",
+              "Câu hỏi khi đọc công thức"
+            ],
+            [
+              "C-7",
+              "Nhánh acyl quyết định gì về phổ? Oxim Z có thể che chắn trước nhiều β-lactamase. 7α-methoxy là dấu hiệu của cephamycin."
+            ],
+            [
+              "C-3",
+              "Acetoxymethyl dễ mất acetyl. Methyl hoặc carbamoyloxymethyl bền hơn với esterase."
+            ],
+            [
+              "C-4",
+              "Carboxylat giúp nhận diện PBP. Có thể che tạm bằng ester tiền thuốc như cefuroxim axetil."
+            ]
+          ]
+        },
+        {
+          "heading": "So sánh năm thế hệ",
+          "text": "I: cephalexin, cefazolin thiên về Gram dương. II: cefuroxim mở rộng phổ Gram âm; cefoxitin có hoạt tính trên một số vi khuẩn kỵ khí. III: ceftazidim có tác dụng trên Pseudomonas nhạy cảm, ceftriaxon không có ưu thế này. IV: cefepim có cấu trúc ion lưỡng cực. V: ceftarolin có ái lực với PBP2a của MRSA.",
+          "refs": [
+            "G82",
+            "G89",
+            "G100",
+            "G102",
+            "G105"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Penicillin: từ khung penam đến mạch bên",
+      "sections": [
+        {
+          "heading": "Điều kiện để gắn đích",
+          "text": "Nhân penam gồm β-lactam và thiazolidin. Giữ vòng β-lactam, cấu hình cis 5R,6R và carboxyl tự do ở dạng hoạt động. PBP bị acyl hóa làm giảm tạo liên kết chéo của vách; enzym tự phân giải tiếp tục phá vỡ peptidoglycan.",
+          "refs": [
+            "G46",
+            "G15",
+            "G20",
+            "G21",
+            "G70"
+          ],
+          "visual": "Gắn PBP → Giảm liên kết chéo → Vách yếu → Có thể ly giải",
+          "image": "G46"
+        },
+        {
+          "heading": "Mỗi thay đổi giải quyết một hạn chế",
+          "text": "Phân biệt bền trong dịch vị, bền với penicillinase và khả năng qua màng ngoài Gram âm. Một dẫn chất có thể cải thiện một đặc tính nhưng vẫn còn hạn chế khác.",
+          "refs": [
+            "G23",
+            "G37",
+            "G41",
+            "G43",
+            "G44",
+            "G51",
+            "G54"
+          ],
+          "visual": [
+            [
+              "Mục tiêu",
+              "Thay đổi và ví dụ"
+            ],
+            [
+              "Bền acid",
+              "Oxy phenoxy ở penicillin V làm giảm phản ứng nội phân tử."
+            ],
+            [
+              "Bền penicillinase",
+              "Nhánh cồng kềnh che chắn vòng: methicillin, oxacillin."
+            ],
+            [
+              "Mở rộng phổ",
+              "α-amino: ampicillin, amoxicillin. Carboxy hoặc ureido: ticarcillin, piperacillin."
+            ],
+            [
+              "Kéo dài tác dụng",
+              "Muối benzathin ít tan, giải phóng chậm sau tiêm bắp."
+            ]
+          ]
+        },
+        {
+          "heading": "Đọc cơ chế kháng",
+          "text": "β-lactamase phá hủy thuốc; biến đổi PBP làm giảm gắn đích; thay đổi porin có thể giảm thấm. Chất ức chế β-lactamase chỉ giải quyết được một phần trong số các cơ chế này.",
+          "refs": [
+            "G17",
+            "G35",
+            "H25"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Carbapenem, monobactam và chất ức chế enzym",
+      "sections": [
+        {
+          "heading": "Carbapenem và enzym ở thận",
+          "text": "Carbapenem có vòng năm cạnh không no chứa carbon thay lưu huỳnh của penem. Nhóm hydroxyethyl góp phần bảo vệ trước nhiều β-lactamase. Phân biệt DHP-I ở thận người với β-lactamase của vi khuẩn.",
+          "refs": [
+            "H18",
+            "H6",
+            "H8",
+            "H9",
+            "H10",
+            "H11",
+            "H12",
+            "H13"
+          ],
+          "visual": [
+            [
+              "Hoạt chất",
+              "Điểm phân biệt trong bài"
+            ],
+            [
+              "Imipenem",
+              "DHP-I ở thận phân hủy thuốc. Cilastatin ức chế DHP-I."
+            ],
+            [
+              "Meropenem",
+              "Bền hơn với DHP-I nên không cần cilastatin."
+            ],
+            [
+              "Ertapenem",
+              "Gắn protein cao, tác dụng dài; không có phổ tin cậy trên P. aeruginosa."
+            ],
+            [
+              "Doripenem",
+              "Có hoạt tính trên P. aeruginosa nhạy cảm."
+            ]
+          ],
+          "image": "H18"
+        },
+        {
+          "heading": "Monobactam: so sánh hai khung ở hình trên",
+          "text": "Ceftazidim và aztreonam có mạch bên tương tự, nhưng aztreonam chỉ có vòng β-lactam đơn, không ngưng tụ. Phổ chính là Gram âm hiếu khí. Hình mũi tên minh họa quan hệ cấu trúc.",
+          "refs": [
+            "H18",
+            "H19",
+            "H21"
+          ]
+        },
+        {
+          "heading": "Chất ức chế β-lactamase",
+          "text": "Clavulanat, sulbactam và tazobactam bất hoạt nhiều β-lactamase serin. Ghi nhớ các cặp amoxicillin–clavulanat, ampicillin–sulbactam và piperacillin–tazobactam. Avibactam thuộc nhóm cấu trúc khác. Tình trạng nghiên cứu trên slide 30 phải được kiểm tra lại nếu dùng cho quyết định hiện hành.",
+          "refs": [
+            "H24",
+            "H25",
+            "H26",
+            "H29",
+            "H30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Bào chế, tương kỵ và bài tập đọc cấu trúc",
+      "sections": [
+        {
+          "heading": "Ba tình huống phải tra đúng chế phẩm",
+          "text": "Đừng đánh đồng tương kỵ khi pha chung với tương tác sau khi dùng.",
+          "refs": [
+            "H33",
+            "G28",
+            "G33",
+            "G78",
+            "G92",
+            "G100",
+            "X4",
+            "X11",
+            "X18"
+          ],
+          "visual": [
+            [
+              "Tình huống",
+              "Điểm cần kiểm tra"
+            ],
+            [
+              "Ceftriaxon + Ca²⁺",
+              "Có thể kết tủa. Không hoàn nguyên bằng Ringer lactat."
+            ],
+            [
+              "Ampicillin + gentamicin",
+              "Có thể bất hoạt khi tiếp xúc trực tiếp. Không pha chung."
+            ],
+            [
+              "Cefuroxim axetil",
+              "Thuốc giảm tiết acid có thể hạ sinh khả dụng đường uống."
+            ]
+          ],
+          "image": "H33"
+        },
+        {
+          "heading": "Bài tập PDF phần 2, trang 6: E. coli",
+          "text": "Trong nhóm penicillin, chất 13 là ampicillin: nhân penam có vòng năm cạnh và mạch bên α-amino. Chất 6 là cephalexin: cùng kiểu mạch bên nhưng có vòng sáu cạnh không no. Ampicillin có phổ trên E. coli nhạy cảm; EAU khuyến cáo tránh aminopenicillin trong điều trị viêm bàng quang do tỷ lệ kháng cao và tác động sinh thái.",
+          "refs": [
+            "H33",
+            "H34",
+            "G41",
+            "G52",
+            "G91",
+            "X27"
+          ]
+        },
+        {
+          "heading": "So sánh 11 và 12 khi có theophyllin",
+          "text": "11 là ciprofloxacin, 12 là lomefloxacin. Nhãn khuyến cáo tránh dùng 11 với theophyllin. Nghiên cứu trên 9 người ghi nhận 11 làm giảm thanh thải theophyllin 27%, còn 12 không làm thay đổi đáng kể. Xét riêng tương tác, 12 ít bất lợi hơn. EAU khuyến cáo tránh cả hai fluoroquinolon trong điều trị viêm bàng quang.",
+          "refs": [
+            "H33",
+            "H34",
+            "X24",
+            "X25",
+            "X26",
+            "X27"
+          ]
+        },
+        {
+          "heading": "Nếu có thêm P. aeruginosa",
+          "text": "Ampicillin (13) không có hoạt tính đáng tin cậy trên Pseudomonas. Nếu cả hai tác nhân gây bệnh, cần đánh giá lại lựa chọn dựa trên kháng sinh đồ và tình trạng người bệnh.",
+          "refs": [
+            "H33",
+            "H34",
+            "G52",
+            "G54"
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "single",
+      "topic": 0,
+      "original": "Trình bày khái niệm liên quan cấu trúc và tác dụng sinh học của thuốc; nêu đối tượng nghiên cứu của lĩnh vực này.",
+      "refs": [
+        "A13",
+        "A14"
+      ],
+      "answer": "SAR nghiên cứu quan hệ giữa cấu trúc hóa học và tác dụng sinh học. Đối tượng là các dược chất và dẫn chất, đặc điểm cấu trúc của chúng và đáp ứng sinh học tương ứng, xét định tính hoặc định lượng.",
+      "stem": "SAR liên hệ hai yếu tố nào?",
+      "options": [
+        "Liều và chi phí điều trị",
+        "Cấu trúc hóa học và hoạt tính sinh học",
+        "Giá thành và độ tinh khiết",
+        "Độ ẩm và thời hạn bảo quản"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "topic": 0,
+      "original": "Khi khảo sát một dãy dẫn chất mà không lập mô hình toán học, cách tiếp cận SAR được hiểu như thế nào?",
+      "refs": [
+        "A14"
+      ],
+      "answer": "So sánh các chất cùng dãy, xem thay nhóm thế, vị trí hoặc cấu hình làm hoạt tính tăng, giảm hay mất. Kết quả là xu hướng định tính để chọn biến đổi tiếp theo.",
+      "stem": "Đâu là cách khảo sát SAR định tính?",
+      "options": [
+        "So sánh tác dụng khi đổi nhóm thế",
+        "Chỉ đo nhiệt độ nóng chảy",
+        "Hồi quy hoạt tính theo logP",
+        "Tính hệ số mô hình QSAR"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "topic": 0,
+      "original": "QSAR là phương pháp nghiên cứu gì? Nêu bản chất của phương pháp này.",
+      "refs": [
+        "A13",
+        "A14"
+      ],
+      "answer": "QSAR là nghiên cứu định lượng quan hệ cấu trúc – hoạt tính. Phương pháp dùng mô hình toán học liên hệ các đại lượng mô tả cấu trúc, lý hóa với hoạt tính đo được để hỗ trợ dự đoán.",
+      "stem": "Đặc trưng của QSAR là gì?",
+      "options": [
+        "Chỉ so sánh bằng quan sát",
+        "Mô tả màu sắc của thuốc",
+        "Chỉ phân loại theo khung",
+        "Mô hình toán liên hệ thông số với hoạt tính"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "topic": 0,
+      "original": "Nêu khái niệm dược chất (ligand) trong nghiên cứu tương tác thuốc – đích.",
+      "refs": [
+        "A8",
+        "A9"
+      ],
+      "answer": "Ligand là phân tử nhỏ hoặc lớn có thể gắn vào vị trí đặc hiệu trên đích. Trong tương tác thuốc – đích, sự gắn này có thể làm thay đổi hoạt động của đích.",
+      "stem": "Ligand trong tương tác thuốc – đích là gì?",
+      "options": [
+        "Phân tử gắn vào đích",
+        "Chỉ số đo độc tính",
+        "Môi trường thử nghiệm",
+        "Túi gắn trên enzym"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "topic": 0,
+      "original": "Định nghĩa đích tác dụng (target) và kể tên một số loại đích sinh học của thuốc.",
+      "refs": [
+        "A8",
+        "A10"
+      ],
+      "answer": "Đích là phân tử sinh học có vị trí mà thuốc tương tác để điều biến một quá trình sinh học. Ví dụ: thụ thể, enzym, ADN và ARN.",
+      "stem": "Dãy nào gồm các đích phân tử của thuốc?",
+      "options": [
+        "Enzym, thụ thể, ADN",
+        "Gan, tim, phổi",
+        "Viên, nang, dung dịch",
+        "Máu, nước tiểu, dịch vị"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "topic": 0,
+      "original": "Nêu tên giai đoạn nghiên cứu thuốc trên người gồm các pha I, II và III.",
+      "refs": [
+        "A18"
+      ],
+      "answer": "Đó là thử nghiệm lâm sàng trên người. Pha I khảo sát an toàn và dược động học, pha II thăm dò hiệu quả và liều, pha III xác nhận hiệu quả và an toàn.",
+      "stem": "Pha I–III trên người thuộc giai đoạn nào?",
+      "options": [
+        "Lâm sàng",
+        "Tiền lâm sàng",
+        "Sau lưu hành",
+        "Sàng lọc hit"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "topic": 0,
+      "original": "Trước khi thử nghiệm trên người, việc khảo sát thuốc ở mô hình động vật thuộc giai đoạn nào và nhằm thu thập thông tin gì?",
+      "refs": [
+        "A18"
+      ],
+      "answer": "Đây là nghiên cứu tiền lâm sàng. Thử nghiệm trên động vật cùng dữ liệu in vitro giúp đánh giá tác dụng dược lý, dược động học và độc tính trước khi thử trên người.",
+      "stem": "Thử trên động vật trước thử nghiệm ở người nhằm đánh giá gì?",
+      "options": [
+        "Hiệu quả pha III",
+        "Dược lý, dược động học và độc tính",
+        "Mức tuân thủ ở người",
+        "Phản ứng hiếm sau lưu hành"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "topic": 0,
+      "original": "Trong quy trình phát triển thuốc mới, giai đoạn nào nhằm phát hiện các chất có hoạt tính ban đầu (hit)?",
+      "refs": [
+        "A11",
+        "A18"
+      ],
+      "answer": "Giai đoạn khám phá thuốc có bước sàng lọc thư viện chất trên đích đã chọn. Các chất có hoạt tính ban đầu là hit, thường mới có bằng chứng in vitro.",
+      "stem": "Hit thường được phát hiện ở bước nào?",
+      "options": [
+        "Đăng ký thành phẩm",
+        "Theo dõi sau lưu hành",
+        "Xác nhận hiệu quả pha III",
+        "Sàng lọc thư viện chất"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "topic": 0,
+      "original": "Nêu tên và mục đích của giai đoạn theo dõi thuốc sau khi đưa ra thị trường.",
+      "refs": [
+        "A18"
+      ],
+      "answer": "Giai đoạn theo dõi sau lưu hành đánh giá an toàn và hiệu quả khi dùng trong thực tế, đặc biệt để phát hiện phản ứng có hại hiếm hoặc xuất hiện muộn.",
+      "stem": "Mục tiêu nổi bật sau lưu hành là gì?",
+      "options": [
+        "Xác định hit in vitro",
+        "Tìm khung phân tử ban đầu",
+        "Phát hiện tác dụng bất lợi hiếm hoặc muộn",
+        "Chọn đích để sàng lọc"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "topic": 1,
+      "original": "Phát biểu định nghĩa acid theo thuyết Brønsted–Lowry.",
+      "refs": [
+        "A57"
+      ],
+      "answer": "Acid Brønsted–Lowry là chất cho proton H⁺ cho một base. Sau khi cho proton, acid trở thành base liên hợp.",
+      "stem": "Acid Brønsted–Lowry có khả năng nào?",
+      "options": [
+        "Nhận nguyên tử hydro trung hòa",
+        "Cho neutron",
+        "Nhận proton",
+        "Cho proton"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "topic": 1,
+      "original": "Viết biểu thức liên hệ giữa pKa và hằng số phân ly acid Ka.",
+      "refs": [
+        "A64"
+      ],
+      "answer": "pKa = −log₁₀Ka, tương đương Ka = 10^(−pKa). Trong cùng điều kiện, Ka càng lớn thì pKa càng nhỏ và acid càng mạnh.",
+      "stem": "Biểu thức nào đúng?",
+      "options": [
+        "pKa = 1/Ka",
+        "pKa = −Ka",
+        "pKa = log₁₀Ka",
+        "pKa = −log₁₀Ka"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "topic": 1,
+      "original": "Nêu một ví dụ về chất có khả năng vừa cho vừa nhận proton.",
+      "refs": [
+        "A59"
+      ],
+      "answer": "Nước có tính lưỡng tính: H₂O nhận H⁺ tạo H₃O⁺; khi cho H⁺, H₂O tạo OH⁻.",
+      "stem": "Chất nào vừa cho vừa nhận proton trong các cặp H₃O⁺/H₂O và H₂O/OH⁻?",
+      "options": [
+        "H₂O",
+        "Cl⁻",
+        "CH₄",
+        "Na⁺"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "topic": 1,
+      "original": "Theo thuyết Lewis, dựa vào khả năng trao đổi đôi điện tử, hãy xác định bản chất của chất cho đôi điện tử.",
+      "refs": [
+        "A57"
+      ],
+      "answer": "Chất cho một đôi electron để hình thành liên kết phối trí là base Lewis; đối tác nhận đôi electron là acid Lewis.",
+      "stem": "Chất cho đôi điện tử theo Lewis là gì?",
+      "options": [
+        "Acid Lewis",
+        "Chất chỉ nhận electron",
+        "Base Lewis",
+        "Proton tự do"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "topic": 1,
+      "original": "Phát biểu định nghĩa base theo thuyết Lewis.",
+      "refs": [
+        "A57"
+      ],
+      "answer": "Base Lewis có đôi electron khả dụng và có thể cho đôi electron này vào orbital trống của tiểu phân thiếu electron để tạo liên kết.",
+      "stem": "Đặc điểm cần có của base Lewis là gì?",
+      "options": [
+        "Điện tích âm bắt buộc",
+        "Đôi electron có thể cho",
+        "Orbital trống để nhận đôi electron",
+        "Một proton dễ phân ly"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "topic": 2,
+      "original": "Trong phép đo P của phân tử trung hòa, hãy xác định pha hữu cơ và pha nước dùng làm hệ đối chiếu chuẩn.",
+      "refs": [
+        "A96",
+        "A99"
+      ],
+      "answer": "Hệ chuẩn là n-octanol và nước. P = [chất trung hòa] trong n-octanol chia cho [chất trung hòa] trong nước ở cân bằng.",
+      "stem": "Hệ hai pha chuẩn để xác định P là gì?",
+      "options": [
+        "n-Octanol và nước",
+        "Aceton và nước",
+        "Ethanol và nước",
+        "Methanol và nước"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "topic": 0,
+      "original": "Giải thích cách khảo sát ảnh hưởng của những biến đổi cấu trúc đến hoạt tính sinh học trong nghiên cứu SAR định tính.",
+      "refs": [
+        "A14",
+        "A30"
+      ],
+      "answer": "Giữ khung chung và lần lượt đổi một yếu tố, chẳng hạn vị trí nhóm thế. Đo cùng chỉ tiêu trong cùng điều kiện, so với chất gốc rồi rút ra xu hướng. Ví dụ, IC₅₀ giảm nghĩa là cần ít chất hơn để ức chế 50%.",
+      "stem": "Muốn tách riêng ảnh hưởng của vị trí nhóm thế nên làm gì?",
+      "options": [
+        "Giữ khung và phép thử, chỉ đổi vị trí",
+        "Đổi đồng thời đích và nhóm thế",
+        "Đổi cả liều và phương pháp đo",
+        "Chỉ đo độ tan của một chất"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "topic": 0,
+      "original": "Giải thích nguyên tắc sử dụng các thông số đặc trưng cho sự thay đổi cấu trúc trong nghiên cứu QSAR.",
+      "refs": [
+        "A14",
+        "A15"
+      ],
+      "answer": "Mã hóa mỗi cấu trúc thành bộ số mô tả, ghép với hoạt tính thực nghiệm của chính chất đó và ước lượng mối liên hệ toán học. Áp dụng cùng cách mã hóa khi dự đoán cho dẫn chất mới.",
+      "stem": "Thông số cấu trúc trong QSAR đóng vai trò gì?",
+      "options": [
+        "Tên thương mại của thuốc",
+        "Biến mô tả đầu vào của mô hình",
+        "Số thứ tự tùy ý",
+        "Đáp ứng lâm sàng bắt buộc"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "topic": 0,
+      "original": "Liệt kê các thông số cấu trúc và lý hóa thường được sử dụng để xây dựng mô hình QSAR.",
+      "refs": [
+        "A14"
+      ],
+      "answer": "Có thể dùng logP, pKa, hằng số điện ly, độ phân cực, kích thước, thông số tương tác và số nhóm cho hoặc nhận liên kết hydro (HBD/HBA).",
+      "stem": "Bộ nào phù hợp làm đầu vào QSAR?",
+      "options": [
+        "Mã lô, ngày sản xuất, hạn dùng",
+        "logP, pKa, HBD, HBA",
+        "Giá bán, tên thuốc, hãng",
+        "IC₅₀, ED₅₀ và kết quả điều trị làm thông số cấu trúc"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "topic": 0,
+      "original": "Xác định những giai đoạn trong quy trình nghiên cứu phát triển thuốc mới mà kiến thức SAR có vai trò đặc biệt quan trọng.",
+      "refs": [
+        "A16",
+        "A18"
+      ],
+      "answer": "SAR có vai trò trong khám phá và phát triển thuốc, đặc biệt khi chọn thư viện, sàng lọc hit, chọn lead và tối ưu lead thành ứng viên.",
+      "stem": "SAR đặc biệt hữu ích trong chuỗi công việc nào?",
+      "options": [
+        "Sàng lọc hit, chọn và tối ưu lead",
+        "Đóng hộp và phân phối",
+        "Cấp mã đăng ký",
+        "Theo dõi tồn kho"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "topic": 0,
+      "original": "Trình bày mục tiêu phát triển thuốc mới xét về hiệu quả điều trị và tính an toàn.",
+      "refs": [
+        "A17"
+      ],
+      "answer": "Mục tiêu là cải thiện hiệu quả điều trị đồng thời giảm tác dụng bất lợi, qua đó cải thiện cân bằng lợi ích – nguy cơ và đáp ứng nhu cầu điều trị chưa được giải quyết.",
+      "stem": "Mục tiêu phù hợp khi phát triển thuốc mới là gì?",
+      "options": [
+        "Chỉ tăng ái lực dù tăng độc tính",
+        "Hiệu quả tốt hơn và ít tác dụng phụ hơn",
+        "Tăng tích lũy ở mọi mô",
+        "Tăng liều bằng mọi cách"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "topic": 0,
+      "original": "Trình bày ý nghĩa của việc nghiên cứu thuốc đã biết để phát triển chỉ định điều trị mới.",
+      "refs": [
+        "A17",
+        "A18"
+      ],
+      "answer": "Tìm chỉ định mới cho thuốc đã biết giúp mở rộng lựa chọn điều trị cho bệnh khác. Có thể tận dụng hiểu biết sẵn có về thuốc, nhưng vẫn cần đánh giá hiệu quả và an toàn cho chỉ định mới.",
+      "stem": "Phát triển chỉ định mới cho thuốc cũ nghĩa là gì?",
+      "options": [
+        "Thay tên thương mại",
+        "Giữ nguyên bệnh và đổi bao bì",
+        "Khảo sát thuốc đã biết trên bệnh khác",
+        "Đổi màu viên"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "topic": 0,
+      "original": "Giải thích vì sao áp dụng kiến thức SAR có thể nâng cao hiệu quả của quá trình sàng lọc các chất có hoạt tính.",
+      "refs": [
+        "A18",
+        "A22"
+      ],
+      "answer": "Từ yêu cầu về nhóm tương tác và hình học tại đích, ưu tiên các cấu trúc phù hợp. Thu hẹp tập chất phải thử giúp tiết kiệm thời gian và chi phí, sau đó xác nhận hoạt tính bằng thực nghiệm.",
+      "stem": "SAR giúp tiết kiệm công sàng lọc bằng cách nào?",
+      "options": [
+        "Loại mọi chất có nhóm phân cực",
+        "Ưu tiên cấu trúc phù hợp với đích",
+        "Chọn ngẫu nhiên một chất",
+        "Bỏ bước kiểm tra hoạt tính"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "topic": 0,
+      "original": "So sánh SAR định tính và QSAR về phương pháp nghiên cứu và kết quả thu được.",
+      "refs": [
+        "A14"
+      ],
+      "answer": "SAR định tính so sánh dãy chất để nhận ra biến đổi nào thuận lợi hoặc bất lợi. QSAR dùng thông số số học và mô hình để ước lượng mức hoạt tính của cấu trúc mới.",
+      "stem": "Sản phẩm đặc trưng của QSAR so với SAR định tính là gì?",
+      "options": [
+        "Danh sách tên nhóm thế",
+        "Mô hình dự đoán mức hoạt tính",
+        "Nhận xét tăng hoặc giảm bằng lời",
+        "Ảnh minh họa cấu trúc"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "topic": 0,
+      "original": "Giải thích cách sử dụng thông tin về cấu trúc đích tác dụng để định hướng lựa chọn ngân hàng chất sàng lọc.",
+      "refs": [
+        "A8",
+        "A18",
+        "B5"
+      ],
+      "answer": "Xét hình dạng, kích thước túi gắn và các vùng tương tác. Chọn thư viện có khung vừa túi, nhóm mang điện, nhóm tạo liên kết hydro hoặc vùng thân dầu đặt đúng hướng để bổ sung cho đích.",
+      "stem": "Tiêu chí định hướng thư viện theo cấu trúc đích là gì?",
+      "options": [
+        "Chỉ chọn chất có logP cao nhất",
+        "Hình học và nhóm tương tác bổ sung cho túi gắn",
+        "Cùng công thức phân tử với đích",
+        "Chọn các phân tử lớn nhất"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "topic": 0,
+      "original": "Từ các chất có hoạt tính ban đầu (hit), trình bày cách vận dụng SAR để định hướng lựa chọn chất dẫn (lead).",
+      "refs": [
+        "A11",
+        "A18"
+      ],
+      "answer": "Xác nhận hoạt tính của hit, so sánh các dẫn chất để tìm phần thiết yếu rồi ưu tiên dãy có hoạt tính tốt, tính chất lý hóa phù hợp và còn khả năng tối ưu. Lead có thể cải thiện tính chất khác dù hoạt lực chưa tăng.",
+      "stem": "Điều nào có thể giúp một hit trở thành lead?",
+      "options": [
+        "Chỉ có tên hóa học ngắn hơn",
+        "Mất hoạt tính trên đích",
+        "Chưa có dữ liệu sàng lọc",
+        "Giữ hoạt tính và cải thiện tính chất lý hóa"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "topic": 0,
+      "original": "Trình bày vai trò của nghiên cứu biến đổi cấu trúc trong quá trình tối ưu hóa chất dẫn thành ứng viên làm thuốc.",
+      "refs": [
+        "A11",
+        "A14",
+        "A104"
+      ],
+      "answer": "Giữ các điểm tương tác thiết yếu, điều chỉnh nhóm thế, khung hoặc cấu hình rồi đo lại hoạt lực, chọn lọc và tính chất lý hóa. Lặp lại để cân bằng tác dụng, hấp thu, phân bố và độ an toàn.",
+      "stem": "Khi tối ưu lead nên ưu tiên điều gì?",
+      "options": [
+        "Tối đa hóa logP ở mọi dãy",
+        "Chỉ tăng khối lượng phân tử",
+        "Loại toàn bộ nhóm mang dược tính",
+        "Cân bằng hoạt tính, tính chất lý hóa và an toàn"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "topic": 0,
+      "original": "Giải thích vai trò của kiến thức hóa học và phương pháp tổng hợp hóa học trong nghiên cứu SAR.",
+      "refs": [
+        "A14",
+        "A15",
+        "B5"
+      ],
+      "answer": "Hóa học giúp dự đoán tác động điện tử, không gian và tính thân dầu khi đổi nhóm chức. Tổng hợp tạo dãy chất đối chiếu có biến đổi xác định để kiểm nghiệm giả thuyết bằng phép thử sinh học.",
+      "stem": "Tổng hợp hóa học giúp kiểm tra SAR bằng cách nào?",
+      "options": [
+        "Đo trực tiếp độ thanh thải ở người",
+        "Thay hoàn toàn phép đo sinh học",
+        "Xác định hiệu quả pha III",
+        "Tạo các dẫn chất có biến đổi xác định"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "topic": 0,
+      "original": "Phân tích vai trò của thông tin về cấu trúc đích sinh học đối với nghiên cứu SAR.",
+      "refs": [
+        "A8",
+        "A9",
+        "A22",
+        "B5"
+      ],
+      "answer": "Cấu trúc đích cho biết vị trí và khoảng cách giữa các vùng gắn. Từ đó có thể giải thích vì sao thay kích thước hay hướng nhóm chức làm tăng tương tác hoặc gây cản trở, rồi đề xuất dẫn chất mới.",
+      "stem": "Biết cấu trúc túi gắn giúp dự đoán điều gì?",
+      "options": [
+        "Giá bán tối ưu",
+        "Hạn dùng chính xác",
+        "Liều an toàn chỉ từ hình dạng",
+        "Mức phù hợp không gian của nhóm chức"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "topic": 0,
+      "original": "Giải thích ý nghĩa của việc hiểu cơ chế sinh học phân tử khi nghiên cứu liên quan cấu trúc và tác dụng sinh học.",
+      "refs": [
+        "A10",
+        "A28",
+        "A30"
+      ],
+      "answer": "Hiểu vai trò của đích giúp nối sự gắn thuốc với hoạt hóa hoặc ức chế và đáp ứng quan sát được. Nhờ đó chọn đúng phép thử, phân biệt tác dụng mong muốn với tác dụng ngoài đích.",
+      "stem": "Hiểu cơ chế phân tử giúp chọn yếu tố nào khi đánh giá SAR?",
+      "options": [
+        "Chỉ tiêu sinh học phản ánh tác động lên đích",
+        "Nơi phân phối thuốc",
+        "Ký hiệu lô sản xuất",
+        "Màu của bao bì"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "topic": 0,
+      "original": "Trình bày các hệ quả sinh học có thể xảy ra khi dược chất tương tác với đích tác dụng.",
+      "refs": [
+        "A10",
+        "A28"
+      ],
+      "answer": "Thuốc có thể tăng hoặc ức chế hoạt động của đích, tạm thời hoặc kéo dài đến mức không hồi phục trên đích đó. Tương tác với đích khác có thể gây tác dụng phụ.",
+      "stem": "Tương tác thuốc – đích có thể dẫn tới điều gì?",
+      "options": [
+        "Luôn làm phân hủy đích",
+        "Hoạt hóa hoặc ức chế đích",
+        "Chỉ hoạt hóa",
+        "Chỉ ức chế vĩnh viễn"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 31,
+      "type": "single",
+      "topic": 0,
+      "original": "Mô tả đặc điểm vị trí gắn kết của dược chất trên cấu trúc của đích sinh học.",
+      "refs": [
+        "A8",
+        "A9",
+        "A22"
+      ],
+      "answer": "Vị trí gắn là một vùng ba chiều như túi, khe hoặc kênh trên đích. Các vùng nhỏ trong đó tiếp xúc với những nhóm tương ứng của ligand ở khoảng cách và hướng phù hợp.",
+      "stem": "Binding site là gì?",
+      "options": [
+        "Nồng độ thuốc trong máu",
+        "Toàn bộ cơ quan chứa đích",
+        "Vùng không gian trên đích tiếp nhận ligand",
+        "Nhóm thế riêng trên ligand"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 32,
+      "type": "single",
+      "topic": 1,
+      "original": "Nêu một ví dụ về acid mạnh và giải thích đặc điểm phân ly của acid đó trong nước.",
+      "refs": [
+        "A58",
+        "A64"
+      ],
+      "answer": "Ví dụ áp dụng định nghĩa acid mạnh: trong nước loãng, HCl + H₂O → H₃O⁺ + Cl⁻ gần như hoàn toàn. Mỗi mol HCl cho xấp xỉ một mol H₃O⁺.",
+      "stem": "Chất nào phân ly gần như hoàn toàn như acid mạnh trong nước loãng?",
+      "options": [
+        "H₂CO₃",
+        "HCl",
+        "Phenol",
+        "CH₃COOH"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 33,
+      "type": "single",
+      "topic": 1,
+      "original": "Viết phương trình phân ly của acid acetic trong nước và nhận xét đặc điểm của cân bằng này.",
+      "refs": [
+        "A58",
+        "A71",
+        "A83"
+      ],
+      "answer": "CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺. Acid acetic yếu nên chỉ phân ly một phần. Ở cân bằng, Ka ≈ [CH₃COO⁻][H₃O⁺]/[CH₃COOH].",
+      "stem": "Base liên hợp của acid acetic là gì?",
+      "options": [
+        "CH₃COO⁻",
+        "CH₃COOH₂⁺",
+        "CH₃OH",
+        "H₃O⁺"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 34,
+      "type": "single",
+      "topic": 1,
+      "original": "Dựa vào cấu trúc hóa học của pyridoxin (vitamin B6), giải thích tính lưỡng tính của chất này.",
+      "refs": [
+        "A60"
+      ],
+      "answer": "Nhóm –OH phenol cho H⁺ tạo phenolat, còn N trong vòng pyridin có đôi electron nhận H⁺. Hai tâm này giải thích tính lưỡng tính của pyridoxin.",
+      "stem": "Cặp tâm cho và nhận H⁺ tương ứng của pyridoxin là gì?",
+      "options": [
+        "N pyridin và carbon methyl",
+        "Carbon methyl và OH alcol",
+        "Hai carbon trên vòng",
+        "OH phenol và N pyridin"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 35,
+      "type": "single",
+      "topic": 1,
+      "original": "Dựa vào số proton có khả năng phân ly, phân loại acid phosphoric (H₃PO₄) và giải thích.",
+      "refs": [
+        "A59",
+        "A68"
+      ],
+      "answer": "H₃PO₄ là acid ba proton. Các dạng sau từng lần nhường H⁺ là H₂PO₄⁻, HPO₄²⁻ và PO₄³⁻. Mỗi nấc có một Ka riêng.",
+      "stem": "H₃PO₄ có bao nhiêu nấc cho proton?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 36,
+      "type": "single",
+      "topic": 1,
+      "original": "Giải thích vì sao một dược chất có thể có nhiều giá trị pKa khác nhau.",
+      "refs": [
+        "A60",
+        "A68"
+      ],
+      "answer": "Phân tử có nhiều nhóm có thể nhận hoặc cho proton sẽ có nhiều cân bằng kế tiếp. Mỗi nấc xảy ra trên một trạng thái điện tích khác nhau và có thể có pKa riêng.",
+      "stem": "Tại sao một thuốc có nhiều pKa?",
+      "options": [
+        "Có khối lượng phân tử cao",
+        "Có nhiều dạng đóng gói",
+        "Có nhiều nấc ion hóa",
+        "Có nhiều tên thương mại"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 37,
+      "type": "single",
+      "topic": 1,
+      "original": "So sánh khả năng nhường proton của nitrophenol và phenol; giải thích dựa vào độ bền của base liên hợp.",
+      "refs": [
+        "A69"
+      ],
+      "answer": "Nitrophenol dễ cho proton hơn phenol. Nhóm –NO₂ hút electron, ổn định anion nitrophenolat so với phenolat nên làm tăng Ka và giảm pKa.",
+      "stem": "Nhóm nitro làm tăng tính acid của phenol do đâu?",
+      "options": [
+        "Ngăn hình thành phenolat",
+        "Đẩy electron mạnh vào anion",
+        "Ổn định base liên hợp",
+        "Làm tăng pKa"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 38,
+      "type": "single",
+      "topic": 1,
+      "original": "Đối với acid yếu, giải thích sự thay đổi tỷ lệ dạng ion hóa và không ion hóa khi pH môi trường lớn hơn pKa.",
+      "refs": [
+        "A73",
+        "A74"
+      ],
+      "answer": "Với HA đơn chức, [A⁻]/[HA] = 10^(pH−pKa). Khi pH > pKa, tỷ số lớn hơn 1 nên dạng ion hóa chiếm trên 50%; tăng mỗi đơn vị pH làm tỷ số tăng 10 lần.",
+      "stem": "Acid đơn chức ở pH = pKa + 1 có [A⁻]/[HA] bằng bao nhiêu?",
+      "options": [
+        "0,1",
+        "10",
+        "1",
+        "100"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 39,
+      "type": "single",
+      "topic": 1,
+      "original": "Dựa vào các nhóm chức trong cấu trúc, giải thích tính lưỡng tính của acid amin và protein.",
+      "refs": [
+        "A59",
+        "A60"
+      ],
+      "answer": "Acid amin có –COOH cho proton và –NH₂ nhận proton, có thể tồn tại ở dạng ion lưỡng cực. Protein có các đầu mạch và nhóm bên ion hóa được nên điện tích tổng thay đổi theo pH.",
+      "stem": "Cặp nhóm giải thích tính lưỡng tính của acid amin thông thường là gì?",
+      "options": [
+        "Ether và ester",
+        "Methyl và ethyl",
+        "Hai vòng phenyl",
+        "Amin và carboxyl"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 40,
+      "type": "single",
+      "topic": 1,
+      "original": "So với phenol, methylphenol dễ hay khó nhường proton hơn? Giải thích bằng hiệu ứng điện tử của nhóm thế.",
+      "refs": [
+        "A69"
+      ],
+      "answer": "Methylphenol thường khó cho proton hơn phenol. –CH₃ đẩy electron làm anion phenolat tương ứng kém bền hơn, vì vậy tính acid giảm và pKa tăng.",
+      "stem": "Thêm methyl vào phenol thường làm pKa thay đổi thế nào?",
+      "options": [
+        "Giảm do ổn định anion",
+        "Giảm do nhóm hút electron",
+        "Bằng 0",
+        "Tăng do nhóm đẩy electron"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 41,
+      "type": "single",
+      "topic": 1,
+      "original": "Giải thích ý nghĩa của việc xác định pKa của các nhóm chức trong phân tử dược chất ở những môi trường có pH khác nhau.",
+      "refs": [
+        "A63",
+        "A68",
+        "A73",
+        "A81"
+      ],
+      "answer": "So sánh pH tại từng nơi với pKa của các nấc ion hóa để xác định dạng chiếm ưu thế và điện tích. Dữ liệu này giúp dự đoán độ tan, khuếch tán và tương tác với đích.",
+      "stem": "Muốn dự đoán dạng ion hóa ở từng dịch cơ thể cần so sánh gì?",
+      "options": [
+        "Thể tích và nhiệt độ nóng chảy",
+        "logP và thời hạn dùng",
+        "Khối lượng và liều",
+        "pH tại chỗ và pKa"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 42,
+      "type": "single",
+      "topic": 1,
+      "original": "Trình bày mối liên hệ giữa pKa, trạng thái ion hóa và khả năng hấp thu thuốc qua màng sinh học.",
+      "refs": [
+        "A40",
+        "A73",
+        "A81"
+      ],
+      "answer": "Tại pH xác định, pKa quyết định tỷ lệ dạng mang điện. Dạng trung hòa thường qua lớp lipid tốt hơn, còn ion hóa thường thuận lợi cho tan trong nước. Hấp thu thực tế phụ thuộc cả hai và cơ chế vận chuyển.",
+      "stem": "Dạng nào thường qua màng lipid tốt hơn bằng khuếch tán thụ động?",
+      "options": [
+        "Anion hóa trị hai",
+        "Dạng hydrat hóa mạnh nhất",
+        "Cation hóa trị hai",
+        "Dạng trung hòa"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 43,
+      "type": "single",
+      "topic": 1,
+      "original": "Nêu khoảng pH của dịch dạ dày lúc đói và cho biết ý nghĩa của môi trường này khi xem xét sự ion hóa của thuốc.",
+      "refs": [
+        "A63",
+        "A74",
+        "A77"
+      ],
+      "answer": "Dịch vị lúc đói thường có pH khoảng 1–2. Khi pH thấp hơn pKa, acid yếu thiên về HA trung hòa còn base yếu thiên về BH⁺, do đó hai loại có xu hướng thấm khác nhau.",
+      "stem": "pH dịch vị lúc đói theo bài giảng là bao nhiêu?",
+      "options": [
+        "1–2",
+        "7,35–7,45",
+        "6–7",
+        "4–5"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 44,
+      "type": "single",
+      "topic": 1,
+      "original": "Nêu giá trị pH sinh lý điển hình của huyết tương và giải thích ý nghĩa khi đánh giá trạng thái ion hóa của dược chất trong máu.",
+      "refs": [
+        "A63",
+        "A73",
+        "A102"
+      ],
+      "answer": "Lấy pH huyết tương xấp xỉ 7,4. So sánh với pKa để tính tỷ lệ các dạng trong máu; logD₇,₄ phản ánh cả phần ion hóa lẫn phần trung hòa ở pH này.",
+      "stem": "Mốc pH thường dùng để đánh giá phân bố trong huyết tương là gì?",
+      "options": [
+        "1,5",
+        "7,4",
+        "5,0",
+        "9,0"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 45,
+      "type": "single",
+      "topic": 1,
+      "original": "So sánh khả năng khuếch tán thụ động qua màng lipid của dạng ion hóa và dạng không ion hóa của thuốc.",
+      "refs": [
+        "A41",
+        "A42",
+        "A81"
+      ],
+      "answer": "Dạng trung hòa thường dễ phân bố vào lõi lipid và khuếch tán qua màng. Dạng mang điện tương tác mạnh với nước nên thường thấm thụ động kém hơn; vận chuyển nhờ protein là cơ chế khác.",
+      "stem": "Vì sao ion thường thấm thụ động kém?",
+      "options": [
+        "Luôn có kích thước nhỏ hơn",
+        "Khó phân bố từ nước vào lõi lipid",
+        "Luôn có logP cao",
+        "Không tương tác với nước"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 46,
+      "type": "single",
+      "topic": 1,
+      "original": "Mô tả đặc điểm điện ly của HCl trong nước và liên hệ với độ mạnh của acid.",
+      "refs": [
+        "A58",
+        "A64"
+      ],
+      "answer": "Áp dụng tiêu chí điện ly: HCl chuyển gần hết thành H₃O⁺ và Cl⁻ trong nước loãng. Cân bằng nghiêng mạnh về sản phẩm, phù hợp với acid mạnh.",
+      "stem": "Dung dịch HCl loãng 0,01 M cho [H₃O⁺] xấp xỉ bao nhiêu?",
+      "options": [
+        "0,1 M",
+        "0,01 M",
+        "0,0001 M",
+        "1 M"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 47,
+      "type": "single",
+      "topic": 1,
+      "original": "Giải thích sự khác nhau về đặc điểm phân ly trong nước giữa acid yếu như acid acetic và acid mạnh.",
+      "refs": [
+        "A58",
+        "A64",
+        "A71"
+      ],
+      "answer": "Acid mạnh chuyển proton cho nước gần như hoàn toàn; CH₃COOH còn nhiều phân tử chưa phân ly do cân bằng thuận nghịch. Ở cùng nồng độ thông thường, acid acetic cho ít H₃O⁺ hơn HCl.",
+      "stem": "So với HCl cùng nồng độ 0,1 M, acid acetic có đặc điểm nào?",
+      "options": [
+        "Không tạo H₃O⁺",
+        "Cùng pH vì đều đơn chức",
+        "Ít H₃O⁺ hơn và pH cao hơn",
+        "Nhiều H₃O⁺ hơn và pH thấp hơn"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 48,
+      "type": "single",
+      "topic": 1,
+      "original": "Levothyroxin (T4) có các giá trị pKa là 4,50; 7,80 và 10,20. Từ các dữ kiện này, nhận xét về đặc điểm ion hóa của các nhóm chức trong phân tử.",
+      "refs": [
+        "A68",
+        "A73"
+      ],
+      "answer": "Theo hình T4: pKa 4,50 ứng với –COOH, 7,80 với –OH phenol và 10,20 với dạng proton hóa của amin. Khi tăng pH, các nhóm lần lượt ưu tiên mất H⁺ theo thứ tự trên.",
+      "stem": "Theo hình levothyroxin, pKa 7,80 thuộc nhóm nào?",
+      "options": [
+        "Amoni –NH₃⁺",
+        "Ether nối hai vòng",
+        "OH phenol",
+        "Carboxyl"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 49,
+      "type": "single",
+      "topic": 1,
+      "original": "Giải thích ý nghĩa của việc levothyroxin có nhiều giá trị pKa đối với sự tồn tại của các dạng ion hóa ở các môi trường có pH khác nhau.",
+      "refs": [
+        "A68",
+        "A73",
+        "A79"
+      ],
+      "answer": "Suy ra từ ba nấc của T4: khi pH tăng qua 4,50; 7,80; 10,20, điện tích tổng của dạng ưu thế lần lượt chuyển +1 → 0 (ion lưỡng cực) → −1 → −2. Gần mỗi pKa có hai dạng kế tiếp cùng hiện diện đáng kể.",
+      "stem": "Ở pH 6, dạng T4 ưu thế có điện tích tổng nào theo dữ kiện đề?",
+      "options": [
+        "−1",
+        "+1",
+        "0, dạng ion lưỡng cực",
+        "−2"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 50,
+      "type": "single",
+      "topic": 1,
+      "original": "Phân tích vai trò của pKa đối với dược động học và khả năng tương tác của dược chất với đích tác dụng.",
+      "refs": [
+        "A40",
+        "A65",
+        "A81",
+        "A92"
+      ],
+      "answer": "pKa và pH chi phối tỷ lệ dạng ion hóa, qua đó ảnh hưởng hòa tan, hấp thu, phân bố và khả năng thải trừ. Điện tích tại vị trí gắn còn ảnh hưởng tương tác ion với đích, như ở physostigmin.",
+      "stem": "pKa có thể ảnh hưởng đồng thời đến những gì?",
+      "options": [
+        "Thấm màng và gắn đích",
+        "Chỉ khối lượng phân tử",
+        "Chỉ màu dung dịch",
+        "Chỉ số nguyên tử carbon"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 51,
+      "type": "single",
+      "topic": 1,
+      "original": "Giải thích nguyên nhân clordiazepoxid hydroclorid có thể hấp thu chậm sau khi tiêm bắp, dựa vào sự thay đổi dạng tồn tại của dược chất.",
+      "refs": [
+        "A90"
+      ],
+      "answer": "Muối hydroclorid tan trong dung dịch acid. Khi tiêm vào mô có pH khoảng 7,4 cao hơn pKa ≈ 4,5, cân bằng chuyển sang base tự do ít tan. Thuốc có thể kết tủa và phải hòa tan trở lại nên hấp thu chậm.",
+      "stem": "Vì sao clordiazepoxid hydroclorid có thể hấp thu chậm ở cơ?",
+      "options": [
+        "Muối luôn ion hóa hoàn toàn ở mô",
+        "Base tự do ít tan kết tủa tại chỗ",
+        "pH mô thấp hơn nhiều so với pKa",
+        "Thuốc bị chuyển hóa bước đầu ở ruột"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 52,
+      "type": "single",
+      "topic": 1,
+      "original": "Dựa vào cân bằng acid–base của physostigmin, hãy giải thích vì sao khi thay đổi độ acid của dung dịch, mức độ ức chế enzym acetylcholinesterase có thể khác nhau.",
+      "refs": [
+        "A73",
+        "A92"
+      ],
+      "answer": "Physostigmin là base yếu: B + H⁺ ⇌ BH⁺. Tăng độ acid làm tăng phần BH⁺. Hai dạng có điện tích và khả năng tương tác với acetylcholinesterase khác nhau nên mức ức chế có thể đổi theo pH.",
+      "stem": "Khi giảm pH, cân bằng physostigmin dịch theo hướng nào?",
+      "options": [
+        "Không đổi tỷ lệ B/BH⁺",
+        "Tăng tỷ lệ BH⁺",
+        "Chỉ tạo anion",
+        "Tăng tỷ lệ B tự do"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 53,
+      "type": "single",
+      "topic": 1,
+      "original": "Dựa vào cấu trúc của nhóm amoni bậc IV, giải thích đặc điểm ion hóa của các dẫn chất physostigmin chứa nhóm chức này khi pH thay đổi.",
+      "refs": [
+        "A92"
+      ],
+      "answer": "N của R₄N⁺ đã có bốn liên kết với các nhóm hữu cơ, không có N–H để mất proton như R₃NH⁺. Tâm này giữ điện tích +1 trong khoảng pH khảo sát.",
+      "stem": "Tâm amoni bậc IV thay đổi thế nào theo pH thông thường?",
+      "options": [
+        "Chuyển thành anion",
+        "Trung hòa ở pH 7",
+        "Giữ điện tích +1",
+        "Mất H⁺ tạo amin trung hòa"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 54,
+      "type": "single",
+      "topic": 1,
+      "original": "Mô tả đặc điểm pH của môi trường ngoại bào khối u ung thư.",
+      "refs": [
+        "A94"
+      ],
+      "answer": "Ngoại bào của nhiều khối u có tính acid hơn mô bình thường. Ở đó base yếu dễ nhận proton, tăng tỷ lệ BH⁺ và có thể khó khuếch tán vào tế bào hơn.",
+      "stem": "Đặc điểm thường gặp của ngoại bào khối u là gì?",
+      "options": [
+        "Luôn kiềm mạnh",
+        "pH luôn đúng 7,4",
+        "pH thấp hơn mô bình thường",
+        "Không có proton"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 55,
+      "type": "single",
+      "topic": 2,
+      "original": "Nêu hai thông số lý hóa thường được xem xét đồng thời để đánh giá tính thân dầu và sự ion hóa của dược chất; giải thích ý nghĩa của chúng.",
+      "refs": [
+        "A99",
+        "A100"
+      ],
+      "answer": "logP biểu thị mức ưu tiên pha dầu của phân tử trung hòa; pKa cho biết xu hướng ion hóa khi đối chiếu với pH. Với thuốc ion hóa nên xét thêm logD ở pH cụ thể vì D tính tất cả các dạng.",
+      "stem": "Cặp nào mô tả lần lượt tính thân dầu của dạng trung hòa và cân bằng acid–base?",
+      "options": [
+        "logP và pKa",
+        "pKa và logP",
+        "ED₅₀ và logD",
+        "logS và IC₅₀"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 56,
+      "type": "single",
+      "topic": 2,
+      "original": "Khi sàng lọc nguyên liệu để bào chế thuốc tiêm dạng dung dịch nước, nên ưu tiên xu hướng thân dầu hay thân nước? Liên hệ với logP.",
+      "refs": [
+        "A40",
+        "A98",
+        "A99"
+      ],
+      "answer": "Ưu tiên chất thân nước, logP thấp (mốc gợi ý < 0 cho dung dịch tiêm). Vẫn phải kiểm tra độ tan thực ở nồng độ dự kiến, pH và dạng muối vì logP không trực tiếp đo độ tan.",
+      "stem": "Mốc logP nào được bài giảng gợi ý cho dung dịch tiêm nước?",
+      "options": [
+        "3–4",
+        "> 7",
+        "< 0",
+        "4–7"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 57,
+      "type": "single",
+      "topic": 2,
+      "original": "Trình bày khoảng logP thường được xem xét là thuận lợi đối với dược chất hấp thu qua đường uống và giải thích ý nghĩa của khoảng giá trị này.",
+      "refs": [
+        "A98",
+        "A106"
+      ],
+      "answer": "Khoảng tham khảo cho thuốc uống là logP 0–3; slide nêu riêng mốc hấp thu đường uống 1,8. Mức thân dầu vừa phải giúp cân bằng tan trong dịch tiêu hóa và thấm màng. Đây là chỉ dẫn sàng lọc.",
+      "stem": "Khoảng logP tham khảo cho dạng thuốc uống là gì?",
+      "options": [
+        "7–9",
+        "−6 đến −4",
+        "4–7",
+        "0–3"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 58,
+      "type": "single",
+      "topic": 2,
+      "original": "Phân tích những bất lợi có thể gặp về phân bố và thải trừ của một dược chất có logP rất cao (khoảng 4–7).",
+      "refs": [
+        "A98",
+        "A104"
+      ],
+      "answer": "Ở logP 4–7, chất có thể gắn mạnh với protein và phân bố vào mô mỡ, làm giảm phần tự do và tạo kho dự trữ. Thuốc có thể thải chậm và tích lũy nếu thanh thải không theo kịp.",
+      "stem": "Nguy cơ được lưu ý ở logP 4–7 là gì?",
+      "options": [
+        "Luôn thải hết ngay qua thận",
+        "Mất mọi tương tác thân dầu",
+        "Tích lũy mô mỡ",
+        "Không gắn protein"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 59,
+      "type": "single",
+      "topic": 1,
+      "original": "So sánh physostigmin với dẫn chất amoni bậc IV tương ứng về sự biến thiên khả năng ức chế acetylcholinesterase khi thay đổi độ acid của môi trường; giải thích.",
+      "refs": [
+        "A92"
+      ],
+      "answer": "Tỷ lệ proton hóa của physostigmin thay đổi theo pH nên khả năng ức chế enzym có thể thay đổi. Dẫn chất amoni bậc IV giữ điện dương nên trong ví dụ này hoạt tính ít phụ thuộc pH hơn.",
+      "stem": "Dẫn chất nào ít thay đổi điện tích trên N khi pH đổi?",
+      "options": [
+        "Amin bậc II",
+        "Amin bậc I",
+        "Amoni bậc IV",
+        "Amin bậc III"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 60,
+      "type": "single",
+      "topic": 1,
+      "original": "Ketoconazol là base yếu có pKa khoảng 6,4. Phân tích ảnh hưởng của pH âm đạo (3,8–4,5) đến mức độ ion hóa và khả năng khuếch tán thụ động của thuốc qua màng lipid.",
+      "refs": [
+        "A77",
+        "A81",
+        "A91"
+      ],
+      "answer": "Dùng pH 3,8–4,5 của đề và mô hình một nấc: %BH⁺ = 100/(1 + 10^(pH−6,4)). Kết quả lần lượt khoảng 99,75% và 98,76%; chỉ khoảng 0,25–1,24% trung hòa nên khuếch tán thụ động bị hạn chế.",
+      "stem": "Ketoconazol pKa 6,4 ở pH 3,8–4,5 có đặc điểm nào theo mô hình một nấc?",
+      "options": [
+        "Chủ yếu ở dạng anion",
+        "Trên 98% ở dạng BH⁺",
+        "Trên 98% ở dạng B",
+        "Hai dạng bằng nhau"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 61,
+      "type": "single",
+      "topic": 1,
+      "original": "Sulfamid kháng khuẩn là acid yếu có pKa khoảng 5. Giải thích ảnh hưởng của môi trường pH ở ruột đến trạng thái ion hóa và khả năng khuếch tán qua màng lipid của thuốc.",
+      "refs": [
+        "A76",
+        "A81",
+        "A93"
+      ],
+      "answer": "Với pKa 5 và pH ruột 7,5–8 theo bài, [A⁻]/[HA] ≈ 316–1.000. Khoảng 99,68–99,90% ion hóa nên ít HA có thể khuếch tán thuận lợi qua lớp lipid.",
+      "stem": "Sulfamid acid pKa 5 ở pH 8 có tỷ số [A⁻]/[HA] bằng bao nhiêu?",
+      "options": [
+        "10",
+        "1",
+        "0,001",
+        "1.000"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 62,
+      "type": "single",
+      "topic": 2,
+      "original": "Trình bày một hướng biến đổi nhóm thế trên dị vòng của sulfamid nhằm cải thiện tính thân dầu và khả năng hấp thu qua ruột trong khi vẫn duy trì hoạt tính kháng khuẩn.",
+      "refs": [
+        "A93"
+      ],
+      "answer": "Khảo sát gắn methyl hoặc methoxy trên dị vòng để tăng tính thân dầu. So sánh pKa, độ tan, tính thấm và hoạt tính kháng khuẩn; ưu tiên dẫn chất vẫn có pKa thích hợp quanh 5 và còn hoạt tính.",
+      "stem": "Biến đổi dị vòng sulfamid nào được bài giảng đề xuất?",
+      "options": [
+        "Thêm methyl hoặc methoxy",
+        "Loại bỏ toàn bộ dị vòng",
+        "Thêm hai sulfonat",
+        "Thêm amoni bậc IV"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 63,
+      "type": "single",
+      "topic": 1,
+      "original": "Giải thích đặc điểm tồn tại của các dạng ion hóa và không ion hóa của dược chất đơn chức có pKa khoảng 6–8 khi pH môi trường gần với pKa.",
+      "refs": [
+        "A73",
+        "A76",
+        "A77"
+      ],
+      "answer": "Khi pH = pKa, dạng ion và dạng trung hòa của chất đơn chức bằng nhau. Khi chênh 1 đơn vị, tỷ số là 10:1 hoặc 1:10, tương ứng khoảng 91% và 9%. Chỉ biết pKa trong khoảng 6–8 chưa đủ để kết luận 50%.",
+      "stem": "Khi nào hai dạng của một acid đơn chức có tỷ lệ 1:1?",
+      "options": [
+        "pH luôn bằng 7",
+        "pH = pKa",
+        "pH = pKa + 1",
+        "pH = pKa − 1"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 64,
+      "type": "single",
+      "topic": 2,
+      "original": "Giải thích mối liên hệ giữa logP rất cao, sự phân bố thuốc vào các mô và nguy cơ tích lũy trong cơ thể.",
+      "refs": [
+        "A98",
+        "A101",
+        "A104"
+      ],
+      "answer": "logP rất cao biểu thị sự ưu tiên pha lipid. Thuốc có thể vào mô mỡ rồi giải phóng chậm về máu. Khi dùng lặp lại mà lượng vào vượt lượng thải, nguy cơ tích lũy tăng.",
+      "stem": "Vì sao mô mỡ có thể giữ thuốc logP cao?",
+      "options": [
+        "Mô mỡ ngăn mọi phân bố",
+        "Mô mỡ luôn ion hóa mọi thuốc",
+        "Thuốc ưu tiên môi trường lipid",
+        "Thuốc không tan được trong lipid"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 65,
+      "type": "single",
+      "topic": 1,
+      "original": "Xác định yếu tố sinh lý tại vị trí sử dụng ketoconazol ở âm đạo có ảnh hưởng trực tiếp đến trạng thái ion hóa của thuốc; giải thích cơ sở.",
+      "refs": [
+        "A73",
+        "A91"
+      ],
+      "answer": "Yếu tố trực tiếp là pH dịch âm đạo. Khi pH thấp hơn pKa 6,4, [BH⁺]/[B] = 10^(6,4−pH) tăng khi môi trường acid hơn, nên phần trung hòa giảm.",
+      "stem": "Thông số tại chỗ trực tiếp chi phối proton hóa ketoconazol là gì?",
+      "options": [
+        "Thời gian bán thải",
+        "pH nước tiểu",
+        "pH dịch âm đạo",
+        "Thể tích huyết tương"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 66,
+      "type": "single",
+      "topic": 1,
+      "original": "Về nguyên lý cân bằng acid–base, đề xuất một cách thay đổi pH ngoại bào khối u để làm tăng tỷ lệ dạng không proton hóa của thuốc base yếu. Giải thích (chỉ xét nguyên lý lý hóa).",
+      "refs": [
+        "A77",
+        "A94"
+      ],
+      "answer": "Về lý hóa, tăng pH ngoại bào làm giảm [H⁺] và tăng [B]/[BH⁺] = 10^(pH−pKa). Tăng một đơn vị pH làm tỷ số này tăng 10 lần ở cùng pKa. Đây là giả thuyết mô hình.",
+      "stem": "Ở pKa cố định, cách nào tăng phần B của base yếu?",
+      "options": [
+        "Tăng pH ngoại bào",
+        "Giữ nguyên pH và chỉ tăng tổng lượng thuốc",
+        "Tăng nồng độ H⁺",
+        "Giảm pH ngoại bào"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 67,
+      "type": "single",
+      "topic": 2,
+      "original": "Phân tích xu hướng gắn protein, phân bố và thải trừ của dược chất có logP trong khoảng 4–7.",
+      "refs": [
+        "A98",
+        "A104"
+      ],
+      "answer": "Dạng rất thân dầu có xu hướng tăng gắn protein và phân bố vào mô giàu lipid, đôi khi dễ vào não. Phần gắn có thể làm giảm lượng tự do được lọc; tốc độ thải thực tế còn phụ thuộc chuyển hóa và độ thanh thải.",
+      "stem": "Nhận định nào hợp lý với logP 4–7?",
+      "options": [
+        "Hoàn toàn không qua màng",
+        "Luôn có thời gian bán thải ngắn",
+        "Có thể tăng gắn protein và lưu giữ ở mô",
+        "Chắc chắn thải hoàn toàn qua thận"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 68,
+      "type": "single",
+      "topic": 2,
+      "original": "Với dược chất có logP khoảng 3–4, đề xuất đường đưa thuốc phù hợp theo nguyên lý phân bố dầu – nước đã học; giải thích.",
+      "refs": [
+        "A98",
+        "A99"
+      ],
+      "answer": "Cân nhắc đường qua da vì logP 3–4 thuận lợi cho phân bố vào hàng rào giàu lipid. Cần kiểm tra thêm độ tan, kích thước và khả năng rời lớp sừng vào mô bên dưới.",
+      "stem": "Bảng định hướng gắn logP 3–4 với đường nào?",
+      "options": [
+        "Uống ở mốc 1,8",
+        "Tiêm dung dịch nước",
+        "Qua da",
+        "Dưới lưỡi ở mốc 5,5"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 69,
+      "type": "single",
+      "topic": 0,
+      "original": "Giả sử đã có một chất dẫn có hoạt tính nhưng chưa tối ưu. Hãy đề xuất quy trình nghiên cứu SAR để biến đổi cấu trúc, đánh giá hoạt tính và lựa chọn dẫn chất triển vọng.",
+      "refs": [
+        "A11",
+        "A14",
+        "A30",
+        "A104"
+      ],
+      "answer": "Đo hoạt tính lead làm mốc, xác định phần cần giữ, tạo dãy thay từng nhóm hoặc vị trí. Đo lại trên cùng phép thử, đối chiếu IC₅₀, chọn lọc, độ tan, tính thấm và độc tính. Chọn chất có cân bằng tốt rồi lặp vòng tối ưu.",
+      "stem": "Sau khi tổng hợp dãy dẫn chất nên làm gì để rút ra SAR?",
+      "options": [
+        "Thử cùng điều kiện và đối chiếu với lead",
+        "Chỉ so sánh khối lượng",
+        "Chọn chất có nhiều carbon nhất",
+        "Đổi đích cho từng chất"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 70,
+      "type": "single",
+      "topic": 3,
+      "original": "Một enzym có ion kim loại tại vị trí hoạt động. Hãy đề xuất đặc điểm nhóm chức cần khảo sát trong thiết kế chất ức chế enzym và giải thích cơ sở tương tác.",
+      "refs": [
+        "B4",
+        "A57"
+      ],
+      "answer": "Khảo sát nhóm có nguyên tử cho đôi electron để phối trí ion kim loại. Ví dụ hydroxamat có thể phối trí Zn²⁺ ở HDAC. Thay đổi chiều dài đoạn nối và phần ở cửa túi để định hướng nhóm phối trí, sau đó kiểm tra chọn lọc.",
+      "stem": "Nhóm nào được nêu để phối trí Zn²⁺ tại HDAC?",
+      "options": [
+        "tert-Butyl",
+        "Phenyl không thế",
+        "Hydroxamat",
+        "Methyl"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 71,
+      "type": "single",
+      "topic": 1,
+      "original": "Cho HA có pKa bằng 4. Hãy so sánh tỷ số [A⁻]/[HA] ở hai môi trường có pH lần lượt là 1,5 và 8,0; từ đó nhận xét tỷ lệ phân tử trung hòa.",
+      "refs": [
+        "A73",
+        "A76"
+      ],
+      "answer": "[A⁻]/[HA] = 10^(pH−4). Ở pH 1,5: 10^(−2,5) ≈ 0,00316 nên HA ≈ 99,68%. Ở pH 8,0: 10⁴ = 10.000 nên HA ≈ 0,010%. Tính %HA bằng 100/(1 + tỷ số).",
+      "stem": "Với pKa 4, tỷ số [A⁻]/[HA] tại pH 1,5 rồi 8 là gì?",
+      "options": [
+        "0,0316 và 100",
+        "1 và 1",
+        "316 và 0,0001",
+        "0,00316 và 10.000"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 72,
+      "type": "single",
+      "topic": 1,
+      "original": "Cần chọn một acid đơn proton sao cho HA chiếm ưu thế trong môi trường pH 1,5 còn A⁻ chiếm ưu thế rõ rệt tại pH 7,5. Đề xuất khoảng pKa hợp lý để đáp ứng yêu cầu này.",
+      "refs": [
+        "A73",
+        "A76"
+      ],
+      "answer": "Điều kiện tối thiểu: 1,5 < pKa < 7,5. Nếu chọn tiêu chí ưu thế rõ là tỷ số ≥ 10:1 ở cả hai đầu, khoảng phù hợp là 2,5–6,5. Ví dụ pKa 4,5 cho tỷ số dạng ưu thế so với dạng kia là 1.000:1 ở mỗi đầu.",
+      "stem": "pKa nào giúp HA trội ở pH 1,5 và A⁻ trội ở 7,5 với tỷ số ít nhất 10:1 ở cả hai?",
+      "options": [
+        "8,0",
+        "4,5",
+        "1,0",
+        "7,4"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 73,
+      "type": "single",
+      "topic": 1,
+      "original": "Một acid yếu có pKa = 6,0. Tính tỷ lệ phần trăm dạng ion hóa và không ion hóa ở pH 8,0.",
+      "refs": [
+        "A76"
+      ],
+      "answer": "[A⁻]/[HA] = 10^(8−6) = 100. Ion A⁻ chiếm 100/101 × 100% ≈ 99,01%; HA chiếm 1/101 × 100% ≈ 0,99%.",
+      "stem": "Acid pKa 6 ở pH 8 có bao nhiêu phần trăm ion hóa?",
+      "options": [
+        "99,01%",
+        "90,91%",
+        "50%",
+        "0,99%"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 74,
+      "type": "single",
+      "topic": 1,
+      "original": "Một base yếu có pKa = 7,0 (pKa của acid liên hợp). Tính tỷ lệ dạng ion hóa và không ion hóa ở pH 5,0.",
+      "refs": [
+        "A77"
+      ],
+      "answer": "[BH⁺]/[B] = 10^(7−5) = 100. Phần ion BH⁺ là 100/101 ≈ 99,01%; phần B trung hòa là 1/101 ≈ 0,99%.",
+      "stem": "Base pKa 7 ở pH 5 có bao nhiêu phần trăm BH⁺?",
+      "options": [
+        "50%",
+        "9,09%",
+        "99,01%",
+        "0,99%"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 75,
+      "type": "single",
+      "topic": 1,
+      "original": "Một base yếu có pKa = 7,0 (pKa của acid liên hợp). Xác định dạng tồn tại chiếm ưu thế và tính tỷ lệ tương ứng ở pH 9,0.",
+      "refs": [
+        "A77"
+      ],
+      "answer": "[B]/[BH⁺] = 10^(9−7) = 100. Dạng B không ion hóa chiếm khoảng 99,01%, còn BH⁺ chiếm khoảng 0,99%.",
+      "stem": "Dạng nào trội ở pH 9 với base pKa 7?",
+      "options": [
+        "B khoảng 90,91%",
+        "Hai dạng bằng nhau",
+        "B khoảng 99,01%",
+        "BH⁺ khoảng 99,01%"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 76,
+      "type": "single",
+      "topic": 1,
+      "original": "Một thuốc chống ung thư là base yếu có khả năng thấm qua màng kém trong môi trường ngoại bào khối u có pH thấp. Hãy đề xuất hướng điều chỉnh pKa bằng biến đổi cấu trúc để cải thiện tỷ lệ dạng không ion hóa và giải thích.",
+      "refs": [
+        "A77",
+        "A94",
+        "B27"
+      ],
+      "answer": "Giảm pKa của BH⁺ để tăng [B]/[BH⁺] ở cùng pH. Có thể khảo sát nhóm hút electron gần tâm base nhằm giảm khả năng nhận proton; cần đo lại pKa, độ tan, tính thấm và hoạt tính để kiểm chứng.",
+      "stem": "Ở pH khối u cố định, biến đổi nào làm tăng phần base tự do?",
+      "options": [
+        "Giữ pKa và chỉ tăng nồng độ toàn phần",
+        "Tạo amoni bậc IV",
+        "Giảm pKa của BH⁺",
+        "Tăng pKa của BH⁺"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 77,
+      "type": "single",
+      "topic": 4,
+      "original": "Nêu hạn chế về dược lực học của dichloroisoproterenol (DCI) trong lịch sử phát triển các thuốc chẹn beta.",
+      "refs": [
+        "B85"
+      ],
+      "answer": "DCI đối kháng thụ thể β nhưng còn hoạt tính giao cảm nội tại (ISA), tức vẫn kích hoạt thụ thể một phần. Điều này hạn chế tác dụng khi cần chẹn β thuần túy.",
+      "stem": "Hạn chế dược lực học của DCI là gì?",
+      "options": [
+        "Hoàn toàn không gắn β",
+        "Chỉ ức chế kênh kali",
+        "Còn chủ vận từng phần",
+        "Chỉ đối kháng α₁"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 78,
+      "type": "single",
+      "topic": 4,
+      "original": "Xác định dị vòng thơm có trong cấu trúc tazolol thay cho nhân benzen.",
+      "refs": [
+        "B87"
+      ],
+      "answer": "Tazolol dùng nhân thiazol, dị vòng thơm năm cạnh chứa N và S, thay nhân benzen.",
+      "stem": "Dị vòng nào có trong tazolol?",
+      "options": [
+        "Indol",
+        "Furan",
+        "Thiazol",
+        "Pyridin"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 79,
+      "type": "single",
+      "topic": 4,
+      "original": "Viết hai khung cấu trúc chung arylethanolamin và aryloxypropanolamin; xác định số nguyên tử carbon của mạch nhánh nối phần nhân thơm với amin bậc II.",
+      "refs": [
+        "B86"
+      ],
+      "answer": "Arylethanolamin: Ar–CH(OH)–CH₂–NH–R có 2 carbon. Aryloxypropanolamin: Ar–O–CH₂–CH(OH)–CH₂–NH–R có 3 carbon. Không tính O cầu nối, carbon vòng hoặc R trên N.",
+      "stem": "Mạch nối Ar với N của arylethanolamin và aryloxypropanolamin có lần lượt bao nhiêu carbon?",
+      "options": [
+        "2 và 2",
+        "2 và 3",
+        "3 và 4",
+        "3 và 2"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 80,
+      "type": "single",
+      "topic": 4,
+      "original": "Nêu loại tương tác chủ yếu giữa phần nhân thơm (Ar) của thuốc chẹn beta với thụ thể adrenergic.",
+      "refs": [
+        "B87"
+      ],
+      "answer": "Nhân thơm tiếp xúc với vùng thân dầu của túi thụ thể, chủ yếu qua tương tác kỵ nước và lực van der Waals. Kích thước vòng phải phù hợp không gian gắn.",
+      "stem": "Tương tác chính của Ar với thụ thể là gì?",
+      "options": [
+        "Liên kết ion do Ar proton hóa",
+        "Liên kết cộng hóa trị không hồi phục",
+        "Phối trí kim loại bắt buộc",
+        "Kỵ nước và van der Waals"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 81,
+      "type": "single",
+      "topic": 5,
+      "original": "Nêu một ví dụ về thuốc chẹn beta được chuyển hóa ở gan có sự tham gia của enzym CYP2D6.",
+      "refs": [
+        "B99",
+        "B100"
+      ],
+      "answer": "Metoprolol được chuyển hóa ở gan với sự tham gia của CYP2D6. Ức chế enzym này có thể làm tăng nồng độ thuốc mẹ.",
+      "stem": "Thuốc nào có chuyển hóa qua CYP2D6 được nêu trong ví dụ với paroxetin?",
+      "options": [
+        "Atenolol",
+        "Sotalol",
+        "Nadolol",
+        "Metoprolol"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 82,
+      "type": "single",
+      "topic": 4,
+      "original": "Xác định khung cấu trúc hóa học và loại nhân thơm của propranolol.",
+      "refs": [
+        "B86",
+        "B87",
+        "B97"
+      ],
+      "answer": "Propranolol thuộc nhóm aryloxypropanolamin. Phần Ar là nhân naphthalen gồm hai vòng thơm ngưng tụ, nối với mạch propanolamin qua oxy.",
+      "stem": "Cặp khung và nhân nào đúng cho propranolol?",
+      "options": [
+        "Aryloxypropanolamin – naphthalen",
+        "Arylethanolamin – naphthalen",
+        "Aryloxypropanolamin – thiazol",
+        "Arylethanolamin – phenyl"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 83,
+      "type": "single",
+      "topic": 5,
+      "original": "Kể tên một thuốc chẹn beta có tính thân nước cao, với logP nhỏ hơn 0,5.",
+      "refs": [
+        "B95"
+      ],
+      "answer": "Atenolol có logP 0,22; sotalol có logP −0,06. Cả hai đều dưới 0,5. Nadolol cũng tương đối thân nước nhưng bảng ghi 0,99.",
+      "stem": "Thuốc nào có logP dưới 0,5 theo bảng bài giảng?",
+      "options": [
+        "Propranolol",
+        "Atenolol",
+        "Carvedilol",
+        "Nadolol"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 84,
+      "type": "single",
+      "topic": 5,
+      "original": "Trong nhóm thuốc đối kháng thụ thể beta đã học, hãy lấy ví dụ một hoạt chất bị bất hoạt nhanh do thủy phân và nêu nhóm chức liên quan cùng giá trị t₁/₂ gần đúng.",
+      "refs": [
+        "B98"
+      ],
+      "answer": "Esmolol có nhóm ester –COOCH₃ trên nhánh gắn vòng phenyl. Esterase trong máu thủy phân nhanh nhóm này, làm mất nhanh tác dụng của thuốc mẹ; t½ khoảng 9 phút.",
+      "stem": "Cặp thuốc và đặc điểm nào đúng?",
+      "options": [
+        "Esmolol – ester, t½ khoảng 9 phút",
+        "Atenolol – ester, t½ 9 phút",
+        "Nadolol – ester, t½ 9 phút",
+        "Esmolol – amid, t½ 9 giờ"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 85,
+      "type": "single",
+      "topic": 5,
+      "original": "Metoprolol có thể được dùng dưới nhiều dạng muối. Hãy xác định nguyên liệu thường gặp trong hệ viên ER/XL.",
+      "refs": [
+        "B99"
+      ],
+      "answer": "Metoprolol succinat thường dùng trong hệ viên giải phóng kéo dài ER/XL. Chính hệ kiểm soát giải phóng góp phần duy trì tác dụng suốt khoảng liều.",
+      "stem": "Muối metoprolol thường gặp trong viên ER/XL là gì?",
+      "options": [
+        "Hydroclorid",
+        "Phosphat",
+        "Citrat",
+        "Succinat"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 86,
+      "type": "single",
+      "topic": 4,
+      "original": "Phân tích ảnh hưởng của việc thay cầu nối –O–CH₂– trong khung aryloxypropanolamin bằng –S–CH₂– hoặc –CH₂–CH₂– đến hoạt tính chẹn beta.",
+      "refs": [
+        "B90"
+      ],
+      "answer": "Trong dãy khảo sát, thay –O–CH₂– bằng –S–CH₂– hoặc –CH₂–CH₂– đều làm giảm đối kháng β. Hai thay đổi làm khác đặc tính điện tử và hình học của cầu nối.",
+      "stem": "So với –O–CH₂–, hai cầu –S–CH₂– và –CH₂–CH₂– cho xu hướng nào?",
+      "options": [
+        "Cả hai luôn giữ nguyên tác dụng",
+        "Chỉ cầu lưu huỳnh tăng hoạt tính",
+        "Cả hai tăng hoạt tính",
+        "Cả hai giảm hoạt tính"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 87,
+      "type": "single",
+      "topic": 4,
+      "original": "So sánh xu hướng ảnh hưởng của các vị trí ortho, meta và para trên vòng phenyl đến hoạt tính chẹn beta chung của dãy dẫn chất phenoxypropanolamin.",
+      "refs": [
+        "B88",
+        "B89"
+      ],
+      "answer": "Với Cl, NO₂, CH₃, OCH₃ hoặc OC₆H₅, hoạt lực thường giảm theo ortho > meta > para. Ví dụ Cl: 5 > 0,52 > 0,085. Dãy acetamido là ngoại lệ; cần phân biệt hoạt lực chung với chọn lọc β₁.",
+      "stem": "Trong dãy thế Cl, thứ tự hoạt lực giảm dần là gì?",
+      "options": [
+        "para > meta > ortho",
+        "meta > ortho > para",
+        "ortho > para > meta",
+        "ortho > meta > para"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 88,
+      "type": "single",
+      "topic": 5,
+      "original": "Xét atenolol, nadolol và sotalol: hãy liên hệ độ ưa nước với khả năng phân bố vào não, mức độ biến đổi sinh học và con đường đào thải.",
+      "refs": [
+        "B94",
+        "B96",
+        "E",
+        "F"
+      ],
+      "answer": "Atenolol, nadolol và sotalol tương đối thân nước, ít qua hàng rào máu–não, ít chuyển hóa và thải nhiều qua thận dưới dạng nguyên vẹn. Giảm chức năng thận có thể làm tăng phơi nhiễm.",
+      "stem": "Đặc điểm chung của atenolol, nadolol và sotalol là gì?",
+      "options": [
+        "Vào não nhiều, thải chủ yếu qua mật",
+        "Chuyển hóa bước đầu rất mạnh",
+        "Ít vào não, thải nhiều qua thận",
+        "Bị esterase máu thủy phân trong vài phút"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 89,
+      "type": "single",
+      "topic": 5,
+      "original": "Giải thích mối liên hệ giữa tính thân dầu của thuốc chẹn beta, khả năng qua hàng rào máu–não và các tác dụng không mong muốn trên hệ thần kinh trung ương.",
+      "refs": [
+        "B94",
+        "B97"
+      ],
+      "answer": "Thuốc thân dầu như propranolol thường qua hàng rào máu–não dễ hơn. Phơi nhiễm ở não tăng có thể làm tăng nguy cơ tác dụng bất lợi trung ương, chẳng hạn rối loạn giấc ngủ như tình huống câu 119.",
+      "stem": "Vì sao propranolol có thể gây tác dụng trung ương?",
+      "options": [
+        "Chỉ tồn tại ở dạng amoni bậc IV",
+        "Tính thân dầu thuận lợi cho thuốc vào não",
+        "Chỉ thải qua thận",
+        "Hoàn toàn không qua màng lipid"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 90,
+      "type": "single",
+      "topic": 5,
+      "original": "Sotalol có logP = −0,06. Nhận xét tính thân dầu/thân nước và dự đoán đường thải trừ, dạng thải trừ chủ yếu của thuốc.",
+      "refs": [
+        "B95",
+        "B96"
+      ],
+      "answer": "logP −0,06 tương ứng P ≈ 0,87, cho thấy dạng trung hòa hơi ưu tiên nước. Dữ liệu sotalol xác nhận thuốc thải chủ yếu qua thận dưới dạng không đổi.",
+      "stem": "Sotalol thải trừ chủ yếu như thế nào?",
+      "options": [
+        "Qua mật, chủ yếu chất liên hợp",
+        "Qua da, dạng ester",
+        "Qua phổi, dạng bay hơi",
+        "Qua thận, dạng không đổi"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 91,
+      "type": "single",
+      "topic": 5,
+      "original": "Nadolol có thời gian bán thải khoảng 16–24 giờ. Phân tích ý nghĩa của đặc điểm này đối với lựa chọn dạng viên và số lần dùng thuốc trong ngày.",
+      "refs": [
+        "B96",
+        "F"
+      ],
+      "answer": "t½ 16–24 giờ làm nồng độ nadolol giảm tương đối chậm, thuận lợi cho viên thông thường dùng một lần mỗi ngày. Không nhất thiết cần hệ kéo dài chỉ để đạt khoảng liều này; cần xét chức năng thận.",
+      "stem": "t½ 16–24 giờ của nadolol thuận lợi cho lựa chọn nào?",
+      "options": [
+        "Bắt buộc dùng viên bao tan trong ruột",
+        "Chỉ có thể tiêm truyền liên tục",
+        "Bắt buộc dùng mỗi giờ",
+        "Viên thông thường dùng một lần/ngày"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 92,
+      "type": "single",
+      "topic": 5,
+      "original": "Propranolol có thể được hấp thu qua ruột nhưng lượng thuốc nguyên vẹn vào tuần hoàn chung tương đối thấp. Giải thích hiện tượng này.",
+      "refs": [
+        "B95",
+        "B97"
+      ],
+      "answer": "Propranolol hấp thu tốt qua ruột nhưng bị chuyển hóa bước đầu mạnh ở gan trước khi vào tuần hoàn chung. Do đó sinh khả dụng đường uống F chỉ khoảng 10–40% theo bảng.",
+      "stem": "Nguyên nhân chính làm F đường uống propranolol thấp là gì?",
+      "options": [
+        "Chuyển hóa bước đầu mạnh",
+        "Không được hấp thu qua ruột",
+        "Không hòa tan ở bất kỳ pH nào",
+        "Thủy phân nhanh bởi esterase máu"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 93,
+      "type": "single",
+      "topic": 5,
+      "original": "Quan sát công thức nadolol trong bài giảng: chỉ ra những nhóm chức phân cực đặc trưng và giải thích ảnh hưởng của chúng đến ái lực với pha nước.",
+      "refs": [
+        "B86",
+        "B96"
+      ],
+      "answer": "Nadolol có hai –OH ở vị trí cis trên vòng tetrahydronaphthalen, thêm –OH mạch nhánh, oxy ether và amin có thể proton hóa. Các tâm tạo liên kết hydro và dạng tích điện tăng tương tác với nước.",
+      "stem": "Đặc điểm nổi bật trên hệ vòng của nadolol là gì?",
+      "options": [
+        "Hai nhóm methyl dạng trans",
+        "Hai ester methyl",
+        "Hai OH dạng cis",
+        "Hai nhóm nitro"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 94,
+      "type": "single",
+      "topic": 4,
+      "original": "Xác định nhóm chức trên mạch nhánh aryloxypropanolamin có vai trò quan trọng trong tạo liên kết hydro với thụ thể adrenergic; giải thích vai trò của nhóm chức đó.",
+      "refs": [
+        "B91"
+      ],
+      "answer": "–OH tự do tại Cβ trên mạch nhánh có thể tạo liên kết hydro với thụ thể, giúp định hướng và giữ ligand trong túi gắn. Che nhóm này thường làm giảm hoạt tính trực tiếp.",
+      "stem": "Nhóm nào ở Cβ đặc biệt quan trọng với liên kết hydro?",
+      "options": [
+        "Phenyl",
+        "Hydroxyl tự do",
+        "Methyl",
+        "Chlor"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 95,
+      "type": "single",
+      "topic": 4,
+      "original": "So sánh hoạt lực chẹn beta của hai đồng phân quang học R và S tại carbon mang nhóm –OH trong các dẫn chất aryloxypropanolamin điển hình.",
+      "refs": [
+        "B91",
+        "B73"
+      ],
+      "answer": "Ở các aryloxypropanolamin điển hình, đồng phân S tại carbon mang OH thường mạnh hơn R do phù hợp hơn với hình học của vị trí gắn. Quy luật ký hiệu này không áp dụng nguyên xi cho arylethanolamin.",
+      "stem": "Cấu hình nào thường có hoạt lực cao hơn ở aryloxypropanolamin?",
+      "options": [
+        "S tại carbon mang OH",
+        "Hai cấu hình luôn bằng nhau",
+        "Chỉ hỗn hợp racemic mới có hoạt tính",
+        "R tại carbon mang OH"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 96,
+      "type": "single",
+      "topic": 3,
+      "original": "Giải thích vai trò của nhóm alkyl phân nhánh cồng kềnh như isopropyl hoặc tert-butyl gắn trên nitơ đối với tương tác và tính chọn lọc trên thụ thể beta so với alpha.",
+      "refs": [
+        "B15",
+        "B92"
+      ],
+      "answer": "Isopropyl hoặc tert-butyl trên N có thể lấp vùng kỵ nước của thụ thể β tốt hơn nhóm nhỏ, tăng ưu tiên β so với α. Điều này chưa đủ để xác định chọn lọc β₁ so với β₂.",
+      "stem": "Tăng kích thước alkyl phân nhánh trên N thường tạo ưu tiên nào?",
+      "options": [
+        "Chỉ α₂",
+        "α hơn β",
+        "β hơn α",
+        "Chỉ β₁ trong mọi dãy"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 97,
+      "type": "single",
+      "topic": 4,
+      "original": "Vì sao việc ưu tiên đối kháng thụ thể beta ở tim có thể hạn chế một số bất lợi trên đường hô hấp? Liên hệ với sự phân bố của β₁ và β₂.",
+      "refs": [
+        "B84"
+      ],
+      "answer": "β₁ tập trung ở tim, còn β₂ ở cơ trơn phế quản. Ưu tiên chẹn β₁ giúp giảm tác động lên β₂, nhờ đó có thể giảm nguy cơ co thắt phế quản. Tính chọn lọc chỉ tương đối.",
+      "stem": "Vì sao ưu tiên β₁ có thể giảm bất lợi hô hấp?",
+      "options": [
+        "Chẹn β₂ mạnh hơn",
+        "Ít chẹn β₂ ở phế quản hơn",
+        "Vì tim chỉ có β₂",
+        "Vì phế quản chỉ có β₁"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 98,
+      "type": "single",
+      "topic": 4,
+      "original": "Xác định tên và vị trí các nhóm thế trên nhân phenyl trong cấu trúc acebutolol.",
+      "refs": [
+        "B89"
+      ],
+      "answer": "Lấy carbon nối mạch phenoxy làm vị trí 1: acebutolol có acetyl –COCH₃ ở ortho (2) và butyramido –NHCOCH₂CH₂CH₃ ở para (4).",
+      "stem": "Cặp nhóm thế nào đúng với acebutolol?",
+      "options": [
+        "ortho acetyl, para butyramido",
+        "para acetyl, ortho butyramido",
+        "meta acetyl, para methyl",
+        "ortho methoxy, meta acetyl"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 99,
+      "type": "single",
+      "topic": 3,
+      "original": "Dự đoán sự thay đổi tính chọn lọc chủ vận trên thụ thể adrenergic khi thay nhóm N-methyl của adrenalin bằng nhóm N-tert-butyl; giải thích xu hướng.",
+      "refs": [
+        "B15",
+        "B92"
+      ],
+      "answer": "Suy rộng từ quy luật N-alkyl: thay N-methyl bằng N-tert-butyl có thể làm tăng ưu tiên chủ vận β so với α do nhóm lớn phù hợp vùng thân dầu của β. Chưa thể khẳng định chọn lọc phân nhóm chỉ từ thay đổi này.",
+      "stem": "Thay N-methyl bằng N-tert-butyl trên khung adrenalin dự kiến làm gì?",
+      "options": [
+        "Loại mọi tương tác β",
+        "Bắt buộc tạo đối kháng β₁",
+        "Chuyển thành chất chẹn α thuần túy",
+        "Tăng ưu tiên chủ vận β so với α"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 100,
+      "type": "single",
+      "topic": 4,
+      "original": "Phân tích ảnh hưởng của ether hóa hoặc ester hóa nhóm hydroxyl tại carbon β trên mạch nhánh đến tác dụng chẹn beta của dẫn chất; lưu ý trường hợp tiền thuốc.",
+      "refs": [
+        "B91",
+        "B101"
+      ],
+      "answer": "Ether hóa hoặc ester hóa làm mất OH tự do và thay đổi liên kết hydro nên tác dụng chẹn trực tiếp thường giảm hoặc mất. Nếu là tiền thuốc có thể được chuyển hóa giải phóng lại OH, hoạt chất được tái tạo vẫn có tác dụng.",
+      "stem": "Khi nào ester hóa OH ở Cβ vẫn có thể cho hiệu quả sau chuyển hóa?",
+      "options": [
+        "Khi tiền thuốc giải phóng lại OH tự do",
+        "Khi ester không bao giờ chuyển hóa",
+        "Khi ester bền vĩnh viễn và không gắn đích",
+        "Khi loại hẳn carbon mang OH"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 101,
+      "type": "single",
+      "topic": 4,
+      "original": "Trong dãy phenoxypropanolamin, đưa một nhóm thế phù hợp vào carbon đối diện vị trí nối mạch nhánh trên nhân benzen có thể làm thay đổi ưu thế tác dụng trên phân nhóm thụ thể beta nào?",
+      "refs": [
+        "B89"
+      ],
+      "answer": "Carbon đối diện là vị trí para. Nhóm thế phân cực thích hợp ở đây có thể tạo thêm tương tác, làm tăng ưu tiên đối kháng β₁ so với β₂.",
+      "stem": "Nhóm thích hợp tại para có thể tăng chọn lọc phân nhóm nào?",
+      "options": [
+        "α₂",
+        "β₂ theo mọi trường hợp",
+        "β₁",
+        "α₁"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 102,
+      "type": "single",
+      "topic": 4,
+      "original": "Xác định nhóm thế đặc trưng tại vị trí para trên nhân phenyl của metoprolol và liên hệ với tính chọn lọc thụ thể của thuốc.",
+      "refs": [
+        "B89"
+      ],
+      "answer": "Metoprolol có nhóm 2-methoxyethyl –CH₂CH₂OCH₃ ở para so với vị trí gắn mạch phenoxy. Kiểu thế này gắn với tính chọn lọc tương đối trên β₁.",
+      "stem": "Nhóm para của metoprolol là gì?",
+      "options": [
+        "–CH₂CONH₂",
+        "–NHCOCH₃",
+        "–CH₂CH₂OCH₃",
+        "–COCH₃"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 103,
+      "type": "single",
+      "topic": 5,
+      "original": "Giải thích mục đích áp dụng kỹ thuật bao phim hoặc bao vi nang đối với dược chất chẹn beta có vị đắng dùng đường uống.",
+      "refs": [
+        "B101"
+      ],
+      "answer": "Bao phim tạo lớp cản quanh viên; bao vi nang tạo lớp cản quanh các tiểu phân. Cả hai hạn chế thuốc đắng hòa tan trong nước bọt và tiếp xúc thụ thể vị giác trước khi nuốt.",
+      "stem": "Bao vi nang che vị đắng theo cơ chế nào?",
+      "options": [
+        "Làm tăng giải phóng trong nước bọt",
+        "Thay đổi cấu hình R thành S",
+        "Ức chế CYP2D6",
+        "Hạn chế thuốc tiếp xúc vị giác ở miệng"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 104,
+      "type": "single",
+      "topic": 5,
+      "original": "Metoprolol được chuyển hóa có sự tham gia của CYP2D6. Phân tích hậu quả dược động học và dược lực học khi phối hợp với paroxetin, một chất ức chế mạnh enzym này.",
+      "refs": [
+        "B100",
+        "B84"
+      ],
+      "answer": "Paroxetin ức chế mạnh CYP2D6, làm giảm chuyển hóa metoprolol và tăng phơi nhiễm thuốc mẹ. Chẹn β₁ quá mức có thể gây chậm nhịp tim và hạ huyết áp.",
+      "stem": "Hậu quả có thể gặp khi phối hợp metoprolol với paroxetin là gì?",
+      "options": [
+        "Tăng nồng độ metoprolol và chậm nhịp",
+        "Tăng thải metoprolol do thủy phân ester",
+        "Mất hoàn toàn tác dụng chẹn β",
+        "Giảm nồng độ do cảm ứng CYP2D6"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 105,
+      "type": "single",
+      "topic": 5,
+      "original": "Trình bày mối liên hệ giữa quá trình chuyển hóa của acebutolol, hoạt tính của chất chuyển hóa và thời gian tác dụng chẹn beta.",
+      "refs": [
+        "B100"
+      ],
+      "answer": "Acebutolol có t½ khoảng 3–4 giờ, tạo diacetolol còn hoạt tính với t½ 8–13 giờ. Chất chuyển hóa tiếp tục chẹn β khi nồng độ thuốc mẹ giảm nên thời gian tác dụng có thể dài hơn dự đoán từ thuốc mẹ.",
+      "stem": "Chất chuyển hóa nào kéo dài tác dụng của acebutolol?",
+      "options": [
+        "Sotalol",
+        "Nadolol",
+        "Esmolol",
+        "Diacetolol"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 106,
+      "type": "single",
+      "topic": 5,
+      "original": "Vì sao bisoprolol thích hợp với khoảng cách giữa hai liều là 24 giờ? Hãy nêu các giá trị dược động học làm căn cứ.",
+      "refs": [
+        "B95",
+        "B99"
+      ],
+      "answer": "Bisoprolol có sinh khả dụng đường uống cao, khoảng 85–90%, và t½ 9–12 giờ. Hấp thu hữu hiệu và nồng độ giảm tương đối chậm tạo thuận lợi cho khoảng liều 24 giờ theo bài giảng.",
+      "stem": "Thông số nào của bisoprolol phù hợp với bài giảng?",
+      "options": [
+        "F 85–90%, t½ 9–12 giờ",
+        "F 10–40%, t½ 2–5 giờ",
+        "F 50%, t½ 6–10 giờ",
+        "F 40%, t½ 16–24 giờ"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 107,
+      "type": "single",
+      "topic": 5,
+      "original": "Sotalol ảnh hưởng đến những đích phân tử nào ở tim? Liên hệ từng đích với phân loại thuốc chống loạn nhịp.",
+      "refs": [
+        "B96",
+        "B84",
+        "D"
+      ],
+      "answer": "Sotalol đối kháng không chọn lọc β₁/β₂, tương ứng tác dụng chống loạn nhịp nhóm II. Thuốc còn ức chế dòng K⁺ tái cực, kéo dài tái cực, tương ứng nhóm III theo Vaughan Williams.",
+      "stem": "Sotalol kết hợp hai cơ chế chống loạn nhịp nào?",
+      "options": [
+        "Chẹn kênh Na⁺ và Ca²⁺ đơn thuần",
+        "Hoạt hóa β và chẹn α",
+        "Chẹn α và hoạt hóa kênh K⁺",
+        "Chẹn β và ức chế dòng K⁺ tái cực"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 108,
+      "type": "single",
+      "topic": 5,
+      "original": "So sánh carvedilol và atenolol về tính thân dầu/thân nước, chuyển hóa và đường thải trừ chủ yếu.",
+      "refs": [
+        "B94",
+        "B95",
+        "B96",
+        "B97",
+        "C",
+        "E"
+      ],
+      "answer": "Carvedilol thân dầu (logP 3,12), chuyển hóa mạnh ở gan; chất chuyển hóa thải chủ yếu qua mật vào phân, dưới 2% liều thải nguyên dạng trong nước tiểu theo nhãn COREG. Atenolol thân nước hơn (logP 0,22), ít chuyển hóa, thải chủ yếu qua thận dưới dạng nguyên vẹn.",
+      "stem": "So sánh nào đúng giữa carvedilol và atenolol?",
+      "options": [
+        "Cả hai chỉ thải nguyên dạng qua thận",
+        "Carvedilol chuyển hóa gan mạnh, atenolol thải nhiều qua thận",
+        "Carvedilol không chuyển hóa ở gan",
+        "Atenolol thân dầu hơn carvedilol"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 109,
+      "type": "single",
+      "topic": 5,
+      "original": "Trình bày ảnh hưởng có thể gặp của bữa ăn giàu protein đối với sinh khả dụng đường uống của propranolol.",
+      "refs": [
+        "B100"
+      ],
+      "answer": "Bữa ăn giàu protein có thể làm sinh khả dụng đường uống của propranolol tăng khoảng 50% tương đối. Ví dụ minh họa: nếu F ban đầu 20% thì tăng 50% tương ứng F khoảng 30%.",
+      "stem": "Theo bài giảng, bữa ăn giàu protein có thể làm sinh khả dụng đường uống của propranolol thay đổi ra sao?",
+      "options": [
+        "Tăng khoảng 50% tương đối",
+        "Luôn tăng 50 điểm phần trăm",
+        "Luôn giảm còn 0%",
+        "Giảm khoảng 50% tương đối"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 110,
+      "type": "single",
+      "topic": 4,
+      "original": "Giả sử chỉ tăng thể tích nhóm thế nằm cạnh vị trí nối mạch nhánh với nhân thơm. Theo quy luật SAR đã học, mức độ chủ vận từng phần tại thụ thể beta có xu hướng thay đổi ra sao?",
+      "refs": [
+        "B88"
+      ],
+      "answer": "Vị trí cạnh mạch là ortho. Trong dãy khảo sát, tăng độ cồng kềnh ở đó có xu hướng làm giảm mức chủ vận từng phần (ISA); không thể suy ra con số cụ thể cho mọi cấu trúc.",
+      "stem": "Tăng thể tích nhóm ortho thường ảnh hưởng ISA ra sao trong dãy khảo sát?",
+      "options": [
+        "Giảm ISA",
+        "Luôn giữ nguyên ISA",
+        "Biến tất cả thành chủ vận toàn phần",
+        "Tăng ISA"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 111,
+      "type": "single",
+      "topic": 4,
+      "original": "Dự đoán ảnh hưởng đến hoạt tính chẹn beta khi gắn thêm nhóm methyl vào carbon đang mang nhóm hydroxyl trên mạch nhánh của dẫn chất.",
+      "refs": [
+        "B91"
+      ],
+      "answer": "Carbon mang hydroxyl là Cβ. Thêm methyl tại đây làm thay đổi môi trường không gian quanh OH; theo dãy đã học, hoạt tính chẹn β có thể giảm đến mức mất hẳn.",
+      "stem": "Gắn methyl tại carbon mang OH có thể gây điều gì?",
+      "options": [
+        "Luôn tăng chọn lọc β₁",
+        "Mất hoạt tính chẹn β",
+        "Luôn tăng gấp đôi hoạt lực",
+        "Không thể ảnh hưởng tương tác"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 112,
+      "type": "single",
+      "topic": 4,
+      "original": "Đề xuất một hệ vòng thơm ngưng tụ có thể thay thế nhân phenyl trong thiết kế dẫn chất chẹn beta mà vẫn duy trì hoạt tính; nêu một thuốc minh họa.",
+      "refs": [
+        "B87",
+        "B97"
+      ],
+      "answer": "Có thể thay phenyl bằng nhân naphthalen như ở propranolol. Hai vòng ngưng tụ vẫn phù hợp vùng thân dầu; tăng kích thước thêm nữa chưa chắc thuận lợi.",
+      "stem": "Hệ vòng ngưng tụ nào đi kèm đúng thuốc minh họa?",
+      "options": [
+        "Anthracen – atenolol",
+        "Indol – sotalol",
+        "Phenanthren – metoprolol",
+        "Naphthalen – propranolol"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 113,
+      "type": "single",
+      "topic": 4,
+      "original": "Ba dẫn chất phenoxypropanolamin có cùng nhóm acetamido nhưng lần lượt ở vị trí ortho, meta và para. Dựa vào SAR, xác định dẫn chất nên ưu tiên khảo sát nếu mục tiêu là tăng tính chọn lọc β₁.",
+      "refs": [
+        "B89"
+      ],
+      "answer": "Ưu tiên para-acetamido (–NHCOCH₃) vì có thể hình thành tương tác hydro bổ sung với β₁. Bài ghi hoạt lực tương đối para 0,36; meta 0,13; ortho 0,075. Các số này là hoạt lực, không phải tỷ số chọn lọc.",
+      "stem": "Nên ưu tiên vị trí acetamido nào để khảo sát chọn lọc β₁?",
+      "options": [
+        "Para",
+        "Meta",
+        "Ortho",
+        "Cả ba luôn như nhau"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 114,
+      "type": "single",
+      "topic": 4,
+      "original": "Trong đoạn Ar–O–CH₂– của khung chẹn beta điển hình, có thể thay nguyên tử oxy bằng nhóm nào để bảo toàn hoạt tính theo SAR đã học?",
+      "refs": [
+        "B90"
+      ],
+      "answer": "Thay O bằng –NH– tạo Ar–NH–CH₂–. Cầu này có thể duy trì tác dụng trong dãy được mô tả, trong khi các cầu chứa S hoặc –CH₂–CH₂– làm giảm tác dụng.",
+      "stem": "Nhóm nào có thể thay O trong Ar–O–CH₂– để giữ hoạt tính theo bài?",
+      "options": [
+        "–NH–",
+        "–S–",
+        "–CH₂–",
+        "–SO₂–"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 115,
+      "type": "single",
+      "topic": 4,
+      "original": "Từ một dẫn chất aryloxypropanolamin, đề xuất hướng biến đổi phần R gắn trên nitơ nhằm tăng tính chọn lọc β₁ và giải thích vai trò của tương tác bổ sung với thụ thể.",
+      "refs": [
+        "B92"
+      ],
+      "answer": "Có thể kéo dài R trên N và bố trí nhóm amid, ure hoặc sulfonamid ở đầu mở rộng để tạo liên kết hydro bổ sung với β₁. Khảo sát chiều dài, hướng đặt nhóm và so sánh tác dụng β₁/β₂; epanolol là ví dụ trong bài.",
+      "stem": "Hướng mở rộng R nào được đề xuất để tăng tương tác hydro với β₁?",
+      "options": [
+        "Loại mọi tâm phân cực",
+        "Chỉ kéo dài chuỗi hydrocarbon vô hạn",
+        "Bỏ toàn bộ amin",
+        "Bổ sung amid ở phần mở rộng"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 116,
+      "type": "single",
+      "topic": 5,
+      "original": "Dựa trên đặc điểm chuyển hóa của propranolol, dự đoán sự thay đổi độ thanh thải của thuốc ở người suy giảm chức năng gan.",
+      "refs": [
+        "B94",
+        "B97"
+      ],
+      "answer": "Propranolol phụ thuộc nhiều vào chuyển hóa gan. Suy chức năng gan có thể làm giảm thanh thải, giảm chuyển hóa bước đầu và tăng phơi nhiễm sau cùng một liều uống.",
+      "stem": "Suy chức năng gan có thể ảnh hưởng propranolol thế nào?",
+      "options": [
+        "Tăng thanh thải do tăng chuyển hóa",
+        "Không ảnh hưởng vì chỉ thải qua thận",
+        "Luôn làm mất hấp thu",
+        "Giảm thanh thải và tăng phơi nhiễm"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 117,
+      "type": "single",
+      "topic": 5,
+      "original": "Trong tình huống giả định người bệnh suy giảm chức năng thận nặng, phân tích nguy cơ tích lũy atenolol hoặc nadolol và nêu nguyên tắc hiệu chỉnh chế độ dùng thuốc dựa trên đường thải trừ.",
+      "refs": [
+        "B94",
+        "B96",
+        "E",
+        "F"
+      ],
+      "answer": "Hai thuốc thải nhiều qua thận nên suy thận nặng có thể giảm thanh thải, kéo dài t½ và gây tích lũy. Căn cứ độ thanh thải creatinin và hướng dẫn từng thuốc: nhãn TENORMIN giới hạn liều atenolol, còn nhãn nadolol hướng dẫn giãn khoảng liều. Theo dõi đáp ứng, mạch và huyết áp.",
+      "stem": "Nguyên tắc nào phù hợp khi thải trừ atenolol giảm mạnh do suy thận?",
+      "options": [
+        "Rút ngắn khoảng liều theo mặc định",
+        "Đánh giá giảm liều hoặc giãn khoảng liều",
+        "Tăng liều để bù thải trừ chậm",
+        "Chỉ căn cứ vào chức năng gan"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 118,
+      "type": "single",
+      "topic": 5,
+      "original": "Để xây dựng viên metoprolol ER có khoảng cách dùng thuốc 24 giờ, hãy xác định dạng hóa học của nguyên liệu thường được ưu tiên và nêu vai trò của hệ kiểm soát giải phóng.",
+      "refs": [
+        "B99"
+      ],
+      "answer": "Chọn metoprolol succinat trong hệ ER. Vì t½ thuốc khoảng 3–5 giờ, cần hệ giải phóng có kiểm soát để cung cấp thuốc dần, giảm dao động nồng độ và hỗ trợ khoảng liều 24 giờ. Chỉ đổi muối chưa bảo đảm hiệu quả này.",
+      "stem": "Yếu tố nào giúp viên metoprolol succinat ER duy trì cung cấp thuốc trong ngày?",
+      "options": [
+        "Tăng tốc độ rã tối đa",
+        "Hệ kiểm soát tốc độ giải phóng",
+        "Chỉ tên muối succinat",
+        "Chỉ lớp màu của viên"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 119,
+      "type": "single",
+      "topic": 5,
+      "original": "Một người bệnh bị rối loạn giấc ngủ khi dùng propranolol. Xét riêng đặc tính hóa lý và khả năng qua hàng rào máu–não, đề xuất một thuốc chẹn beta thay thế để khảo sát và giải thích cơ sở lựa chọn.",
+      "refs": [
+        "B94",
+        "B95",
+        "B96",
+        "B97"
+      ],
+      "answer": "Có thể khảo sát atenolol (logP 0,22) thay cho propranolol (3,35) vì thân nước hơn và ít vào não hơn. Đây là so sánh lý hóa; quyết định đổi thuốc còn cần xem chỉ định, chức năng thận và đánh giá của bác sĩ.",
+      "stem": "Xét riêng mức thấm vào não, thuốc nào đáng khảo sát thay propranolol?",
+      "options": [
+        "Atenolol",
+        "Carvedilol vì thân dầu mạnh",
+        "Propranolol chỉ đổi màu viên",
+        "Propranolol tăng liều"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 120,
+      "type": "single",
+      "topic": 5,
+      "original": "Một dược chất chẹn beta giả định kém bền trong acid dạ dày và có vị khó chịu. Hãy phân tích mục đích của việc lựa chọn dạng bào chế bao tan trong ruột.",
+      "refs": [
+        "B101"
+      ],
+      "answer": "Lớp bao hạn chế tiếp xúc với nước bọt nên có thể che vị. Lớp bao tan trong ruột còn chống hòa tan ở dạ dày, bảo vệ thuốc khỏi acid rồi giải phóng ở pH ruột cao hơn. Mục tiêu là trì hoãn vị trí giải phóng, không mặc nhiên kéo dài 24 giờ.",
+      "stem": "Mục tiêu chính của bao tan trong ruột với thuốc kém bền acid là gì?",
+      "options": [
+        "Giải phóng hết trong miệng",
+        "Làm thuốc bền bằng cách đổi cấu hình",
+        "Bảo vệ ở dạ dày, giải phóng ở ruột",
+        "Tăng phân hủy trong acid"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 121,
+      "type": "single",
+      "topic": 5,
+      "original": "Đối với viên nén carvedilol 6,25 mg, hãy đề xuất các giải pháp kỹ thuật để cải thiện tốc độ hòa tan của dược chất rất ít tan trong nước; giải thích cơ sở lựa chọn.",
+      "refs": [
+        "B101",
+        "A45"
+      ],
+      "answer": "Với viên 6,25 mg, có thể giảm kích thước hạt để tăng diện tích tiếp xúc, dùng polysorbat 80 để tăng thấm ướt hoặc tạo phân tán rắn trong chất mang thân nước để phân tán mịn và hạn chế kết tinh. So sánh đường cong hòa tan và kiểm tra độ ổn định trước khi chọn công thức.",
+      "stem": "Biện pháp nào có cơ sở cải thiện hòa tan carvedilol ít tan?",
+      "options": [
+        "Phủ kín bằng màng không thấm nước",
+        "Giảm cỡ hạt và cải thiện thấm ướt",
+        "Tăng kết tụ tiểu phân",
+        "Tăng kích thước tinh thể"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 122,
+      "code": "C01",
+      "topic": 6,
+      "type": "single",
+      "original": "Khung cấu trúc cephem cơ bản của nhóm cephalosporin được cấu tạo từ sự ngưng tụ của hai vòng:",
+      "stem": "Hai vòng nào tạo nên nhân cephem?",
+      "answer": "Khung cephem gồm vòng β-lactam bốn cạnh ngưng tụ với vòng dihydrothiazin sáu cạnh chứa S và có nối đôi. Hai vòng có chung một cạnh.",
+      "options": [
+        "β-lactam và dihydrothiazin",
+        "Pyridin và thiazol",
+        "β-lactam và imidazol",
+        "β-lactam và thiazolidin"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G11",
+        "G62",
+        "G63"
+      ]
+    },
+    {
+      "id": 123,
+      "code": "C02",
+      "topic": 6,
+      "type": "single",
+      "original": "Kháng sinh cephamycin C (phân lập từ Streptomyces) khác biệt với cephalosporin C thông thường ở nhóm thế:",
+      "stem": "Dấu hiệu cấu trúc của cephamycin C là gì?",
+      "answer": "Cephamycin C có thêm nhóm methoxy –OCH₃ ở vị trí 7α của nhân. Phân biệt nhóm này với methoxyimino trên mạch acyl gắn tại C-7.",
+      "options": [
+        "3-methyl",
+        "4-methoxy",
+        "7α-methoxy",
+        "7α-ethyl"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G64",
+        "G69",
+        "G79"
+      ]
+    },
+    {
+      "id": 124,
+      "code": "C03",
+      "topic": 6,
+      "type": "single",
+      "original": "Cấu hình hình học bắt buộc của nhóm oxim (=N–OR) ở mạch nhánh C-7 của các cephalosporin thế hệ III để có hoạt tính kháng khuẩn mạnh là gì?",
+      "stem": "Nhóm oxyimino của cefotaxim và ceftazidim ưu tiên cấu hình nào?",
+      "answer": "Cấu hình ưu tiên là syn (Z, gọi là cis trong bài). Ở các oxyimino-cephalosporin được nêu, hướng này giúp che chắn vòng β-lactam trước nhiều enzym tốt hơn đồng phân E.",
+      "options": [
+        "Z (syn)",
+        "Hai cấu hình luôn tương đương",
+        "R tại nguyên tử N của oxim",
+        "E (anti)"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G77",
+        "G98",
+        "G102"
+      ]
+    },
+    {
+      "id": 125,
+      "code": "C04",
+      "topic": 6,
+      "type": "single",
+      "original": "Nhóm oxim ở mạch nhánh C-7 của ceftazidime được ether hóa bằng nhóm chức nào giúp thuốc có phổ kháng khuẩn đặc hiệu trên Pseudomonas aeruginosa?",
+      "stem": "Cấu trúc oxyimino nào thuộc ceftazidim?",
+      "answer": "Phần gắn lên oxy của oxim là 2-carboxypropan-2-yl. Toàn đoạn là =N–O–C(CH₃)₂–COOH, còn gọi là 1-carboxy-1-methylethoxyimino. Carboxylat mạch bên tham gia tương tác với PBP3 của P. aeruginosa.",
+      "options": [
+        "=N–OH",
+        "=N–O–CH₃",
+        "=N–O–C(CH₃)₂–COOH",
+        "=N–O–CH₂CH₃"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G102",
+        "X1",
+        "X2"
+      ]
+    },
+    {
+      "id": 126,
+      "code": "C05",
+      "topic": 6,
+      "type": "single",
+      "original": "Cấu trúc dị vòng ở mạch nhánh C-7 của cephalosporin thế hệ III (như cefotaxime, ceftriaxone) giúp tăng mạnh hoạt tính trên vi khuẩn Gram (-) là cấu trúc nào?",
+      "stem": "Dị vòng chung trên mạch bên C-7 của cefotaxim và ceftriaxon là gì?",
+      "answer": "Đó là vòng 2-aminothiazol, nối với mạch bên qua vị trí 4 của vòng. Mô típ 2-aminothiazol-4-yl góp phần tăng ái lực với PBP và hoạt tính trên nhiều vi khuẩn Gram âm.",
+      "options": [
+        "Pyrrolidin",
+        "Pyridinium",
+        "Isoxazol",
+        "2-aminothiazol"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G77",
+        "G98",
+        "G100"
+      ]
+    },
+    {
+      "id": 127,
+      "code": "C06",
+      "topic": 6,
+      "type": "single",
+      "original": "Nhóm chức nào sau đây trong cấu trúc của Cefoxitin đóng vai trò chính giúp thuốc bền vững đặc biệt trước các enzym β-lactamase?",
+      "stem": "Nhóm nào ở cefoxitin giúp bảo vệ vòng β-lactam trước nhiều β-lactamase?",
+      "answer": "Nhóm 7α-methoxy có tác dụng che chắn không gian, làm nhiều β-lactamase khó tiếp cận liên kết cần thủy phân. Nhóm carbamoyloxymethyl ở C-3 lại liên quan chủ yếu đến độ bền với esterase.",
+      "options": [
+        "4–COOH",
+        "Nhân thiophen ở mạch bên",
+        "3–CH₂OCONH₂",
+        "7α–OCH₃"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G79",
+        "G106"
+      ]
+    },
+    {
+      "id": 128,
+      "code": "C07",
+      "topic": 6,
+      "type": "single",
+      "original": "Trong cấu trúc cephalosporin, yếu tố cấu trúc nào cần được duy trì để bảo đảm hoạt tính kháng khuẩn?",
+      "stem": "Đặc điểm nào cần có ở dạng cephalosporin điển hình đang hoạt động?",
+      "answer": "Cần giữ vòng β-lactam nguyên vẹn, hệ Δ³-cephem với nối đôi C3=C4, cấu hình cis 6R,7R và carboxyl tự do ở C-4 của dạng hoạt động. Nhánh 7-acylamino tham gia nhận diện đích. Dùng hình đánh số ở trang 11 để xác định nối đôi, vì phần chữ ở trang 10 ghi khác.",
+      "options": [
+        "Vòng β-lactam nguyên vẹn và carboxylat C-4 khả dụng",
+        "C-4 bị khóa bằng ester không thủy phân",
+        "Hai H ở C-6 và C-7 ở dạng trans",
+        "Vòng β-lactam đã mở"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G62",
+        "G66",
+        "G72",
+        "G75",
+        "G76",
+        "G83"
+      ]
+    },
+    {
+      "id": 129,
+      "code": "C08",
+      "topic": 6,
+      "type": "single",
+      "original": "Ảnh hưởng của nhóm 3-acetoxymethyl (–CH2–O–CO–CH3) đến tác dụng của cephalothin và cefotaxim đến hoạt tính kháng khuẩn như thế nào?",
+      "stem": "Esterase tác động lên 3-acetoxymethyl của cefotaxim trước hết tạo nhóm nào?",
+      "answer": "Khi thuốc phản ứng với PBP, acetat có thể là nhóm rời thuận lợi. Mặt khác, esterase dễ cắt nhóm acetyl cho dẫn chất 3-hydroxymethyl thường yếu hơn, có thể tạo lacton mất hoạt tính. Vì vậy không thể coi mọi chất chuyển hóa đều mất hoạt tính ngay.",
+      "options": [
+        "–CH₂OH",
+        "–COOH",
+        "–CH₂Cl",
+        "–CH₃"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G71",
+        "G74",
+        "G78"
+      ]
+    },
+    {
+      "id": 130,
+      "code": "C09",
+      "topic": 6,
+      "type": "single",
+      "original": "Vì sao đưa các nhóm thế phân cực (như –NH2, –COOH, –SO3H) vào Cα của mạch nhánh giúp mở rộng phổ kháng khuẩn sang vi khuẩn Gram (-)?",
+      "stem": "Nhóm phân cực trên mạch bên giúp thuốc tiếp cận PBP của Gram âm qua đường nào?",
+      "answer": "Các nhóm phân cực làm tăng tính thân nước, giúp một số dẫn chất đi qua kênh porin của màng ngoài Gram âm và tiếp cận PBP ở khoang quanh màng. Kích thước và điện tích tổng cũng ảnh hưởng mức thấm.",
+      "options": [
+        "Kênh porin ở màng ngoài",
+        "Kênh calci của người",
+        "Vị trí gắn trên ribosom 30S",
+        "Khuếch tán ưu tiên qua lõi lipid"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G9",
+        "G16",
+        "G77"
+      ]
+    },
+    {
+      "id": 131,
+      "code": "C10",
+      "topic": 6,
+      "type": "single",
+      "original": "Vì sao Cephalothin (thế hệ I) có nhóm acetyloxymethyl ở C-3 lại có sinh khả dụng đường uống thấp và phải dùng đường tiêm?",
+      "stem": "Điều gì hạn chế dùng cephalothin đường uống?",
+      "answer": "Cephalothin kém bền trong acid và nhóm ester C-3 dễ bị esterase đường ruột thủy phân. Hai quá trình làm giảm lượng hoạt chất nguyên vẹn tới tuần hoàn nên thuốc dùng đường tiêm.",
+      "options": [
+        "Có nhóm vinyl bền ở C-3",
+        "Có 3-methyl bền esterase",
+        "Không mang nhóm ester ở C-3",
+        "Kém bền acid và dễ mất acetyl ở C-3"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G74",
+        "G78",
+        "G90"
+      ]
+    },
+    {
+      "id": 132,
+      "code": "C11",
+      "topic": 6,
+      "type": "single",
+      "original": "Đặc điểm cấu trúc nào giúp cephalexin bền trong môi trường acid và hấp thu tốt qua đường uống?",
+      "stem": "Tổ hợp nào thuận lợi cho cephalexin dùng đường uống?",
+      "answer": "Nhóm α-amino ở mạch acyl C-7 khi proton hóa có hiệu ứng hút electron, giúp tăng độ bền acid. C-3 là methyl nên tránh đường thủy phân ester của nhóm acetoxymethyl. Cả hai thuận lợi cho đường uống.",
+      "options": [
+        "α-amino ở mạch bên và 3-methyl",
+        "3-acetoxymethyl và thiếu α-amino",
+        "7α-methoxy và 3-pyridinium",
+        "3-acetoxymethyl và vòng β-lactam mở"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G77",
+        "G78",
+        "G91"
+      ]
+    },
+    {
+      "id": 133,
+      "code": "C12",
+      "topic": 6,
+      "type": "single",
+      "original": "Cấu trúc oxim (=N–OCH3) ở mạch nhánh C-7 của cefuroxime đóng vai trò gì?",
+      "stem": "Vai trò nổi bật của methoxyimino Z ở cefuroxim là gì?",
+      "answer": "Nhóm methoxyimino cấu hình Z của cefuroxim tạo cản trở không gian, làm giảm thủy phân bởi nhiều β-lactamase. Cefuroxim vẫn hấp thu đường uống kém; dạng axetil là tiền thuốc giúp khắc phục hạn chế này.",
+      "options": [
+        "Thay thế hoàn toàn vòng β-lactam",
+        "Khóa vĩnh viễn carboxyl C-4",
+        "Giảm tiếp cận của nhiều β-lactamase",
+        "Giúp cefuroxim natri luôn hấp thu tốt khi uống"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G77",
+        "G86",
+        "G92"
+      ]
+    },
+    {
+      "id": 134,
+      "code": "C13",
+      "topic": 6,
+      "type": "single",
+      "original": "Vì sao Cefoxitin lại có độ bền vững cao với các esterase nội sinh?",
+      "stem": "Nhóm C-3 nào giúp cefoxitin bền với esterase?",
+      "answer": "Cefoxitin có nhóm 3-carbamoyloxymethyl –CH₂–O–CO–NH₂, bền với esterase hơn 3-acetoxymethyl. Điều này hạn chế mất nhóm thế do thủy phân trong cơ thể.",
+      "options": [
+        "Vinyl",
+        "Carbamoyloxymethyl",
+        "Acetoxymethyl",
+        "Methyl"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G79",
+        "G86",
+        "G106"
+      ]
+    },
+    {
+      "id": 135,
+      "code": "C14",
+      "topic": 6,
+      "type": "single",
+      "original": "Trong các cephalosporin thế hệ III, việc gắn vòng dị vòng aminothiazol vào vị trí mạch nhánh C-7 có tác động sinh học gì?",
+      "stem": "Mạch C-7 có 2-aminothiazol thường đem lại lợi ích nào?",
+      "answer": "Vòng 2-aminothiazol có thể tăng tương tác của thuốc với PBP và thuận lợi cho tiếp cận đích qua màng ngoài. Kết quả thường là tăng hoạt lực trên Gram âm trong dãy này.",
+      "options": [
+        "Tạo tác dụng ức chế ribosom",
+        "Làm mất khả năng gắn PBP",
+        "Chỉ tác động lên nấm",
+        "Tăng hoạt tính trên nhiều Gram âm"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G77",
+        "G82"
+      ]
+    },
+    {
+      "id": 136,
+      "code": "C15",
+      "topic": 6,
+      "type": "single",
+      "original": "Vì sao nhóm thế vinyl (–CH=CH2) ở vị trí C-3 của cefixime đóng vai trò quan trọng trong dược động học của thuốc?",
+      "stem": "Vì sao nhóm vinyl C-3 của cefixim có lợi khi uống?",
+      "answer": "Vinyl –CH=CH₂ không có liên kết ester như 3-acetoxymethyl, nên tránh được đường khử acetyl tại ruột. Cùng các nhóm khác, nó hỗ trợ sử dụng cefixim đường uống; tốc độ hấp thu vẫn có thể chậm.",
+      "options": [
+        "Tạo ester kém bền ở ruột",
+        "Không có ester C-3 để esterase cắt",
+        "Tự biến thành acid clavulanic",
+        "Giải phóng acetat nhanh hơn"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G74",
+        "G94"
+      ]
+    },
+    {
+      "id": 137,
+      "code": "C16",
+      "topic": 6,
+      "type": "single",
+      "original": "Vì sao cefepime thấm nhanh qua màng ngoài vi khuẩn Gram âm và tương đối bền với men β-lactamase?",
+      "stem": "Đặc điểm nào giúp cefepim qua màng ngoài Gram âm nhanh?",
+      "answer": "Nhóm N-methylpyrrolidinium tích điện dương ở C-3 cùng carboxylat tạo ion lưỡng cực, thuận lợi cho thấm qua porin. Nhánh oxyimino Z ở C-7 góp phần bảo vệ vòng β-lactam. Độ bền phụ thuộc loại enzym.",
+      "options": [
+        "Mất mọi tâm ion hóa",
+        "Chỉ có một mạch hydrocarbon dài",
+        "Cặp pyrrolidinium dương và carboxylat âm",
+        "Vòng β-lactam đã thủy phân"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G77",
+        "G78",
+        "G82",
+        "G105",
+        "X3"
+      ]
+    },
+    {
+      "id": 138,
+      "code": "C17",
+      "topic": 9,
+      "type": "single",
+      "original": "Vì sao không pha ceftriaxone natri bằng dung dịch Ringer Lactat hoặc các dịch truyền chứa calci?",
+      "stem": "Nguy cơ trực tiếp khi pha ceftriaxon với Ringer lactat là gì?",
+      "answer": "Ca²⁺ trong Ringer lactat hoặc dịch chứa calci có thể tạo muối ceftriaxon–calci ít tan, kết tủa trong dung dịch hay dây truyền. Không dùng các dịch này để hoàn nguyên hoặc pha loãng ceftriaxon.",
+      "options": [
+        "Tạo tiền thuốc ester",
+        "Kết tủa ceftriaxon–calci",
+        "Đồng phân hóa oxim Z thành E",
+        "Giải phóng NMTT"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G100",
+        "X4"
+      ]
+    },
+    {
+      "id": 139,
+      "code": "C18",
+      "topic": 6,
+      "type": "single",
+      "original": "Vì sao các cephalosporin lại bền vững hơn trong môi trường acid nhẹ?",
+      "stem": "Yếu tố nào góp phần làm khung cephem bền hơn trong acid nhẹ theo bài giảng?",
+      "answer": "So với penam của penicillin G, vòng sáu cạnh làm giảm một phần sức căng của hệ vòng. Theo bài giảng, liên hợp giữa N-5 và C3=C4 cũng góp phần vào độ bền trong acid nhẹ. Mạch bên vẫn quan trọng, ví dụ cephalothin kém bền acid.",
+      "options": [
+        "Tạo vòng ba cạnh cạnh carbonyl",
+        "Mất toàn bộ vòng sáu cạnh",
+        "Thủy phân trước vòng β-lactam",
+        "Hệ vòng bớt căng và liên hợp N-5 với C3=C4"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G61",
+        "G62",
+        "G77",
+        "G90"
+      ]
+    },
+    {
+      "id": 140,
+      "code": "C19",
+      "topic": 6,
+      "type": "single",
+      "original": "Đặc điểm cấu trúc chính nào sau đây phân biệt hệ vòng của Cephalosporin C với Penicillin G?",
+      "stem": "Vòng ngưng tụ với β-lactam của cephalosporin C khác penicillin G ở đâu?",
+      "answer": "Cephalosporin C có β-lactam ngưng tụ với dihydrothiazin sáu cạnh không no. Penicillin G có β-lactam ngưng tụ với thiazolidin năm cạnh no. Cả hai đều chứa lưu huỳnh.",
+      "options": [
+        "Năm cạnh no thay cho sáu cạnh không no",
+        "Không còn vòng ngưng tụ",
+        "Sáu cạnh không no thay cho năm cạnh no",
+        "Không còn nguyên tử S"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G11",
+        "G61",
+        "G63"
+      ]
+    },
+    {
+      "id": 141,
+      "code": "C20",
+      "topic": 9,
+      "type": "single",
+      "original": "Tính chất hóa học nào của vòng β-lactam trong cephalosporin tương tự như ở penicillin cần lưu ý trong phối hợp thuốc?",
+      "stem": "Tính chất chung nào của penicillin và cephalosporin cần lưu ý khi pha với thuốc khác?",
+      "answer": "Vòng β-lactam dễ bị mở bởi thủy phân hoặc tác nhân ái nhân như amin. Khi pha chung có thể xảy ra tương kỵ hóa học và giảm hoạt lực. Cần tra tính tương hợp của từng cặp thuốc, dung môi và nồng độ.",
+      "options": [
+        "Vòng β-lactam dễ bị tác nhân ái nhân mở vòng",
+        "Vòng β-lactam trơ với kiềm",
+        "Đều không có carbonyl amid",
+        "Mọi muối đều tan trong mọi dịch"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G28",
+        "G33",
+        "G75"
+      ]
+    },
+    {
+      "id": 142,
+      "code": "C21",
+      "topic": 6,
+      "type": "single",
+      "original": "Đặc điểm nổi bật của các cephalosporin thế hệ II, III và IV so với thế hệ I là gì?",
+      "stem": "Xu hướng nổi bật từ thế hệ I sang II–IV là gì?",
+      "answer": "Xu hướng từ thế hệ I sang II–IV là tăng hoạt tính trên nhiều Gram âm và tăng độ bền với một số β-lactamase. Hoạt tính Gram dương và trên Pseudomonas thay đổi theo thuốc; không suy ra phổ của từng thuốc chỉ từ thế hệ.",
+      "options": [
+        "Tất cả đều trị được MRSA",
+        "Mở rộng tác dụng trên nhiều Gram âm",
+        "Tất cả đều kháng mọi β-lactamase",
+        "Tất cả đều chỉ dùng đường uống"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G81",
+        "G82",
+        "G88"
+      ]
+    },
+    {
+      "id": 143,
+      "code": "C22",
+      "topic": 6,
+      "type": "single",
+      "original": "Nhóm 3-acetyloxymethyl (CH3COOCH2–) của Cephalothin được chuyển hóa trong cơ thể theo hướng nào?",
+      "stem": "Chuyển hóa đầu tiên của 3-acetoxymethyl ở cephalothin là gì?",
+      "answer": "Esterase thủy phân ester acetat tạo desacetylcephalothin (3–CH₂OH), có hoạt tính thấp hơn. Nhóm OH mới tạo có thể tham gia đóng vòng với carboxyl ở C-4 tạo lacton mất hoạt tính.",
+      "options": [
+        "Gắn thêm methoxy vào C-7",
+        "Khử acetyl tạo dẫn chất hydroxymethyl",
+        "Oxy hóa thành sulfon",
+        "Khử vòng thiazin thành thiazolidin"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G74",
+        "G78"
+      ]
+    },
+    {
+      "id": 144,
+      "code": "C23",
+      "topic": 6,
+      "type": "single",
+      "original": "Để hạn chế chuyển hóa bất lợi của nhóm 3-acetyloxymethyl (CH3COOCH2–) trên cephalosporin, sự thay đổi cấu trúc nào được áp dụng?",
+      "stem": "Cặp nhóm nào có thể thay 3-acetoxymethyl để hạn chế thủy phân?",
+      "answer": "Có thể thay acetoxymethyl bằng methyl như ở cephalexin hoặc carbamoyloxymethyl như ở cefoxitin và cefuroxim. Các nhóm này giảm nguy cơ thủy phân ở C-3 bởi esterase.",
+      "options": [
+        "Hai ester acetat tương đương",
+        "Chỉ giữ nguyên acetoxymethyl",
+        "Mở vòng β-lactam rồi gắn acetat",
+        "Methyl hoặc carbamoyloxymethyl"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G78",
+        "G85",
+        "G86"
+      ]
+    },
+    {
+      "id": 145,
+      "code": "C24",
+      "topic": 6,
+      "type": "single",
+      "original": "Nhóm cis-alkyloximino ở C-α của mạch nhánh 7-acylamino mang lại ưu điểm nào cho cephalosporin thế hệ sau?",
+      "stem": "Ưu điểm chính của cis-alkoxyimino tại mạch 7-acylamino là gì?",
+      "answer": "Nhóm cis-alkoxyimino tạo hàng rào không gian quanh vùng phản ứng, làm nhiều β-lactamase khó thủy phân thuốc. Nhờ đó lượng thuốc còn hoạt tính có thể tăng ở những chủng nhạy.",
+      "options": [
+        "Làm mất mọi điện tích",
+        "Ức chế DHP-I ở thận",
+        "Tăng bền với nhiều β-lactamase",
+        "Loại bỏ nhu cầu gắn PBP"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G77",
+        "G98",
+        "G102"
+      ]
+    },
+    {
+      "id": 146,
+      "code": "C25",
+      "topic": 6,
+      "type": "single",
+      "original": "Khác biệt hệ vòng giữa Cephalosporin C và Penicillin G ảnh hưởng đến sức căng của vòng β-lactam như thế nào?",
+      "stem": "So với penam, vòng sáu cạnh của cephem ảnh hưởng sức căng ra sao theo bài?",
+      "answer": "Vòng sáu cạnh của cephem linh hoạt hơn vòng năm cạnh của penam, nên làm giảm một phần sức căng do ngưng tụ. Vòng β-lactam bốn cạnh vẫn căng và còn khả năng acyl hóa PBP.",
+      "options": [
+        "Làm β-lactam tự mở ngay",
+        "Xóa hoàn toàn sức căng",
+        "Luôn làm tăng gấp đôi sức căng",
+        "Giảm một phần sức căng"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G61"
+      ]
+    },
+    {
+      "id": 147,
+      "code": "C26",
+      "topic": 6,
+      "type": "single",
+      "original": "So với Penicillin G, Cephalosporin C có độ bền với penicillinase như thế nào?",
+      "stem": "So với penicillin G, cephalosporin C có đặc điểm nào?",
+      "answer": "Cephalosporin C bền hơn penicillin G trước penicillinase của tụ cầu. Điều này không có nghĩa là cephalosporin C kháng mọi β-lactamase hoặc có hoạt lực lâm sàng cao.",
+      "options": [
+        "Không còn vòng β-lactam",
+        "Luôn bị thủy phân nhanh hơn",
+        "Ức chế mọi β-lactamase",
+        "Bền hơn với penicillinase tụ cầu"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G59",
+        "G61",
+        "G69",
+        "G84"
+      ]
+    },
+    {
+      "id": 148,
+      "code": "C27",
+      "topic": 6,
+      "type": "single",
+      "original": "Nhóm 7α-methoxy trong Cefoxitin làm tăng khả năng kháng β-lactamase chủ yếu theo cơ chế nào?",
+      "stem": "7α-methoxy ở cefoxitin bảo vệ thuốc chủ yếu nhờ cơ chế nào?",
+      "answer": "7α–OCH₃ án ngữ không gian gần vòng β-lactam, gây khó khăn cho enzym khi định hướng cơ chất để thủy phân. Đây là cơ chế bảo vệ khác với ức chế enzym bằng clavulanat.",
+      "options": [
+        "Cản trở không gian",
+        "Hoạt hóa esterase",
+        "Tạo liên kết với calci",
+        "Giải phóng clavulanat"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G79",
+        "G106"
+      ]
+    },
+    {
+      "id": 149,
+      "code": "C28",
+      "topic": 6,
+      "type": "single",
+      "original": "Việc thay nhóm 3-acetyloxymethyl (CH3COOCH2–) của cephalosporin bằng nhóm 3-methyl (CH3–) mang lại lợi ích nào?",
+      "stem": "Thay 3-acetoxymethyl bằng 3-methyl giúp hạn chế điều gì?",
+      "answer": "Thay bằng –CH₃ loại bỏ liên kết ester dễ bị cắt ở C-3, hạn chế tạo dẫn chất hydroxymethyl và lacton qua đường đó. Tính bền này thuận lợi cho đường uống nếu các yếu tố khác phù hợp.",
+      "options": [
+        "Thủy phân ester C-3",
+        "Sự hiện diện của nhóm C-4 carboxyl",
+        "Gắn vào PBP",
+        "Hình thành khung cephem"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G78",
+        "G85",
+        "G91"
+      ]
+    },
+    {
+      "id": 150,
+      "code": "C29",
+      "topic": 9,
+      "type": "single",
+      "original": "Tính acid mạnh của nhóm 4-carboxylic ở cephalosporin có thể gây vấn đề nào khi phối hợp thuốc tiêm?",
+      "stem": "Khi thay đổi pH hoặc ion đối trong dung dịch tiêm, nguy cơ nào liên quan đến tính acid của thuốc?",
+      "answer": "Carboxyl ở C-4 thường ở dạng –COO⁻ trong dung dịch gần trung tính. Thay đổi pH hoặc gặp ion đối thích hợp có thể gây giảm độ tan, kết tủa. Ví dụ đã xác nhận là ceftriaxon với Ca²⁺; không thể quy mọi tương kỵ cho riêng C-4 hay áp dụng cho cả nhóm.",
+      "options": [
+        "Chuyển toàn bộ thuốc thành khí",
+        "Giảm độ tan và có thể kết tủa",
+        "Luôn tăng độ tan vô hạn",
+        "Tự tạo thêm nhóm amid"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G24",
+        "G76",
+        "G100",
+        "X4"
+      ]
+    },
+    {
+      "id": 151,
+      "code": "C30",
+      "topic": 6,
+      "type": "single",
+      "original": "Đặc điểm cấu trúc nào góp phần giúp Cephalexin trở thành cephalosporin dùng đường uống?",
+      "stem": "Nhóm nào ở C-3 của cephalexin thuận lợi cho đường uống?",
+      "answer": "Cephalexin có –CH₃ ở C-3 thay cho nhóm ester dễ thủy phân. Mạch bên α-amino còn giúp bền với acid. Nhờ đó thuốc ít bị mất hoạt tính trước hấp thu.",
+      "options": [
+        "–CH₂–pyridinium",
+        "–CH₂OH",
+        "–CH₃",
+        "–CH₂OCOCH₃"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G78",
+        "G91"
+      ]
+    },
+    {
+      "id": 152,
+      "code": "C31",
+      "topic": 6,
+      "type": "single",
+      "original": "Đặc điểm cấu trúc nào hỗ trợ một số cephalosporin thế hệ III/IV như Ceftazidim tăng tác dụng trên Pseudomonas aeruginosa?",
+      "stem": "Tổ hợp đặc trưng của ceftazidim có hoạt tính trên P. aeruginosa là gì?",
+      "answer": "Ở ceftazidim, nhánh 7-aminothiazolyl mang oxim Z có thêm carboxylat hỗ trợ gắn PBP3; pyridinium C-3 góp phần tạo phân bố điện tích thuận lợi. Các thuốc thế hệ IV có thể đạt hoạt tính qua tổ hợp nhóm khác.",
+      "options": [
+        "3-methyl và nhánh phenylglycyl đơn thuần",
+        "Hai methoxy ortho của methicillin",
+        "Nhóm benzathin ở C-3",
+        "Oxim mang carboxyl ở mạch C-7 và pyridinium ở C-3"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G81",
+        "G102",
+        "X1",
+        "X2"
+      ]
+    },
+    {
+      "id": 153,
+      "code": "C32",
+      "topic": 9,
+      "type": "single",
+      "original": "Tác dụng phụ tăng nguy cơ xuất huyết của một số cephalosporin liên quan đến nhóm cấu trúc nào?",
+      "stem": "Mô típ nào liên quan nguy cơ giảm prothrombin máu?",
+      "answer": "Nhóm N-methylthiotetrazol (NMTT) có thể được giải phóng từ mạch C-3, ảnh hưởng chu trình vitamin K, làm giảm hoạt tính đông máu phụ thuộc vitamin K và tăng nguy cơ chảy máu.",
+      "options": [
+        "2-aminothiazol",
+        "NMTT",
+        "Methyl đơn thuần",
+        "Vinyl"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G78",
+        "G103",
+        "X5"
+      ]
+    },
+    {
+      "id": 154,
+      "code": "C33",
+      "topic": 6,
+      "type": "single",
+      "original": "Sự thay thế lưu huỳnh (S) bằng nhóm methylen (CH2) trong nhân cephem của cefaclor để tạo thành loracarbef mang lại lợi ích hóa dược nào?",
+      "stem": "Thay S của cefaclor bằng –CH₂– tạo loracarbef có lợi ích nào theo bài?",
+      "answer": "Thay S bằng –CH₂– tạo khung carbacephem của loracarbef. Theo bài giảng, chất này bền với acid hơn cefaclor, thuận lợi cho dạng uống. Không suy ra cefaclor không uống được.",
+      "options": [
+        "Chuyển thuốc thành muối tiêm kéo dài",
+        "Chuyển thành monobactam",
+        "Làm mất vòng β-lactam",
+        "Tăng độ bền trong acid"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G65",
+        "G93"
+      ]
+    },
+    {
+      "id": 155,
+      "code": "C34",
+      "topic": 9,
+      "type": "single",
+      "original": "Kháng sinh cephalosporin thế hệ II cefotetan có cấu trúc dị vòng C-3 chứa nhóm N-methyltetrazol. Tác dụng phụ cần lưu ý nhất khi sử dụng cefotetan cho bệnh nhân là gì?",
+      "stem": "Biến cố đông máu cần lưu ý với cefotetan mang NMTT là gì?",
+      "answer": "Đặc biệt lưu ý giảm hoạt tính prothrombin, kéo dài thời gian prothrombin và xuất huyết, nhất là khi dinh dưỡng kém. Cũng có thể có phản ứng kiểu disulfiram với rượu. Hai nguy cơ này đều được ghi trên nhãn cefotetan.",
+      "options": [
+        "Tăng tổng hợp vitamin K",
+        "Tăng đông do tăng prothrombin",
+        "Giảm hoạt tính prothrombin và chảy máu",
+        "Tăng kết tập tiểu cầu bắt buộc"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G78",
+        "X5"
+      ]
+    },
+    {
+      "id": 156,
+      "code": "C35",
+      "topic": 6,
+      "type": "single",
+      "original": "Tại sao ceftazidime lại không có tác dụng kháng khuẩn tốt trên Gram (+) so với các thế hệ III khác?",
+      "stem": "So với cefotaxim trên các chủng trong nghiên cứu X28, ceftazidim có đặc điểm nào?",
+      "answer": "Mạch oxyimino lớn, phân cực của ceftazidim tạo tương tác thuận lợi với PBP3 của Pseudomonas. Các acid amin tại vị trí gắn của PBP thay đổi theo loài, nên lợi thế này không nhất thiết còn ở Gram dương. Trong thử nghiệm X28, ceftazidim yếu hơn cefotaxim trên tụ cầu. Không quy toàn bộ khác biệt cho một nhóm thế hay mọi Gram dương.",
+      "options": [
+        "Mạnh hơn trên cả hai nhóm",
+        "Yếu hơn trên cả hai nhóm",
+        "Mạnh hơn trên tụ cầu, yếu hơn trên P. aeruginosa",
+        "Mạnh hơn trên P. aeruginosa, yếu hơn trên tụ cầu"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G77",
+        "G102",
+        "X2",
+        "X6",
+        "X28"
+      ]
+    },
+    {
+      "id": 157,
+      "code": "C36",
+      "topic": 9,
+      "type": "single",
+      "original": "Tại sao nguy cơ tủa ceftriaxone-calci lại đặc biệt nguy hiểm ở trẻ sơ sinh dưới 28 ngày tuổi?",
+      "stem": "Vì sao ceftriaxon chống chỉ định ở trẻ sơ sinh ≤28 ngày cần calci tĩnh mạch?",
+      "answer": "Huyết tương sơ sinh dễ xuất hiện tủa ceftriaxon–calci hơn trong thử nghiệm. Đã có ca tử vong với tinh thể ở phổi và thận. Nhãn chống chỉ định ceftriaxon ở trẻ sơ sinh ≤28 ngày cần hoặc dự kiến cần calci tĩnh mạch, kể cả dinh dưỡng ngoài đường tiêu hóa.",
+      "options": [
+        "Tủa có thể gây tổn thương phổi, thận và tử vong",
+        "Calci thúc đẩy phản ứng phân hủy vòng β-lactam trong dạ dày",
+        "Calci ức chế chuyển hóa ceftriaxon qua CYP1A2",
+        "Calci làm tăng thải ceftriaxon qua mật"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G100",
+        "X4",
+        "X7"
+      ]
+    },
+    {
+      "id": 158,
+      "code": "C37",
+      "topic": 6,
+      "type": "single",
+      "original": "Cấu trúc carboxyl tự do trong nhóm 2-carboxypropan-2-yl oxim của ceftazidime có vai trò quyết định nào đối với hoạt tính?",
+      "stem": "Carboxylat mạch oxim của ceftazidim có vai trò gì trong phức PBP3?",
+      "answer": "Carboxylat của mạch oxim là một điểm tương tác bổ sung. Trong cấu trúc phức với PBP3 của P. aeruginosa, nhóm này nhận liên kết hydro từ Arg489, giúp ổn định sự gắn. Phân biệt với carboxylat của nhân cephem ở C-4.",
+      "options": [
+        "Thay thế hoàn toàn β-lactam",
+        "Tạo tiếp xúc hydro với Arg489",
+        "Tự thủy phân thành clavulanat",
+        "Tạo muối depot với benzathin"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G102",
+        "X1",
+        "X2"
+      ]
+    },
+    {
+      "id": 159,
+      "code": "C38",
+      "topic": 9,
+      "type": "single",
+      "original": "Một bệnh nhân nhiễm vi khuẩn Gram âm sinh β-lactamase cần điều trị bằng kháng sinh β-lactam đường tiêm. Dựa trên phổ tác dụng và độ bền với β-lactamase, lựa chọn nào phù hợp nhất?",
+      "stem": "Nếu chỉ biết vi khuẩn Gram âm sinh β-lactamase và cần thuốc tiêm, kết luận nào hợp lý?",
+      "answer": "Không đủ dữ kiện để chọn một thuốc tối ưu. Cefepim tiêm là một ví dụ nếu chủng Gram âm còn nhạy và phù hợp vị trí nhiễm. Phải biết vi khuẩn, cơ chế kháng, kháng sinh đồ và tình trạng người bệnh. Chỉ ghi “sinh β-lactamase” không bảo đảm cefepim có hiệu quả.",
+      "options": [
+        "Luôn ưu tiên cefepim dù kháng sinh đồ kháng",
+        "Chỉ cefalexin đường uống phù hợp",
+        "Mọi cephalosporin tiêm đều có hiệu quả",
+        "Cần thêm dữ liệu nhạy cảm và vị trí nhiễm để chọn thuốc"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G82",
+        "G105",
+        "X3"
+      ]
+    },
+    {
+      "id": 160,
+      "code": "C39",
+      "topic": 6,
+      "type": "single",
+      "original": "Để thiết kế cephalosporin có tác dụng mạnh trên Gram âm và tăng khả năng kháng β-lactamase, chiến lược nào phù hợp nhất?",
+      "stem": "Tổ hợp nào ở mạch C-7 vừa hỗ trợ hoạt tính Gram âm vừa tăng bền với nhiều β-lactamase?",
+      "answer": "Theo SAR của bài, phối hợp mô típ 2-aminothiazol với oxyimino Z ở mạch C-7 giúp hỗ trợ gắn PBP và che chắn trước nhiều β-lactamase. Một nhóm mang điện dương ở C-3 như ở cefepim có thể hỗ trợ thấm màng ngoài.",
+      "options": [
+        "Carboxyl bị khóa vĩnh viễn",
+        "Chỉ phenyl không thế",
+        "Chỉ acetat ở C-3",
+        "2-aminothiazol và oxyimino Z"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G77",
+        "G78",
+        "G82"
+      ]
+    },
+    {
+      "id": 161,
+      "code": "C40",
+      "topic": 9,
+      "type": "single",
+      "original": "Để chuyển một cephalosporin phổ rộng đường tiêm thành dạng có thể dùng đường uống, chiến lược nào phù hợp?",
+      "stem": "Chiến lược tiền thuốc nào hỗ trợ hấp thu qua đường uống?",
+      "answer": "Nếu hấp thu kém do carboxylat, có thể che tạm –COOH ở C-4 bằng ester dễ được esterase thủy phân, như cefuroxim axetil hoặc cefpodoxim proxetil. Sau hấp thu phải tái tạo thuốc mẹ. Cần kiểm tra cả độ bền tiêu hóa và hiệu quả chuyển hóa.",
+      "options": [
+        "Mở vĩnh viễn vòng β-lactam",
+        "Loại hẳn carboxyl C-4",
+        "Tạo ester C-4 có thể giải phóng thuốc mẹ",
+        "Đảo cấu hình cis thành trans"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G76",
+        "G92",
+        "G95"
+      ]
+    },
+    {
+      "id": 162,
+      "code": "C41",
+      "topic": 9,
+      "type": "single",
+      "original": "Trong sản xuất nguyên liệu Cefuroxime axetil đường uống, tại sao nhà sản xuất phải bào chế dưới dạng hỗn hợp vô định hình (amorphous) thay vì dạng tinh thể (crystalline)?",
+      "stem": "Lý do dược học để ưu tiên cefuroxim axetil vô định hình là gì?",
+      "answer": "Dạng vô định hình không có mạng tinh thể trật tự dài hạn, thường hòa tan nhanh hơn, giúp tăng lượng thuốc sẵn sàng hấp thu. Cefuroxim axetil vô định hình đã cho sinh khả dụng cao hơn dạng tinh thể trong tài liệu dẫn. Đây là lựa chọn công thức, không phải quy định mọi chế phẩm đều phải như vậy; cần kiểm soát tái kết tinh.",
+      "options": [
+        "Làm mất nhu cầu thủy phân tiền thuốc",
+        "Có thể cải thiện hòa tan và sinh khả dụng",
+        "Tạo trực tiếp muối calci",
+        "Luôn bền nhiệt hơn mọi dạng tinh thể"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G92",
+        "X8",
+        "X9"
+      ]
+    },
+    {
+      "id": 163,
+      "code": "C42",
+      "topic": 9,
+      "type": "single",
+      "original": "Khi lựa chọn cefoperazon điều trị nhiễm khuẩn nặng cho bệnh nhân cao tuổi hoặc suy dinh dưỡng kéo dài, dược sĩ lâm sàng cần đưa ra khuyến cáo phối hợp thuốc nào?",
+      "stem": "Cần cân nhắc chất nào khi bệnh nhân dùng cefoperazon có nguy cơ thiếu hụt gây rối loạn đông máu?",
+      "answer": "Cân nhắc vitamin K₁ (phytomenadion) nếu có nguy cơ thiếu vitamin K hoặc rối loạn đông máu. Đánh giá dinh dưỡng, dấu hiệu xuất huyết và theo dõi PT/INR. Nghiên cứu dẫn khảo sát cefoperazon–sulbactam ở người bệnh nặng; không mặc định dự phòng cho mọi người cao tuổi.",
+      "options": [
+        "Vitamin C",
+        "Acid folic",
+        "Vitamin K₁",
+        "Calci carbonat"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G78",
+        "G103",
+        "X10"
+      ]
+    },
+    {
+      "id": 164,
+      "code": "C43",
+      "topic": 9,
+      "type": "single",
+      "original": "Tại sao sinh khả dụng của viên nén Cefuroxime axetil (uống cùng thức ăn đạt khoảng 50%) lại giảm mạnh nếu bệnh nhân uống chung với các thuốc kháng acid dạ dày (như PPI, kháng H2)?",
+      "stem": "Thuốc giảm tiết acid có thể ảnh hưởng cefuroxim axetil đường uống như thế nào?",
+      "answer": "Thuốc giảm tiết acid làm pH dạ dày tăng, có thể làm giảm lượng tiền thuốc hòa tan và hấp thu, triệt tiêu lợi ích của bữa ăn. Nhãn viên nén ghi F tăng từ 37% lên 52% sau ăn và khuyến cáo tránh phối hợp với PPI hoặc kháng H₂. Đây là nguy cơ giảm F, không có mức giảm cố định cho mọi người.",
+      "options": [
+        "Tăng F lên 100%",
+        "Chỉ ảnh hưởng nếu dùng đường tiêm",
+        "Chuyển thành ceftriaxon",
+        "Giảm sinh khả dụng và làm mất lợi ích của bữa ăn"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G92",
+        "X11"
+      ]
+    },
+    {
+      "id": 165,
+      "code": "P01",
+      "topic": 7,
+      "type": "single",
+      "original": "Khung cấu trúc penam cơ bản của nhóm các kháng sinh penicillin được hình thành từ sự ngưng tụ của hai vòng nào?",
+      "stem": "Hai vòng nào tạo khung penam?",
+      "answer": "Nhân penam gồm vòng β-lactam bốn cạnh ngưng tụ với vòng thiazolidin năm cạnh no chứa S. Khi có nhóm amino ở C-6 và carboxyl trên khung tương ứng, ta có nhân 6-APA dùng trong bán tổng hợp.",
+      "options": [
+        "β-lactam và dihydrothiazin",
+        "β-lactam và thiazolidin",
+        "Thiazol và pyridin",
+        "β-lactam và benzen"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G11",
+        "G19",
+        "G20"
+      ]
+    },
+    {
+      "id": 166,
+      "code": "P02",
+      "topic": 9,
+      "type": "single",
+      "original": "Trong bào chế thuốc tiêm, để tăng độ tan của các penicillin trong nước, người ta thường chuyển chúng sang dạng muối nào?",
+      "stem": "Muối nào thường giúp penicillin dễ tan trong nước?",
+      "answer": "Chuyển –COOH thành muối natri hoặc kali. Carboxylat mang điện được nước hydrat hóa tốt nên các muối này thường dễ tan, thích hợp pha dung dịch tiêm theo nhãn chế phẩm.",
+      "options": [
+        "Muối với amin hữu cơ cồng kềnh ít tan",
+        "Benzathin",
+        "Natri hoặc kali",
+        "Procain"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G24",
+        "G49"
+      ]
+    },
+    {
+      "id": 167,
+      "code": "P03",
+      "topic": 9,
+      "type": "single",
+      "original": "Penicillin G có độ tan rất kém trong nước thường được bào chế dạng hỗn dịch tiêm bắp để giải phóng hoạt chất kéo dài là muối nào?",
+      "stem": "Muối penicillin G nào đặc biệt ít tan, có tác dụng kéo dài nhất trong các lựa chọn?",
+      "answer": "Điển hình là benzathin penicillin G, muối rất ít tan, tạo kho giải phóng chậm sau tiêm bắp sâu. Procain penicillin G cũng ít tan và có tác dụng kéo dài nhưng ngắn hơn. Không dùng hỗn dịch depot này theo đường tĩnh mạch.",
+      "options": [
+        "Natri",
+        "Kali",
+        "Benzathin",
+        "Procain"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G23",
+        "G25",
+        "X13",
+        "X14"
+      ]
+    },
+    {
+      "id": 168,
+      "code": "P04",
+      "topic": 7,
+      "type": "single",
+      "original": "Cấu trúc của dicloxacillin khác với cấu trúc của cloxacillin do trên vòng phenyl ở điểm nào?",
+      "stem": "Thay đổi nào phân biệt dicloxacillin với cloxacillin?",
+      "answer": "Cloxacillin mang một Cl ở vị trí ortho của vòng phenyl. Dicloxacillin thêm Cl ở ortho còn lại, thành kiểu thế 2,6-dichloro. Hai chất cùng thuộc dãy isoxazolylpenicillin.",
+      "options": [
+        "Loại toàn bộ Cl",
+        "Thêm methyl vào nhân β-lactam",
+        "Đổi một Cl thành F duy nhất",
+        "Thêm Cl để tạo vòng 2,6-dichlorophenyl"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G39",
+        "G51"
+      ]
+    },
+    {
+      "id": 169,
+      "code": "P05",
+      "topic": 7,
+      "type": "single",
+      "original": "Mạch nhánh acyl ở vị trí C-6 của ampicillin khác với penicillin G ở đặc điểm nào?",
+      "stem": "So với penicillin G, ampicillin có thêm nhóm nào trên Cα của mạch acyl?",
+      "answer": "Mạch phenylacetyl của penicillin G là Ph–CH₂–CO–. Ampicillin có thêm –NH₂ ở carbon α nên thành Ph–CH(NH₂)–CO–. Đây là dấu hiệu của aminopenicillin.",
+      "options": [
+        "–NH₂",
+        "–Cl",
+        "–OCH₃",
+        "–COOH"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G31",
+        "G41"
+      ]
+    },
+    {
+      "id": 170,
+      "code": "P06",
+      "topic": 7,
+      "type": "single",
+      "original": "Temocillin có đặc điểm cấu trúc nào đặc trưng ở vị trí C-6 giúp bền vững với beta-lactamase?",
+      "stem": "Nhóm thế nổi bật trên nhân temocillin là gì?",
+      "answer": "Temocillin có nhóm 6α-methoxy (–OCH₃) trên nhân penam. Nhóm này cản trở sự tiếp cận của nhiều β-lactamase, giúp thuốc bền hơn ticarcillin trước các enzym tương ứng.",
+      "options": [
+        "7α-methoxy",
+        "3-vinyl",
+        "2,6-dichlorophenyl",
+        "6α-methoxy"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G42",
+        "G47",
+        "G53"
+      ]
+    },
+    {
+      "id": 171,
+      "code": "P07",
+      "topic": 7,
+      "type": "single",
+      "original": "Cấu trúc nào là bắt buộc và tối cần thiết cho hoạt tính kháng khuẩn của penicillin?",
+      "stem": "Trung tâm phản ứng thiết yếu của penicillin là gì?",
+      "answer": "Vòng β-lactam bốn cạnh còn nguyên là trung tâm phản ứng bắt buộc. Ở penicillin cổ điển, hệ hai vòng, cấu hình cis 5R,6R, carboxyl tự do và nhánh 6-acylamino cùng giúp định hướng gắn đích.",
+      "options": [
+        "Nhóm phenoxy bắt buộc",
+        "Vòng isoxazol bắt buộc",
+        "Vòng β-lactam nguyên vẹn",
+        "Ester bền của carboxyl"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G21",
+        "G46"
+      ]
+    },
+    {
+      "id": 172,
+      "code": "P08",
+      "topic": 7,
+      "type": "single",
+      "original": "Đặc điểm nào là ưu điểm quan trọng của penicillin G cũng như các kháng sinh β-lactam nói chung?",
+      "stem": "Vì sao β-lactam có tính chọn lọc với vi khuẩn?",
+      "answer": "Ưu điểm là diệt khuẩn có tính chọn lọc: ức chế tạo liên kết chéo peptidoglycan ở vi khuẩn đang tăng trưởng. Tế bào người không có vách peptidoglycan nên độc tính trực tiếp lên đích tương ứng thấp. Nguy cơ dị ứng vẫn có.",
+      "options": [
+        "Đích tạo vách peptidoglycan vắng ở tế bào người",
+        "Thuốc chỉ gắn ribosom người",
+        "Thuốc chỉ tác động lên virus",
+        "Mọi β-lactam đều không gây dị ứng"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G8",
+        "G15",
+        "G70",
+        "X12"
+      ]
+    },
+    {
+      "id": 173,
+      "code": "P09",
+      "topic": 7,
+      "type": "single",
+      "original": "Kháng sinh penicillin tự nhiên nào có đặc điểm phổ hẹp trên Gram (+), không kháng được penicillinase và không bền trong acid dịch vị?",
+      "stem": "Penicillin tự nhiên nào kém bền acid và nhạy penicillinase?",
+      "answer": "Penicillin G (benzylpenicillin) có phổ tương đối hẹp, tác dụng tốt trên nhiều chủng Gram dương nhạy cảm. Thuốc kém bền trong acid và bị penicillinase thủy phân. Penicillin V bền acid hơn.",
+      "options": [
+        "Penicillin G",
+        "Piperacillin",
+        "Penicillin V",
+        "Oxacillin"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G22",
+        "G48",
+        "G50"
+      ]
+    },
+    {
+      "id": 174,
+      "code": "P10",
+      "topic": 7,
+      "type": "single",
+      "original": "Kháng sinh bán tổng hợp nào thuộc nhóm kháng penicillinase nhờ cản trở không gian của 2 nhóm methoxy (OCH3) ở vị trí ortho?",
+      "stem": "Thuốc nào có hai nhóm methoxy ortho ở mạch benzoyl?",
+      "answer": "Methicillin có nhánh 2,6-dimethoxybenzoyl. Hai nhóm methoxy ở hai vị trí ortho tạo cản trở không gian, bảo vệ vòng β-lactam trước penicillinase của tụ cầu.",
+      "options": [
+        "Dicloxacillin",
+        "Temocillin",
+        "Methicillin",
+        "Amoxicillin"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G37",
+        "G51"
+      ]
+    },
+    {
+      "id": 175,
+      "code": "P11",
+      "topic": 7,
+      "type": "single",
+      "original": "Kháng sinh α-aminobenzylpenicillin nào sau đây có đặc tính bền trong môi trường acid và có phổ tác dụng mở rộng sang vi khuẩn Gram âm?",
+      "stem": "Thuốc nào là α-aminobenzylpenicillin bền acid và có phổ mở rộng?",
+      "answer": "Ampicillin là ví dụ. Amoxicillin cũng thuộc nhóm này và có thêm OH ở para. Nhóm α-amino thuận lợi cho độ bền acid và phổ trên một số Gram âm; cả hai vẫn có thể bị penicillinase phá hủy.",
+      "options": [
+        "Ticarcillin",
+        "Methicillin",
+        "Ampicillin",
+        "Penicillin G"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G41",
+        "G52"
+      ]
+    },
+    {
+      "id": 176,
+      "code": "P12",
+      "topic": 7,
+      "type": "single",
+      "original": "Kháng sinh penicillin bán tổng hợp nào sau đây có phổ kháng khuẩn rất rộng trên vi khuẩn Gram âm, bao gồm cả Pseudomonas aeruginosa?",
+      "stem": "Ureidopenicillin nào có phổ bao gồm P. aeruginosa nhạy cảm?",
+      "answer": "Piperacillin là ureidopenicillin bán tổng hợp có phổ Gram âm rộng, bao gồm P. aeruginosa nhạy cảm. Một số carboxypenicillin cũng có phổ này. Tính nhạy của từng chủng cần được xác định riêng.",
+      "options": [
+        "Amoxicillin",
+        "Penicillin V",
+        "Cloxacillin",
+        "Piperacillin"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G43",
+        "G44",
+        "G54"
+      ]
+    },
+    {
+      "id": 177,
+      "code": "P13",
+      "topic": 7,
+      "type": "single",
+      "original": "Nhóm kháng sinh α-carboxypenicillin (như Carbenicillin, Ticarcillin) có đặc điểm nào?",
+      "stem": "Đặc điểm chung của carbenicillin và ticarcillin là gì?",
+      "answer": "Carbenicillin và ticarcillin có thêm –COOH ở Cα của mạch acyl. Chúng phân cực, mở rộng phổ trên nhiều Gram âm kể cả một số Pseudomonas, hấp thu đường uống kém và dạng hoạt tính thường dùng đường tiêm. Chúng không bền với nhiều β-lactamase.",
+      "options": [
+        "Bền với mọi β-lactamase",
+        "Thêm carboxyl ở Cα, tăng phân cực và mở rộng phổ Gram âm",
+        "Có hai methoxy ortho",
+        "Hấp thu uống tốt do mất carboxyl"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G42",
+        "G53"
+      ]
+    },
+    {
+      "id": 178,
+      "code": "P14",
+      "topic": 7,
+      "type": "single",
+      "original": "Kháng sinh Methicillin có các đặc tính nào?",
+      "stem": "Đặc điểm nào đúng với methicillin?",
+      "answer": "Methicillin là penicillin bán tổng hợp phổ hẹp, bền penicillinase tụ cầu nhưng không bền acid. Vai trò lịch sử là chống tụ cầu nhạy methicillin sinh penicillinase; không suy ra tác dụng trên MRSA có đích PBP biến đổi.",
+      "options": [
+        "Dùng uống vì bền acid",
+        "Có hiệu lực tin cậy trên MRSA",
+        "Bền penicillinase tụ cầu, kém bền acid",
+        "Bền acid, dễ bị penicillinase phá hủy"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G37",
+        "G48",
+        "G51"
+      ]
+    },
+    {
+      "id": 179,
+      "code": "P15",
+      "topic": 9,
+      "type": "single",
+      "original": "Nhận định nào đúng về độ an toàn và tác dụng phụ của Penicillin G?",
+      "stem": "Cảnh báo quan trọng nào đúng với penicillin G?",
+      "answer": "Penicillin G có độc tính chọn lọc thuận lợi nhưng có thể gây quá mẫn từ phát ban, mày đay đến phản vệ đe dọa tính mạng. Sản phẩm mở vòng gắn protein cơ thể có thể tạo kháng nguyên kích thích miễn dịch.",
+      "options": [
+        "Luôn gây độc tế bào người do phá hủy vách",
+        "Không thể gây dị ứng do phân tử nhỏ",
+        "Chỉ gây dị ứng khi uống",
+        "Có thể gây phản vệ dù độc tính trực tiếp tương đối thấp"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G18",
+        "G70",
+        "X12"
+      ]
+    },
+    {
+      "id": 180,
+      "code": "P16",
+      "topic": 9,
+      "type": "single",
+      "original": "Vì sao thuốc tiêm Penicillin G natri nên bào chế ở dạng bột đông khô pha tiêm hơn là dạng dung dịch?",
+      "stem": "Lý do lựa chọn dạng bột pha tiêm penicillin G natri là gì?",
+      "answer": "Hạn chế nước trong chế phẩm khô giúp giảm thủy phân vòng β-lactam khi bảo quản. Sau hoàn nguyên, độ ổn định có giới hạn và phụ thuộc nhiệt độ. Đông khô là một cách tạo bột; không phải mọi chế phẩm bột đều nhất thiết được đông khô.",
+      "options": [
+        "Tạo hoạt tính trên MRSA",
+        "Hạn chế thủy phân khi bảo quản",
+        "Loại hoàn toàn nguy cơ quá mẫn",
+        "Tạo kho tiêm bắp rất ít tan như benzathin"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G28",
+        "X12"
+      ]
+    },
+    {
+      "id": 181,
+      "code": "P17",
+      "topic": 9,
+      "type": "single",
+      "original": "Muối Procain penicillin G được thiết kế nhằm mục đích chính nào?",
+      "stem": "Mục tiêu dược động học của procain penicillin G là gì?",
+      "answer": "Muối procain ít tan hơn muối natri hoặc kali nên sau tiêm bắp giải phóng penicillin G chậm hơn, kéo dài tác dụng. Procain còn có đặc tính gây tê tại chỗ, có thể giúp giảm đau với chế phẩm phù hợp.",
+      "options": [
+        "Tăng tốc độ thải trừ ở thận",
+        "Tăng sinh khả dụng đường uống",
+        "Làm chậm hấp thu từ vị trí tiêm bắp",
+        "Tạo dung dịch truyền tĩnh mạch đậm đặc"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G24",
+        "G25",
+        "X14",
+        "X15"
+      ]
+    },
+    {
+      "id": 182,
+      "code": "P18",
+      "topic": 9,
+      "type": "single",
+      "original": "Tại sao muối Benzathin penicillin G lại cho thời gian tác dụng kéo dài hơn so với Procain penicillin G?",
+      "stem": "Điều giải thích thời gian tác dụng dài hơn của dạng benzathin là gì?",
+      "answer": "Muối benzathin đặc biệt ít tan, hòa tan chậm hơn tại vị trí tiêm bắp. Vì vậy penicillin G đi vào máu từ kho thuốc trong thời gian dài hơn so với dạng procain. Khác biệt chủ yếu nằm ở tốc độ giải phóng, không phải thay đổi đích tác dụng.",
+      "options": [
+        "Tăng ái lực nội tại của penicillin G với PBP",
+        "Ức chế hoàn toàn chuyển hóa gan",
+        "Hòa tan và giải phóng tại cơ chậm hơn",
+        "Tăng mạnh tốc độ hòa tan"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G24",
+        "G25",
+        "X13",
+        "X14"
+      ]
+    },
+    {
+      "id": 183,
+      "code": "P19",
+      "topic": 9,
+      "type": "single",
+      "original": "Khi phối hợp Penicillin G natri với dung dịch tiêm truyền Glucose 5%, lưu ý gì khi pha chế và sử dụng?",
+      "stem": "Cần làm gì trước khi pha penicillin G natri với glucose 5%?",
+      "answer": "Chỉ dùng glucose 5% nếu nhãn hoặc dữ liệu tương hợp cho phép với đúng chế phẩm và nồng độ. Kiểm tra pH, nhiệt độ, thời gian sau pha và quy trình vô khuẩn. Đã có dữ liệu ổn định ở 5 °C trong điều kiện cụ thể; không suy rộng sang nhiệt độ phòng hay tự kéo dài thời gian sử dụng.",
+      "options": [
+        "Mặc định hỗn hợp bền vô hạn ở nhiệt độ phòng",
+        "Chỉ dựa vào việc dung dịch còn trong",
+        "Coi mọi dung dịch glucose đều như nhau",
+        "Đối chiếu chế phẩm, nồng độ và điều kiện ổn định đã xác nhận"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G28",
+        "G29",
+        "X12",
+        "X16"
+      ]
+    },
+    {
+      "id": 184,
+      "code": "P20",
+      "topic": 7,
+      "type": "single",
+      "original": "Vì sao Penicillin G không được sử dụng qua đường uống để điều trị nhiễm khuẩn toàn thân?",
+      "stem": "Vì sao penicillin G không phải lựa chọn uống tin cậy cho tác dụng toàn thân?",
+      "answer": "Acid dạ dày thúc đẩy phân hủy, làm mất vòng β-lactam của một phần đáng kể penicillin G. Vì vậy lượng thuốc nguyên vẹn hấp thu thường thấp và không ổn định cho điều trị toàn thân. Penicillin V bền acid hơn.",
+      "options": [
+        "Bền tuyệt đối ở pH thấp",
+        "Không có nhóm carboxyl",
+        "Không bao giờ có hoạt tính trên Gram dương",
+        "Dễ bị phân hủy trong acid dịch vị"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G22",
+        "G29",
+        "G31"
+      ]
+    },
+    {
+      "id": 185,
+      "code": "P21",
+      "topic": 9,
+      "type": "single",
+      "original": "Biện pháp nào giúp giảm đau tại vị trí tiêm bắp khi sử dụng penicillin G?",
+      "stem": "Biện pháp nào đã có dữ liệu giảm đau khi tiêm bắp trong bối cảnh thích hợp?",
+      "answer": "Khi phù hợp chỉ định, chế phẩm có procain có thể giảm đau tại chỗ nhờ tác dụng gây tê. Nghiên cứu so sánh cho thấy Bicillin C-R ít đau hơn L-A trong bối cảnh khảo sát. Không tự thêm thuốc tê hoặc thay thế hai chế phẩm cho nhau.",
+      "options": [
+        "Lựa chọn chế phẩm chứa procain nếu đúng chỉ định",
+        "Đổi sang dạng muối bất kỳ với cùng thể tích",
+        "Tiêm tĩnh mạch hỗn dịch benzathin",
+        "Tự pha thêm bất kỳ thuốc tê nào"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G25",
+        "X14",
+        "X15"
+      ]
+    },
+    {
+      "id": 186,
+      "code": "P22",
+      "topic": 7,
+      "type": "single",
+      "original": "Cơ chế chính giải thích sự kém bền acid dịch vị của Penicillin G là gì?",
+      "stem": "Nhóm nào của mạch bên tham gia phân hủy nội phân tử của penicillin G trong acid?",
+      "answer": "Trong môi trường acid, sự proton hóa làm hệ β-lactam dễ phản ứng. Oxy carbonyl của amid mạch bên có thể tham gia tấn công nội phân tử vào carbonyl β-lactam, gây mở vòng và tái sắp xếp thành sản phẩm không còn hoạt tính.",
+      "options": [
+        "Oxy carbonyl của amid bên",
+        "Oxy của methoxy para",
+        "Nguyên tử Cl ở ortho",
+        "N của pyridinium"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G29",
+        "G31",
+        "G47"
+      ]
+    },
+    {
+      "id": 187,
+      "code": "P23",
+      "topic": 7,
+      "type": "single",
+      "original": "Sự thay đổi cấu trúc nào từ Penicillin G tạo ra Penicillin V giúp thuốc bền với acid dịch vị và uống được?",
+      "stem": "Mạch acyl đặc trưng của penicillin V là gì?",
+      "answer": "Đổi mạch phenylacetyl Ph–CH₂–CO– thành phenoxyacetyl Ph–O–CH₂–CO–. Oxy ether có hiệu ứng hút electron cảm ứng, làm giảm khả năng tham gia phản ứng nội phân tử của carbonyl mạch bên.",
+      "options": [
+        "Ph–CH(COOH)–CO–",
+        "Ph–CH₂–CO–",
+        "Ph–O–CH₂–CO–",
+        "Ph–CH(NH₂)–CO–"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G31",
+        "G44"
+      ]
+    },
+    {
+      "id": 188,
+      "code": "P24",
+      "topic": 9,
+      "type": "single",
+      "original": "Tại sao sinh khả dụng đường uống của Amoxicillin (70–90%) lại cao hơn so với Ampicillin (30–50%)?",
+      "stem": "Đặc điểm cấu trúc nào phân biệt amoxicillin với ampicillin?",
+      "answer": "Amoxicillin có thêm OH ở para, làm thay đổi độ phân cực. Cả hai bền acid, nhưng ở người, amoxicillin được hấp thu ổn định hơn và ít bị thức ăn cản trở. Mô hình ruột chuột gợi ý amoxicillin ít bị vận chuyển ngược ra lòng ruột hơn. Các khoảng % là dữ kiện đề; không thể giải thích toàn bộ chênh lệch chỉ bằng nhóm OH.",
+      "options": [
+        "Có thêm OH ở para trên vòng phenyl",
+        "Mất nhóm α-amino",
+        "Thay S của penam bằng O",
+        "Có thêm 6α-methoxy"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G41",
+        "G45",
+        "G52",
+        "X17",
+        "X22"
+      ]
+    },
+    {
+      "id": 189,
+      "code": "P25",
+      "topic": 7,
+      "type": "single",
+      "original": "Enzym penicillinase (β-lactamase) do vi khuẩn Gram dương tiết ra làm mất hoạt tính của penicillin G theo cơ chế nào?",
+      "stem": "Sản phẩm trực tiếp khi penicillinase thủy phân penicillin G là gì?",
+      "answer": "Penicillinase xúc tác thủy phân liên kết amid của vòng β-lactam, tạo sản phẩm mở vòng là acid penicilloic hoặc penicilloat. Sản phẩm không còn khả năng acyl hóa PBP theo cơ chế của penicillin G.",
+      "options": [
+        "Penicillin V",
+        "6-APA còn nguyên vòng do cắt nhánh acyl",
+        "Penicilloat mở vòng",
+        "Amoxicillin"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G35",
+        "G46"
+      ]
+    },
+    {
+      "id": 190,
+      "code": "P26",
+      "topic": 7,
+      "type": "single",
+      "original": "Chiến lược thiết kế cấu trúc nào giúp các Isoxazolyl penicillin (Oxacillin, Cloxacillin, Dicloxacillin) bền với penicillinase?",
+      "stem": "Chiến lược chung của oxacillin, cloxacillin và dicloxacillin là gì?",
+      "answer": "Đặt nhánh isoxazolyl mang vòng aryl cồng kềnh sát amid C-6. Nhánh tạo cản trở không gian, khiến penicillinase tụ cầu khó tiếp cận carbonyl β-lactam. Oxacillin vẫn có hiệu ứng này dù không mang Cl.",
+      "options": [
+        "Bắt buộc gắn hai Cl",
+        "Dùng mạch isoxazolyl cồng kềnh che chắn vòng",
+        "Khóa carboxyl bằng methyl ester",
+        "Bỏ vòng β-lactam"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G39",
+        "G47",
+        "G51"
+      ]
+    },
+    {
+      "id": 191,
+      "code": "P27",
+      "topic": 9,
+      "type": "single",
+      "original": "Vì sao Ampicillin và gentamicin (aminoglycosid) không được trộn lẫn trong cùng một chai dịch truyền tĩnh mạch?",
+      "stem": "Vì sao tránh trộn ampicillin và gentamicin trong cùng chai truyền?",
+      "answer": "Amin tự do của aminoglycosid có thể tấn công carbonyl β-lactam khi hai thuốc tiếp xúc ở nồng độ cao, tạo sản phẩm mở vòng và làm giảm hoạt lực. Gentamicin được hướng dẫn dùng riêng; chỉ định phối hợp điều trị không có nghĩa là có thể pha chung.",
+      "options": [
+        "Có thể phản ứng trực tiếp và làm giảm hoạt lực",
+        "Cả hai cạnh tranh tại cùng vị trí trên PBP",
+        "Hai thuốc tạo tủa với nhau do ion calci có sẵn trong ampicillin",
+        "Gentamicin cảm ứng enzym chuyển hóa ampicillin ngay trong chai"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G28",
+        "G33",
+        "X18",
+        "X29"
+      ]
+    },
+    {
+      "id": 192,
+      "code": "P28",
+      "topic": 9,
+      "type": "single",
+      "original": "Tại sao ampicillin dạng dung dịch không bền vững, dễ bị giảm hoạt lực ở nhiệt độ phòng?",
+      "stem": "Yếu tố nào góp phần làm ampicillin mất hoạt lực sau pha?",
+      "answer": "Trong nước, vòng β-lactam có thể thủy phân; nhóm amino tự do cũng tạo khả năng amin phân giữa các phân tử, tạo sản phẩm polymer hóa. Mức mất hoạt lực phụ thuộc pH, nồng độ, nhiệt độ, dung môi và thời gian. Nhãn có bảng ổn định riêng cho từng dung dịch.",
+      "options": [
+        "Thủy phân và khả năng amin phân vòng β-lactam",
+        "Chỉ có sự bay hơi dung môi",
+        "Nước luôn ổn định tuyệt đối vòng amid",
+        "Không có nguyên tử N trong cấu trúc"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G28",
+        "G33",
+        "G34",
+        "X19",
+        "X23"
+      ]
+    },
+    {
+      "id": 193,
+      "code": "P29",
+      "topic": 7,
+      "type": "single",
+      "original": "Nguyên nhân cấu trúc nào giải thích tính chất dễ bị phân hủy trong môi trường acid của các penicillin như Penicillin G?",
+      "stem": "Tổ hợp nào làm penicillin G kém bền acid?",
+      "answer": "Vòng amid bốn cạnh ngưng tụ với vòng năm cạnh có sức căng lớn. Penicillin G thiếu nhóm hút electron đủ mạnh để hạn chế sự tham gia của oxy carbonyl nhánh acyl, nên dễ bị phân hủy nội phân tử trong acid.",
+      "options": [
+        "Khung căng và sự tham gia của carbonyl mạch bên",
+        "Vòng sáu cạnh không no và nhóm vinyl",
+        "Khung không căng và amid hoàn toàn trơ",
+        "Hai methoxy ortho và N bậc IV"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G21",
+        "G29",
+        "G61"
+      ]
+    },
+    {
+      "id": 194,
+      "code": "P30",
+      "topic": 7,
+      "type": "single",
+      "original": "Vì sao nhóm carbonyl của vòng β-lactam trong penicillin có hoạt tính cao và dễ tham gia phản ứng mở vòng trong môi trường acid?",
+      "stem": "Vì sao carbonyl β-lactam dễ bị tấn công hơn amid mạch hở thông thường?",
+      "answer": "Hình học bị ép của amid vòng bốn cạnh trong hệ ngưng tụ làm giảm liên hợp giữa đôi electron N và C=O. Carbonyl vì thế ái điện tử hơn amid thông thường. Mở vòng giải phóng sức căng; môi trường acid còn thúc đẩy hoạt hóa hệ này.",
+      "options": [
+        "Liên hợp amid bị giảm do hình học vòng căng",
+        "Liên hợp amid được tăng tối đa",
+        "Nguyên tử C không còn liên kết với O",
+        "Carbonyl mất hoàn toàn phân cực"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G29",
+        "G61",
+        "G75"
+      ]
+    },
+    {
+      "id": 195,
+      "code": "P31",
+      "topic": 7,
+      "type": "single",
+      "original": "Penicillin V (Phenoxymethylpenicillin) có ưu điểm nổi bật nào so với Penicillin G?",
+      "stem": "Ưu điểm chính của penicillin V so với penicillin G là gì?",
+      "answer": "Penicillin V bền với acid dịch vị hơn nên thuận lợi cho đường uống. Phổ cơ bản tương tự penicillin G; thay đổi này không giúp kháng penicillinase.",
+      "options": [
+        "Kháng mọi penicillinase",
+        "Bền acid hơn, thuận lợi cho đường uống",
+        "Không thể gây phản vệ",
+        "Có tác dụng đặc hiệu trên Pseudomonas"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G31",
+        "G48",
+        "G50"
+      ]
+    },
+    {
+      "id": 196,
+      "code": "P32",
+      "topic": 7,
+      "type": "single",
+      "original": "Giải pháp cấu trúc nào trên mạch nhánh acylamino giúp tăng độ bền acid của các penicillin như Penicillin V hay Ampicillin?",
+      "stem": "Hiệu ứng nào được tận dụng để tăng bền acid của mạch bên penicillin?",
+      "answer": "Dùng nhóm hút electron theo hiệu ứng cảm ứng ở gần carbonyl mạch acyl. Ví dụ O của phenoxy ở penicillin V và –NH₃⁺ của ampicillin trong dịch vị. Chúng giảm tính ái nhân của oxy amid mạch bên.",
+      "options": [
+        "Đẩy electron mạnh vào oxy amid",
+        "Hút electron gần carbonyl nhánh acyl",
+        "Loại carbonyl của vòng β-lactam",
+        "Chỉ tăng số vòng thơm bất kể vị trí"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G23",
+        "G31",
+        "G47",
+        "G52"
+      ]
+    },
+    {
+      "id": 197,
+      "code": "P33",
+      "topic": 7,
+      "type": "single",
+      "original": "Cơ chế chính gây đề kháng Penicillin G của các chủng tụ cầu vàng (S. aureus) là gì?",
+      "stem": "Cơ chế trực tiếp ở tụ cầu sinh penicillinase kháng penicillin G là gì?",
+      "answer": "Cơ chế kinh điển là tiết penicillinase thủy phân vòng β-lactam của penicillin G. Phân biệt với giảm nhạy do thay đổi PBP, đặc biệt ở tụ cầu kháng methicillin. Hai cơ chế có thể cùng tồn tại.",
+      "options": [
+        "Tăng gắn thuốc vào PBP bình thường",
+        "Thủy phân vòng β-lactam",
+        "Khử acetyl ở vị trí C-3 của cephem",
+        "Ức chế enzym DHP-I của người"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G17",
+        "G35",
+        "G37",
+        "X12"
+      ]
+    },
+    {
+      "id": 198,
+      "code": "P34",
+      "topic": 7,
+      "type": "single",
+      "original": "Nhận định nào là đúng về vai trò của vòng β-lactam đối với hoạt tính sinh học của penicillin?",
+      "stem": "Vai trò của vòng β-lactam khi penicillin đến đích là gì?",
+      "answer": "Vòng β-lactam nguyên vẹn là trung tâm acyl hóa serin ở PBP, ức chế tạo liên kết chéo peptidoglycan. Nếu vòng mở trước khi đến đích, hoạt tính kháng khuẩn theo cơ chế này mất đi.",
+      "options": [
+        "Gắn trực tiếp vào ADN người",
+        "Ức chế tổng hợp acid folic",
+        "Acyl hóa serin của PBP",
+        "Chỉ làm tăng độ tan"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G15",
+        "G21",
+        "G35",
+        "G70"
+      ]
+    },
+    {
+      "id": 199,
+      "code": "P35",
+      "topic": 7,
+      "type": "single",
+      "original": "Vai trò của nhóm carboxylic tự do tại vị trí 3 trên khung penicillin là gì?",
+      "stem": "Nhóm carboxyl tự do của penicillin góp phần gì?",
+      "answer": "Carboxyl tự do thường ở dạng –COO⁻, giúp nhận diện và định hướng thuốc tại PBP qua tương tác phân cực. Có thể che tạm bằng ester tiền thuốc rồi giải phóng lại. Đề gọi C-3 theo quy ước penam; hình đánh số hệ bicyclo ở trang 4 ghi C-2 cho cùng vị trí mang carboxyl.",
+      "options": [
+        "Bắt buộc tồn tại dưới dạng ester bền",
+        "Nhận diện và định hướng thuốc ở PBP",
+        "Tự cắt vòng trước khi gắn đích",
+        "Chỉ tạo màu chế phẩm"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G21",
+        "G24",
+        "G46",
+        "X2"
+      ]
+    },
+    {
+      "id": 200,
+      "code": "P36",
+      "topic": 7,
+      "type": "single",
+      "original": "Đặc điểm cấu trúc nào giúp các isoxazolylpenicillin như Oxacillin, Cloxacillin và Dicloxacillin kháng β-lactamase?",
+      "stem": "Đặc điểm chung nào giúp các isoxazolylpenicillin kháng penicillinase?",
+      "answer": "Vòng isoxazol và nhóm aryl kế cận tạo nhánh acyl lớn ở C-6, cản trở penicillinase tiếp cận. Số nguyên tử Cl trên phenyl thay đổi giữa các thuốc nên Cl không phải điều kiện bắt buộc.",
+      "options": [
+        "Cùng mang hai Cl trên phenyl",
+        "Cùng có nhóm ureido",
+        "Nhánh acyl cồng kềnh gần nhân penam",
+        "Cùng có 7α-methoxy"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G39",
+        "G47",
+        "G51"
+      ]
+    },
+    {
+      "id": 201,
+      "code": "P37",
+      "topic": 9,
+      "type": "single",
+      "original": "Mục đích chính của việc tạo tiền thuốc dạng ester như Bacampicillin hoặc Pivampicillin từ Ampicillin là gì?",
+      "stem": "Bacampicillin và pivampicillin được tạo ra chủ yếu nhằm mục đích gì?",
+      "answer": "Ester hóa tạm nhóm carboxyl của ampicillin làm giảm điện tích âm tại tâm này, thuận lợi cho hấp thu qua ruột. Sau hấp thu, ester được phân cắt để tái tạo ampicillin hoạt động và tăng sinh khả dụng.",
+      "options": [
+        "Ngăn vĩnh viễn giải phóng ampicillin",
+        "Cải thiện hấp thu ampicillin đường uống",
+        "Thay đích tác dụng sang ribosom",
+        "Tạo kho tiêm bắp kéo dài"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G26",
+        "G41",
+        "G47",
+        "X20"
+      ]
+    },
+    {
+      "id": 202,
+      "code": "P38",
+      "topic": 8,
+      "type": "single",
+      "original": "Sultamicillin có đặc điểm cấu trúc và tác dụng nào?",
+      "stem": "Sultamicillin giải phóng cặp nào?",
+      "answer": "Sultamicillin là tiền thuốc kép dạng diester, nối ampicillin và sulbactam qua cầu –O–CH₂–O– giữa hai nhóm acyl. Thủy phân giải phóng ampicillin kháng khuẩn và sulbactam ức chế một số β-lactamase, giúp bảo vệ ampicillin.",
+      "options": [
+        "Amoxicillin và clavulanat",
+        "Ampicillin và sulbactam",
+        "Imipenem và cilastatin",
+        "Piperacillin và tazobactam"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G27",
+        "G52",
+        "H25",
+        "H26"
+      ]
+    },
+    {
+      "id": 203,
+      "code": "P39",
+      "topic": 7,
+      "type": "single",
+      "original": "Vì sao β-lactamase làm Penicillin G mất tác dụng kháng khuẩn?",
+      "stem": "Hệ quả của việc mở vòng trước khi thuốc gặp PBP là gì?",
+      "answer": "Sau khi bị β-lactamase mở vòng, thuốc mất trung tâm acyl hóa có sức căng cần cho gắn cộng hóa trị với PBP. Enzym tạo liên kết chéo vẫn hoạt động, nên penicillin G bị bất hoạt.",
+      "options": [
+        "Tạo thuốc chống nấm",
+        "Tăng ái lực PBP không giới hạn",
+        "Mất khả năng acyl hóa PBP đặc trưng",
+        "Chuyển thuốc thành tiền thuốc hấp thu tốt"
+      ],
+      "correctIndex": 2,
+      "refs": [
+        "G15",
+        "G35",
+        "G70"
+      ]
+    },
+    {
+      "id": 204,
+      "code": "P40",
+      "topic": 7,
+      "type": "single",
+      "original": "Vì sao việc hoạt hóa murein hydrolase góp phần vào tác dụng diệt khuẩn của penicillin?",
+      "stem": "Hoạt hóa murein hydrolase góp phần diệt khuẩn bằng cách nào?",
+      "answer": "Murein hydrolase là enzym tự phân giải peptidoglycan. Khi tạo liên kết chéo mới bị ức chế mà phân giải vẫn tiếp diễn, vách suy yếu và vi khuẩn đang tăng trưởng dễ ly giải dưới tác động của áp lực thẩm thấu.",
+      "options": [
+        "Ức chế bài tiết thuốc qua thận",
+        "Tăng phân giải peptidoglycan khi tạo vách bị ức chế",
+        "Thủy phân penicillin trước khi gắn đích",
+        "Tăng tạo liên kết chéo vách"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G15",
+        "G70"
+      ]
+    },
+    {
+      "id": 205,
+      "code": "P41",
+      "topic": 7,
+      "type": "single",
+      "original": "Vì sao gắn nhóm hút điện tử tại C-α của mạch nhánh acylamino làm tăng độ bền acid của penicillin?",
+      "stem": "Nhóm hút electron ở Cα làm giảm phản ứng nào?",
+      "answer": "Hiệu ứng hút electron truyền qua liên kết σ làm oxy carbonyl của nhánh amid kém ái nhân hơn. Oxy này khó tấn công nội phân tử vào vòng β-lactam, làm chậm phân hủy trong acid.",
+      "options": [
+        "Oxy carbonyl mạch bên tấn công nội phân tử",
+        "Hydrat hóa của ion natri",
+        "Gắn thuốc vào protein huyết tương trong mọi trường hợp",
+        "Sự hình thành muối benzathin tại cơ"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G23",
+        "G29",
+        "G47"
+      ]
+    },
+    {
+      "id": 206,
+      "code": "P42",
+      "topic": 7,
+      "type": "single",
+      "original": "Mục đích chính của việc tạo muối Penicillin G với Benzathin hoặc Procain là gì?",
+      "stem": "Mục tiêu chung của muối benzathin và procain là gì?",
+      "answer": "Benzathin và procain tạo muối ít tan, dùng dưới dạng hỗn dịch tiêm bắp để tạo kho giải phóng chậm, kéo dài nồng độ penicillin G. Chúng không biến penicillin G thành thuốc bền penicillinase.",
+      "options": [
+        "Chuyển thành chất ức chế β-lactamase",
+        "Tăng độ tan để truyền tĩnh mạch",
+        "Giúp uống bền trong dịch vị",
+        "Kéo dài hấp thu sau tiêm bắp"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G23",
+        "G24",
+        "G25",
+        "X14"
+      ]
+    },
+    {
+      "id": 207,
+      "code": "P43",
+      "topic": 7,
+      "type": "single",
+      "original": "Vì sao nhóm α-amino giúp Ampicillin bền hơn trong môi trường acid dịch vị?",
+      "stem": "Dạng nào của nhóm α-amino giúp ampicillin bền hơn trong dịch vị?",
+      "answer": "Trong dịch vị acid, α–NH₂ chủ yếu nhận H⁺ thành –NH₃⁺. Điện tích dương tạo hiệu ứng hút electron, làm oxy carbonyl mạch bên kém ái nhân và hạn chế tự mở vòng.",
+      "options": [
+        "–NH₃⁺ có hiệu ứng hút electron",
+        "–N(CH₃)₃⁺ vĩnh viễn do tự methyl hóa",
+        "–NO₂ do oxy hóa hoàn toàn",
+        "–NH⁻ có hiệu ứng đẩy electron"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G29",
+        "G31",
+        "G52"
+      ]
+    },
+    {
+      "id": 208,
+      "code": "P44",
+      "topic": 9,
+      "type": "single",
+      "original": "Vì sao Carbenicillin thường cần chuyển thành tiền thuốc Carbenicillin indanyl khi dùng đường uống?",
+      "stem": "Tiền thuốc indanyl của carbenicillin che tạm nhóm nào?",
+      "answer": "Hai nhóm carboxyl làm carbenicillin dễ mang nhiều điện tích và khó hấp thu. Nhóm α-carboxyl còn có thể mất CO₂ trong acid. Ester indanyl che tạm carboxyl mạch bên, cải thiện tính chất cho đường uống, rồi thủy phân giải phóng carbenicillin.",
+      "options": [
+        "Nhóm amino para trên phenyl",
+        "Nguyên tử S của vòng",
+        "Carbonyl β-lactam",
+        "Carboxyl ở Cα mạch bên"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G32",
+        "G42",
+        "G53"
+      ]
+    },
+    {
+      "id": 209,
+      "code": "P45",
+      "topic": 9,
+      "type": "single",
+      "original": "Mục tiêu của việc phát triển tiền thuốc 1-acyloxyalkyl ester của Ampicillin như Bacampicillin hoặc Pivampicillin là gì?",
+      "stem": "Điểm chung của bacampicillin và pivampicillin là gì?",
+      "answer": "Mục tiêu là giảm cản trở hấp thu do carboxylat mà vẫn dễ tái sinh hoạt chất. Pivampicillin thuộc kiểu acyloxyalkyl; bacampicillin dùng nhóm ethoxycarbonyloxyethyl, một biến thể carbonat. Cả hai đều cung cấp ampicillin sau phân cắt.",
+      "options": [
+        "Làm mất vĩnh viễn carboxyl",
+        "Che tạm carboxyl rồi tái tạo ampicillin",
+        "Đều giải phóng sulbactam",
+        "Đều là muối benzathin"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G26",
+        "G41",
+        "X20"
+      ]
+    },
+    {
+      "id": 210,
+      "code": "P46",
+      "topic": 9,
+      "type": "single",
+      "original": "Vì sao tiền thuốc Ampicillin thường dùng cấu trúc 1-acyloxyalkyl ester thay vì methyl ester đơn giản?",
+      "stem": "Lợi thế của tiền thuốc acyloxyalkyl so với methyl ester đơn giản là gì?",
+      "answer": "Ester kép cho esterase cắt ở nhóm ester ngoài, tạo trung gian hydroxyalkyl kém bền rồi tự phân rã giải phóng ampicillin. Methyl ester đơn giản phải thủy phân trực tiếp tại ester sát nhân, có thể không đủ nhanh. Hiệu quả phụ thuộc tốc độ giải phóng thực tế.",
+      "options": [
+        "Không cần tái tạo –COOH",
+        "Bắt buộc mở vòng β-lactam trước hấp thu",
+        "Giữ nhóm che vĩnh viễn ở PBP",
+        "Có bước cắt ester ngoài rồi trung gian tự phân rã"
+      ],
+      "correctIndex": 3,
+      "refs": [
+        "G41",
+        "G76",
+        "X20"
+      ]
+    },
+    {
+      "id": 211,
+      "code": "P47",
+      "topic": 9,
+      "type": "single",
+      "original": "Vì sao không nên trộn Ampicillin và Gentamicin trong cùng một bơm tiêm?",
+      "stem": "Nếu ampicillin và gentamicin cùng được chỉ định, nguyên tắc phù hợp là gì?",
+      "answer": "Trong bơm tiêm, hai thuốc có thể tiếp xúc trực tiếp ở nồng độ cao. Các nhóm amin của gentamicin có thể phản ứng với vòng β-lactam gây bất hoạt hóa học. Nhãn gentamicin yêu cầu dùng riêng, không trộn sẵn với thuốc khác.",
+      "options": [
+        "Đánh giá an toàn chỉ bằng mắt thường",
+        "Dùng riêng theo hướng dẫn tương hợp",
+        "Trộn đậm đặc vào cùng bơm tiêm",
+        "Để hỗn hợp lâu trước khi tiêm"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G28",
+        "G33",
+        "X18",
+        "X29"
+      ]
+    },
+    {
+      "id": 212,
+      "code": "P48",
+      "topic": 7,
+      "type": "single",
+      "original": "Mecillinam (amidinopenicillin) có cơ chế tác dụng nào khác biệt với các penicillin thông thường khác?",
+      "stem": "PBP nào là đích có ái lực cao đặc trưng của mecillinam?",
+      "answer": "Mecillinam ưu tiên gắn PBP2 ở trực khuẩn Gram âm, khác với phổ gắn nhiều PBP của nhiều penicillin khác. Đây vẫn là cơ chế ức chế tổng hợp vách, với tính chọn lọc đích khác biệt.",
+      "options": [
+        "PBP4 duy nhất của tụ cầu",
+        "PBP2",
+        "PBP2a của MRSA",
+        "PBP1b là đích riêng duy nhất"
+      ],
+      "correctIndex": 1,
+      "refs": [
+        "G15",
+        "G54",
+        "X21"
+      ]
+    },
+    {
+      "id": 213,
+      "code": "P49",
+      "topic": 7,
+      "type": "single",
+      "original": "Carfecillin là dạng tiền thuốc ester hóa nhóm carboxylic nào của carbenicillin?",
+      "stem": "Dạng ester nào đúng với carfecillin?",
+      "answer": "Carfecillin là ester phenyl của nhóm α-carboxyl trên nhánh phenylmalonyl của carbenicillin: –CH(COOPh)–. Nhóm carboxyl gắn trực tiếp trên nhân penam vẫn tự do.",
+      "options": [
+        "Ester phenyl của carboxyl mạch bên",
+        "Ester methyl của carboxyl nhân penam",
+        "Diester của cả hai carboxyl",
+        "Ester indanyl của carboxyl mạch bên"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G42"
+      ]
+    },
+    {
+      "id": 214,
+      "code": "P50",
+      "topic": 9,
+      "type": "single",
+      "original": "Tại sao không nên truyền tĩnh mạch ampicillin natri bằng các dịch truyền có pH acid (như dung dịch acid amin hoặc một số dung dịch dextrose có pH thấp)?",
+      "stem": "Kết luận đúng về độ bền ampicillin natri trong dịch truyền là gì?",
+      "answer": "pH bất lợi có thể thúc đẩy mở vòng β-lactam; dịch chứa amin còn có khả năng gây amin phân. Độ ổn định phụ thuộc cả thành phần, nồng độ, nhiệt độ và thời gian. Nhãn ampicillin được dẫn cho phép một số nồng độ trong dextrose 5% với thời gian ngắn hơn NaCl 0,9%; không coi mọi dịch dextrose đều bị cấm.",
+      "options": [
+        "Phải kiểm tra dữ liệu ổn định theo từng dung môi và nồng độ",
+        "Mọi dịch acid đều bảo vệ vòng β-lactam",
+        "Mọi dịch dextrose đều bị cấm tuyệt đối",
+        "Chỉ cần dịch trong là có thể dùng vô thời hạn"
+      ],
+      "correctIndex": 0,
+      "refs": [
+        "G28",
+        "G29",
+        "X19"
+      ]
+    }
+  ]
+}
